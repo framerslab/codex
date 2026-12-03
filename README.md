@@ -3,15 +3,17 @@
     <img src="./assets/quarry-logo-dark.svg" alt="Quarry by Frame.dev" width="280">
   </a>
 
-# Frame Codex
+# Quarry Codex
 
-**Frame Codex at [frame.dev](https://frame.dev/codex)** - The best and most optimized collection of humanity's knowledge and research, designed for both AI consumption and human exploration.
+**Humanity's knowledge, distilled.** Short notes in plain Markdown, for people and for language models. [Browse them at frame.dev/codex](https://frame.dev/codex/).
+
+For depth, [Quarry School](https://quarry.school) teaches full courses in the same format. Their files are in [quarry-courses](https://github.com/framerslab/quarry-courses).
 
 *The OS for humans, the codex of humanity.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-framerslab%2Fcodex-black?logo=github)](https://github.com/framerslab/codex)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/contributing/how-to-submit.md)
-[![OpenQuarry](https://img.shields.io/badge/Format-OpenQuarry-purple)](https://quarry.space)
+[![OpenQuarry](https://img.shields.io/badge/Format-OpenQuarry-purple)](https://openquarry.dev)
 [![Build](https://img.shields.io/github/actions/workflow/status/framerslab/codex/auto-index.yml?label=Index)](https://github.com/framerslab/codex/actions)
 [![Test Suite](https://img.shields.io/github/actions/workflow/status/framerslab/codex/test.yml?label=Tests)](https://github.com/framerslab/codex/actions/workflows/test.yml)
 
@@ -28,15 +30,13 @@ file after it writes. Coverage is line coverage, rounded down. Nothing here is a
 
 [Browse](https://frame.dev/codex) • [Documentation](docs/DEVELOPMENT.md) • [Contributing](docs/contributing/how-to-submit.md) • [Changelog](docs/CHANGELOG_SYSTEM.md) • [Security](SECURITY.md) • [Discord](https://wilds.ai/discord)
 
-**AI Infrastructure for Superintelligence.**
-
 </div>
 
 ---
 
 ## Overview
 
-Frame Codex is a data-only knowledge repository designed as the canonical source of structured information for AI systems and humans alike. **At [frame.dev/codex](https://frame.dev/codex), Frame Codex offers the best and most optimized collection of humanity's knowledge and research** - curated for both AI consumption (LLM ingestion, semantic search) and human exploration (beautiful UI, discovery).
+This repository holds the Quarry Codex notes, and [frame.dev/codex](https://frame.dev/codex/) displays them. Each note is an OpenQuarry Markdown file with frontmatter, versioned in this repository and free to reuse under CC BY 4.0.
 
 This repository contains:
 
@@ -48,17 +48,18 @@ This repository contains:
 
 **📚 Browse the knowledge weaves:** All content is organized in the [`/weaves`](./weaves) directory.
 
-### Frame Codex and OpenQuarry
+### Quarry Codex, Quarry School and OpenQuarry
 
-- **Frame Codex**: Public markdown knowledge repository (this repo) - read-only, curated, version-controlled
-- **OpenQuarry**: the open format these notes follow, with schemas for weaves, looms and threads in [schema/](schema/); the Quarry app at [quarry.space](https://quarry.space) reads and writes it
+- **Quarry Codex**: this repository. Distilled notes, curated and version-controlled.
+- **Quarry School**: full courses in the same format at [quarry.school](https://quarry.school), with their files in [quarry-courses](https://github.com/framerslab/quarry-courses) under CC BY 4.0.
+- **OpenQuarry**: the open format both follow, documented at [openquarry.dev](https://openquarry.dev). Its schemas for weaves, looms and threads are in [schema/](schema/), and the Quarry app at [quarry.space](https://quarry.space) reads and writes it.
 
-**Schema**: Frame Codex follows the [OpenQuarry format](schema/) for weaves, looms, and threads. Looms are now inferred from folders (no `looms/` or `strands/` prefixes required) and threads are any markdown files within a weave.
+**Schema**: Quarry Codex follows the [OpenQuarry format](schema/) for weaves, looms, and threads. Looms are now inferred from folders (no `looms/` or `strands/` prefixes required) and threads are any markdown files within a weave.
 Thread frontmatter now supports both `extractiveSummary` (deterministic NLP) and `aiSummary` (LLM) fields, plus a `notes` array for short bullet annotations that surface inside the Frame.dev viewer.
 
 ## 🔄 Automated Indexing Workflow
 
-Frame Codex uses a **hybrid NLP + LLM approach** with smart caching and manual override options:
+Quarry Codex uses a **hybrid NLP + LLM approach** with smart caching and manual override options:
 
 ### Static NLP Tools (Always On, No API Keys Required)
 
@@ -126,7 +127,7 @@ manual_tags: true    # Don't auto-suggest tags
 
 ## 🏷️ Block Tagging
 
-Frame Codex supports **block-level tagging** for granular content discovery. Every paragraph, heading, code block, and list can have associated tags.
+Quarry Codex supports **block-level tagging** for granular content discovery. Every paragraph, heading, code block, and list can have associated tags.
 
 ### Inline Tags (Recommended)
 
@@ -187,14 +188,14 @@ See [HYBRID_TAGGING_DATAFLOW.md](docs/HYBRID_TAGGING_DATAFLOW.md) for complete a
 
 The Codex uses the OpenQuarry four-tier knowledge hierarchy:
 
-- **Fabric** - Collection of weaves (Frame Codex itself is a fabric containing multiple knowledge universes)
+- **Fabric** - Collection of weaves (Quarry Codex itself is a fabric containing multiple knowledge universes)
 - **Weave** - Complete knowledge universe with no cross-weave dependencies (e.g., `weaves/technology/`, `weaves/science/`)
 - **Loom** - Any subdirectory inside a weave, curated collection of related threads (topic/module, auto-detected from folder structure)
 - **Thread** - Atomic knowledge unit (individual markdown file at any depth within its weave)
 
 ### SQL Cache Layer
 
-Frame Codex uses [@framers/sql-storage-adapter](https://github.com/framerslab/sql-storage-adapter) for intelligent caching:
+Quarry Codex uses [@framers/sql-storage-adapter](https://github.com/framerslab/sql-storage-adapter) for intelligent caching:
 
 **CI/GitHub Actions (better-sqlite3):**
 - Stores file metadata, SHA hashes, and analysis results in `.cache/codex.db`
@@ -282,7 +283,7 @@ const content = await response.text();
 
 ### Using Quarry as the Codex Viewer
 
-The primary UI for browsing Frame Codex is [Quarry](https://frame.dev/quarry) at [`https://frame.dev/codex`](https://frame.dev/codex):
+The primary UI for browsing Quarry Codex is [Quarry](https://frame.dev/quarry) at [`https://frame.dev/codex`](https://frame.dev/codex):
 
 - **Browse**: Tree + outline view with loom/strand badges
 - **Search**: NLP-enhanced client-side search (names + content, typo-tolerant)
@@ -397,7 +398,7 @@ The Codex is organized hierarchically:
 This repository is designed to be consumed by:
 
 - **[Frame.dev](https://frame.dev)** - Web viewer interface with GraphQL API support
-- **[OpenQuarry](https://openstrand.ai)** - Personal knowledge management
+- **[Quarry](https://quarry.space)** - Personal knowledge management
 - **Your Application** - Via REST or GraphQL API
 
 ### 🔑 GitHub GraphQL API & Rate Limits
@@ -448,7 +449,7 @@ See [lib/githubGraphql.ts](https://github.com/framerslab/frame.dev/blob/master/a
 
 ## 📄 License
 
-Frame Codex content is licensed under [CC-BY-4.0](LICENSE), making it free for:
+Quarry Codex content is licensed under [CC-BY-4.0](LICENSE), making it free for:
 - Commercial use
 - Modification
 - Distribution
@@ -465,7 +466,7 @@ With attribution requirement.
   
   ### Connect
   
-  [Website](https://frame.dev) • [Quarry](https://frame.dev/quarry) • [Frame Codex](https://frame.dev/codex) • [OpenQuarry](https://openstrand.ai) • [Discord](https://wilds.ai/discord) • [GitHub](https://github.com/framerslab)
+  [Website](https://frame.dev) • [Quarry School](https://quarry.school) • [Quarry](https://frame.dev/quarry) • [Quarry Codex](https://frame.dev/codex/) • [OpenQuarry](https://openquarry.dev) • [Discord](https://wilds.ai/discord) • [GitHub](https://github.com/framerslab)
   
   <br/>
   
