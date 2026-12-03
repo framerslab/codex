@@ -335,6 +335,32 @@ describe('LLMClient', () => {
       );
     });
     
+    it('sends a compatible Claude 5.5 request through the Anthropic and OpenRouter transports', async (t) => {
+      const variants = [
+        ['anthropic', 'claude-haiku-5-5', 'output_config'],
+        ['openrouter', 'anthropic/claude-haiku-5.5', 'reasoning'],
+      ];
+      const bodies = [];
+      t.mock.method(globalThis, 'fetch', async (_url, init) => {
+        bodies.push(JSON.parse(init.body));
+        return new Response(JSON.stringify({
+          content: [{ type: 'text', text: 'ok' }],
+          choices: [{ message: { content: 'ok' } }],
+        }));
+      });
+      for (const [provider, model, effortField] of variants) {
+        const client = new LLMClient();
+        client.providers.set(provider, { apiKey: 'test-key' });
+        client.configured = true;
+        const result = await client.generate({ prompt: 'test', provider, temperature: 0.3 });
+        const body = bodies.at(-1);
+        assert.equal(result.data, 'ok');
+        assert.equal(body.model, model);
+        assert.equal(body[effortField].effort, 'low');
+        assert.equal('temperature' in body, false);
+      }
+    });
+
     // Integration tests require API keys - skip in CI
     if (process.env.OPENAI_API_KEY || process.env.ANTHROPIC_API_KEY) {
       it('generates response with schema validation', async () => {
