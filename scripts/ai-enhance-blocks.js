@@ -35,8 +35,8 @@ const WEAVES_DIR = path.join(ROOT, 'weaves');
 const PRICING = {
   'gpt-4o': { input: 0.0025, output: 0.01 },
   'gpt-4o-mini': { input: 0.00015, output: 0.0006 },
-  'claude-3-5-sonnet-20241022': { input: 0.003, output: 0.015 },
-  'claude-3-haiku-20240307': { input: 0.00025, output: 0.00125 }
+  'claude-sonnet-5-5': { input: 0.002, output: 0.010 },
+  'claude-haiku-5-5': { input: 0.0001, output: 0.0005 }
 };
 
 // Default model
@@ -79,7 +79,7 @@ async function callOpenAI(messages, model = 'gpt-4o-mini') {
   };
 }
 
-async function callAnthropic(messages, model = 'claude-3-haiku-20240307') {
+async function callAnthropic(messages, model = 'claude-haiku-5-5') {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) throw new Error('ANTHROPIC_API_KEY not set');
 
@@ -97,6 +97,7 @@ async function callAnthropic(messages, model = 'claude-3-haiku-20240307') {
     body: JSON.stringify({
       model,
       max_tokens: MAX_TOKENS_PER_BLOCK,
+      ...(/^claude-(haiku|sonnet|opus)-5-5$/.test(model) && { output_config: { effort: 'low' } }),
       system: systemMsg,
       messages: userMsgs.map(m => ({
         role: m.role,
@@ -111,8 +112,9 @@ async function callAnthropic(messages, model = 'claude-3-haiku-20240307') {
   }
 
   const data = await response.json();
+  if (data.stop_reason === 'refusal') throw new Error('Anthropic declined the request');
   return {
-    content: data.content[0].text,
+    content: data.content.filter(block => block.type === 'text').map(block => block.text).join(''),
     usage: {
       prompt_tokens: data.usage.input_tokens,
       completion_tokens: data.usage.output_tokens
@@ -397,7 +399,7 @@ async function main() {
   if (providerIdx !== -1 && args[providerIdx + 1]) {
     provider = args[providerIdx + 1];
     if (provider === 'anthropic') {
-      model = 'claude-3-haiku-20240307';
+      model = 'claude-haiku-5-5';
     }
   }
   

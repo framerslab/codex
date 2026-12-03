@@ -90,7 +90,8 @@ Example for LLM evaluation content:
     if (process.env.ANTHROPIC_API_KEY) {
       const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
       const message = await anthropic.messages.create({
-        model: 'claude-3-5-sonnet-20241022',
+        model: 'claude-sonnet-5-5',
+        output_config: { effort: 'low' },
         max_tokens: 1024,
         messages: [{
           role: 'user',
@@ -98,7 +99,8 @@ Example for LLM evaluation content:
         }]
       });
       
-      const text = message.content[0].text.trim();
+      if (message.stop_reason === 'refusal') throw new Error('Anthropic declined the request');
+      const text = message.content.filter(block => block.type === 'text').map(block => block.text).join('').trim();
       // Remove markdown code blocks if present
       const jsonText = text.replace(/^```json\n?/, '').replace(/\n?```$/, '').trim();
       response = JSON.parse(jsonText);
