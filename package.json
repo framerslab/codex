@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@framers/sql-storage-adapter": "^0.9.9",
-    "@huggingface/transformers": "^3.8.0",
+    "@huggingface/transformers": "^4.3.2",
     "better-sqlite3": "^12.9.0",
     "compromise": "^14.10.0",
     "syllable": "^5.0.1"
