@@ -33,14 +33,14 @@
     "syllable": "^5.0.1"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^1.6.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "gray-matter": "^4.0.3",
     "husky": "^8.0.3",
     "js-yaml": "^4.1.0",
     "uuid": "^9.0.1",
-    "vitest": "^1.6.0"
+    "vitest": "^5.1.2"
   },
   "scripts-info": {
     "index": "Build search index with NLP-powered auto-categorization (uses SQL cache for incremental updates)",
