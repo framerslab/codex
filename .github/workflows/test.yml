@@ -28,9 +28,53 @@ env:
 permissions:
   contents: read
 
+# A newer push to a pull request cancels its older run; a run on master always finishes.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
+  # A pull request that changes none of the paths a push to master tests (weaves/ content, docs) skips the
+  # suite: every job below is skipped and its required check reports. This job always runs, so the run
+  # itself concludes success, which landing-follows-the-bump-checks.yml reads. It fails closed: any event
+  # but a pull request, or a file list it cannot read, runs everything.
+  scope:
+    name: Scope
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.scope.outputs.run }}
+    steps:
+      - name: Changed paths
+        id: scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "${{ github.event_name }}" != "pull_request" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # The compare API lists at most 300 files; a longer list runs the suite.
+          if ! files=$(gh api "repos/${{ github.repository }}/compare/$BASE...$HEAD" --jq 'if (.files | length) >= 300 then "LONG" else .files[].filename end'); then
+            echo "::warning::could not list the pull request's files; running the suite"
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          [ "$files" = "LONG" ] && files="package.json"
+          run=false
+          while IFS= read -r f; do
+            case "$f" in
+              scripts/*|schema/*|tests/*|lib/*|vocab/*|package.json|pnpm-lock.yaml|vitest.config.js|LICENSE|.github/workflows/test.yml) run=true ;;
+            esac
+          done <<< "$files"
+          [ -z "$files" ] && run=true
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+          echo "suite runs: $run"
+
   unit-tests:
     name: Unit Tests
+    needs: scope
+    if: needs.scope.outputs.run == 'true'
     runs-on: ubuntu-latest
 
     steps:
@@ -91,6 +135,8 @@ jobs:
 
   vocab-tests:
     name: Vocabulary & NLP Tests
+    needs: scope
+    if: needs.scope.outputs.run == 'true'
     runs-on: ubuntu-latest
     
     steps:
@@ -183,7 +229,9 @@ jobs:
   cache-tests:
     name: Cache Tests
     runs-on: ubuntu-latest
-    needs: unit-tests
+    # Runs beside the unit tests rather than after them, so the run's wall time is the longest job's.
+    needs: scope
+    if: needs.scope.outputs.run == 'true'
     
     steps:
       - name: Checkout repository
