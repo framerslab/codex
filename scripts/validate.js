@@ -4,7 +4,8 @@ const yaml = require('js-yaml');
 const matter = require('gray-matter');
 const { randomUUID } = require('crypto');
 
-// Same rule as the uuid package's validate(): RFC 9562 versions 1-8 with the RFC variant, plus the nil and max UUIDs.
+// Same rule as validate() in uuid 10 and later: RFC 9562 versions 1-8 with the RFC variant, plus the nil and max UUIDs
+// (uuid 9 accepted only versions 1-5 and nil; the wider rule is intended so v6/v7 IDs pass).
 const UUID_RE =
   /^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/i;
 const validateUUID = (s) => typeof s === 'string' && UUID_RE.test(s);
