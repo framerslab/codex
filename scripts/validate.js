@@ -2,7 +2,12 @@ const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
 const matter = require('gray-matter');
-const { v4: uuidv4, validate: validateUUID } = require('uuid');
+const { randomUUID } = require('crypto');
+
+// Same rule as the uuid package's validate(): RFC 9562 versions 1-8 with the RFC variant, plus the nil and max UUIDs.
+const UUID_RE =
+  /^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/i;
+const validateUUID = (s) => typeof s === 'string' && UUID_RE.test(s);
 
 // The content types and the kind pattern come from the schema files, so this check and the schemas agree.
 const readSchema = (name) =>
@@ -419,7 +424,7 @@ class CodexValidator {
   // Generate new strand template
   static generateStrandTemplate(title, options = {}) {
     return {
-      id: uuidv4(),
+      id: randomUUID(),
       slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
       title: title,
       summary: options.summary || '',

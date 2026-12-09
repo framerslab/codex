@@ -39,7 +39,6 @@
     "gray-matter": "^4.0.3",
     "husky": "^8.0.3",
     "js-yaml": "^4.1.0",
-    "uuid": "^9.0.1",
     "vitest": "^1.6.0"
   },
   "scripts-info": {
