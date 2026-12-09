@@ -35,7 +35,9 @@ concurrency:
 
 jobs:
   # A pull request that changes none of the paths a push to master tests (weaves/ content, docs) skips the
-  # suite: every job below is skipped and its required check reports. This job always runs, so the run
+  # suite: every job below is skipped and its required check reports. The tests also read the workflows and
+  # scripts under .github/, .coderabbit.yaml and README.md, so a change there runs the suite too, and a renamed
+  # file counts by its old path as well as its new one. This job always runs, so the run
   # itself concludes success, which landing-follows-the-bump-checks.yml reads. It fails closed: any event
   # but a pull request, or a file list it cannot read, runs everything.
   scope:
@@ -56,7 +58,7 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
           # The compare API lists at most 300 files; a longer list runs the suite.
-          if ! files=$(gh api "repos/${{ github.repository }}/compare/$BASE...$HEAD" --jq 'if (.files | length) >= 300 then "LONG" else .files[].filename end'); then
+          if ! files=$(gh api "repos/${{ github.repository }}/compare/$BASE...$HEAD" --jq 'if (.files | length) >= 300 then "LONG" else (.files[] | (.filename, (.previous_filename // empty))) end'); then
             echo "::warning::could not list the pull request's files; running the suite"
             echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
@@ -64,7 +66,7 @@ jobs:
           run=false
           while IFS= read -r f; do
             case "$f" in
-              scripts/*|schema/*|tests/*|lib/*|vocab/*|package.json|pnpm-lock.yaml|vitest.config.js|LICENSE|.github/workflows/test.yml) run=true ;;
+              scripts/*|schema/*|tests/*|lib/*|vocab/*|package.json|pnpm-lock.yaml|vitest.config.js|LICENSE|.github/*|.coderabbit.yaml|README.md) run=true ;;
             esac
           done <<< "$files"
           [ -z "$files" ] && run=true

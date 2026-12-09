@@ -27,8 +27,8 @@ Weekly changelog, weekly @framers/* bump, AI block tags by hand
 ### 1. `auto-index.yml` (Build and Publish Codex Index)
 
 **Triggers:**
-- Push to any branch that changes `weaves/`, `scripts/`, `schema/` or this workflow
-- Manual dispatch
+- Push to `master` that changes `weaves/`, `scripts/`, `schema/` or this workflow
+- Manual dispatch, from any branch (the way to build the index of a branch other than `master`)
 - Repository dispatch (frame-deploy-complete)
 
 **Purpose:**
@@ -47,7 +47,7 @@ Builds the search index files, `codex-index.json`, `codex-search.json` and `code
 ### 2. `test.yml`
 
 **Triggers:**
-- Every pull request into `master`
+- Every pull request into `master`. Its Scope job reads the changed files (a renamed file by both paths): when none is under the push paths below, `pnpm-lock.yaml`, `.github/`, `.coderabbit.yaml` or `README.md`, the four test jobs are skipped and report as passed. A newer push to the pull request cancels its older run
 - Push to `master` that changes `scripts/`, `schema/`, `tests/`, `lib/`, `vocab/`, `package.json`, `vitest.config.js`, `LICENSE` or this workflow
 - Manual dispatch
 
@@ -161,7 +161,7 @@ No workflow here merges a pull request or turns on GitHub's auto-merge. A pull r
 
 ### `master`'s protection
 
-`master` is protected. A change reaches it only once Unit Tests, Vocabulary & NLP Tests, Cache Tests and Integration Tests (Test Suite) and guard (rename-guard) have passed on it, each accepted from GitHub Actions only; a pull request need not be up to date with `master` first. The rule binds administrators too, and force-pushes and deletion are blocked. Those five run on every pull request into `master`. A commit made in a job has none of them, so `master` refuses a job's push: Update Badges writes the `badges` branch, and the index, the weekly bump, the changelog and the AI-enhanced block tags arrive as pull requests. Update Badges runs on `master` only and is not required.
+`master` is protected. A change reaches it only once Unit Tests, Vocabulary & NLP Tests, Cache Tests and Integration Tests (Test Suite) and guard (rename-guard) have passed on it, each accepted from GitHub Actions only; a pull request need not be up to date with `master` first. The rule binds administrators too, and force-pushes and deletion are blocked. Those five report on every pull request into `master`; Test Suite's four are skipped, and so pass, on a pull request that changes none of the paths its Scope job reads (for example `weaves/` content only). A commit made in a job has none of them, so `master` refuses a job's push: Update Badges writes the `badges` branch, and the index, the weekly bump, the changelog and the AI-enhanced block tags arrive as pull requests. Update Badges runs on `master` only and is not required.
 
 ## Caching Strategy
 
