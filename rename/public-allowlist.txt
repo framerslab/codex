@@ -3,3 +3,5 @@
 codex-history/
 # matching vocabulary (vocab/): the classifier keywords keep the old words so notes written with them still match
 vocab/
+# synced Quarry School lessons: domain prose (nutrition, biology, chemistry) uses natural-language "strand" (e.g. protein/DNA strand)
+weaves/
