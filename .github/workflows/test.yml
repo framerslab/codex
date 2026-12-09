@@ -28,9 +28,10 @@ env:
 permissions:
   contents: read
 
-# A newer push to a pull request cancels its older run; a run on master always finishes.
+# A newer push to a pull request cancels its older run. Every other run has a group of its own, so a run on
+# master always finishes and a pending one is never replaced by a newer one.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
@@ -39,7 +40,8 @@ jobs:
   # scripts under .github/, .coderabbit.yaml and README.md, so a change there runs the suite too, and a renamed
   # file counts by its old path as well as its new one. This job always runs, so the run
   # itself concludes success, which landing-follows-the-bump-checks.yml reads. It fails closed: any event
-  # but a pull request, or a file list it cannot read, runs everything.
+  # but a pull request, or a file list it cannot read, runs everything; and when Scope itself fails or times
+  # out, the test jobs still run, so a required check can be skipped only by an explicit run=false.
   scope:
     name: Scope
     runs-on: ubuntu-latest
@@ -66,7 +68,7 @@ jobs:
           run=false
           while IFS= read -r f; do
             case "$f" in
-              scripts/*|schema/*|tests/*|lib/*|vocab/*|package.json|pnpm-lock.yaml|vitest.config.js|LICENSE|.github/*|.coderabbit.yaml|README.md) run=true ;;
+              scripts/*|schema/*|tests/*|lib/*|vocab/*|package.json|pnpm-lock.yaml|vitest.config.js|LICENSE|rename/*|.github/*|.coderabbit.yaml|README.md) run=true ;;
             esac
           done <<< "$files"
           [ -z "$files" ] && run=true
@@ -76,7 +78,7 @@ jobs:
   unit-tests:
     name: Unit Tests
     needs: scope
-    if: needs.scope.outputs.run == 'true'
+    if: ${{ !cancelled() && (needs.scope.result != 'success' || needs.scope.outputs.run == 'true') }}
     runs-on: ubuntu-latest
 
     steps:
@@ -138,7 +140,7 @@ jobs:
   vocab-tests:
     name: Vocabulary & NLP Tests
     needs: scope
-    if: needs.scope.outputs.run == 'true'
+    if: ${{ !cancelled() && (needs.scope.result != 'success' || needs.scope.outputs.run == 'true') }}
     runs-on: ubuntu-latest
     
     steps:
@@ -233,7 +235,7 @@ jobs:
     runs-on: ubuntu-latest
     # Runs beside the unit tests rather than after them, so the run's wall time is the longest job's.
     needs: scope
-    if: needs.scope.outputs.run == 'true'
+    if: ${{ !cancelled() && (needs.scope.result != 'success' || needs.scope.outputs.run == 'true') }}
     
     steps:
       - name: Checkout repository
@@ -280,6 +282,7 @@ jobs:
     name: Integration Tests
     runs-on: ubuntu-latest
     needs: [unit-tests, vocab-tests]
+    if: ${{ !cancelled() && needs.unit-tests.result == 'success' && needs.vocab-tests.result == 'success' }}
     
     steps:
       - name: Checkout repository
