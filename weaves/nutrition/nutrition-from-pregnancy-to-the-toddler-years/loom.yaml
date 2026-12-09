@@ -1,0 +1,14 @@
+slug: nutrition-from-pregnancy-to-the-toddler-years
+title: Nutrition from pregnancy to the toddler years
+kind: unit
+summary: Read the Guidelines' calorie changes for pregnancy and lactation, read the weight gain ranges
+  by prepregnancy BMI, name the intake values that rise in pregnancy, read the Guidelines' steps for feeding
+  in the first year, and read a young...
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: nutrition-and-physical-activity
+  type: follows
+  strength: 1.0

@@ -1,0 +1,23 @@
+slug: sparring-readiness
+title: Before you spar
+kind: unit
+summary: 'This unit covers knowledge for before sparring, never sparring itself: what injury studies count
+  about where boxing injuries fall and what they leave open about head impacts, headguards and the long
+  term; the three kinds of sparring as...'
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: going-further-in-a-club
+  type: follows
+  strength: 1.0
+- targetSlug: defense
+  type: follows
+  strength: 1.0
+- targetSlug: looking-after-yourself
+  type: follows
+  strength: 1.0
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

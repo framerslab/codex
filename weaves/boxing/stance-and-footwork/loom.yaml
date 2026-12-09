@@ -1,0 +1,17 @@
+slug: stance-and-footwork
+title: Stance and footwork, the bodies' way
+kind: unit
+summary: This unit covers balance, the boxing stance and guard with the errors Boxing Canada and England
+  Boxing name, the four basic moves and circling, the orthodox and southpaw stances, pendulum steps, and
+  the side step and the pivots. The first...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: first-lesson
+  type: follows
+  strength: 1.0
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

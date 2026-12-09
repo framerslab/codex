@@ -1,0 +1,52 @@
+id: quarry-codex
+title: Quarry Codex
+subjects:
+- id: mathematics
+  title: Mathematics
+  broader: []
+- id: sport
+  title: Sport
+  broader: []
+- id: computing
+  title: Computing
+  broader: []
+- id: food-and-nutrition
+  title: Food and nutrition
+  broader: []
+entries:
+- slug: college-algebra
+  home: mathematics
+  subjects:
+  - mathematics
+  requires: []
+- slug: trigonometry
+  home: mathematics
+  subjects:
+  - mathematics
+  requires:
+  - college-algebra
+- slug: boxing
+  home: sport
+  subjects:
+  - sport
+  requires: []
+- slug: mma
+  home: sport
+  subjects:
+  - sport
+  requires: []
+- slug: programming-in-python
+  home: computing
+  subjects:
+  - computing
+  requires: []
+- slug: computer-science-foundations
+  home: computing
+  subjects:
+  - computing
+  requires: []
+- slug: nutrition
+  home: food-and-nutrition
+  subjects:
+  - food-and-nutrition
+  requires: []

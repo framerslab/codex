@@ -1,0 +1,14 @@
+slug: kicks
+title: Kicks
+kind: unit
+summary: This unit covers kicks as the US Army's combatives manual, TC 3-25.150, gives them. Its lessons
+  go through the push kick, thrown slowly in the air after a check of the space around you; the round
+  kick, which a coach teaches before it is...
+tags:
+- mma
+- quarry-school
+- sport
+relationships:
+- targetSlug: punches
+  type: follows
+  strength: 1.0

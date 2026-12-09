@@ -1,0 +1,13 @@
+slug: repeated-work
+title: Repeated work
+kind: unit
+summary: Repeat a block of lines with for and while loops. Choose where a range starts and stops, keep
+  a running total and stop a search at the first match, and predict each result before you run the program.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: decisions
+  type: follows
+  strength: 1.0

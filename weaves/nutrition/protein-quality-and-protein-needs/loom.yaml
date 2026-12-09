@@ -1,0 +1,14 @@
+slug: protein-quality-and-protein-needs
+title: Protein quality and protein needs
+kind: unit
+summary: Name the essential amino acids, tell complete from incomplete protein sources, pair complementary
+  proteins, read a protein quality score, and work out the protein RDA and the Guidelines' protein goal
+  for a made-up adult.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: food-security-and-food-assistance
+  type: follows
+  strength: 1.0

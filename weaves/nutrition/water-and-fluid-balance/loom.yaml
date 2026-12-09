@@ -1,0 +1,13 @@
+slug: water-and-fluid-balance
+title: Water and fluid balance
+kind: unit
+summary: Name water's jobs in the body, add up a day's water in and water out, read the water in foods,
+  and follow how thirst, the kidneys and sodium keep the balance.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: major-and-trace-minerals
+  type: follows
+  strength: 1.0

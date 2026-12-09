@@ -1,0 +1,13 @@
+slug: food-security-and-food-assistance
+title: Food security and food assistance
+kind: unit
+summary: Name the four ranges of food security, tell food insecurity from hunger, classify a made-up household
+  from its survey answers, read the national figures, and name the federal food assistance programs.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: claims-on-food-labels-and-dietary-supplements
+  type: follows
+  strength: 1.0

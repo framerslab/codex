@@ -1,0 +1,10 @@
+slug: programming-in-python
+title: Programming in Python
+kind: course
+description: Write and run short Python programs, trace how values change and use error messages to fix
+  a line.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

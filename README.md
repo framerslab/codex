@@ -5,9 +5,16 @@
 
 # Quarry Codex
 
-**Humanity's knowledge, distilled.** Short notes in plain Markdown, for people and for language models. [Browse them at frame.dev/codex](https://frame.dev/codex/).
+**Humanity's knowledge, distilled.** Short notes and 1-to-1 Simple Editions mirrored from [Quarry School](https://quarry.school) in plain OpenQuarry Markdown, for people and for language models.
 
-For depth, [Quarry School](https://quarry.school) teaches full courses in the same format. Their files are in [quarry-courses](https://github.com/framerslab/quarry-courses).
+<p align="center">
+  <a href="https://quarry.school">Quarry School (Live)</a> ·
+  <a href="https://github.com/framerslab/quarry-courses">Quarry Courses (Live)</a> ·
+  <a href="https://openquarry.dev">OpenQuarry Format (Live)</a> ·
+  <a href="https://quarry.space">Quarry Space (Coming Soon — Q2 2027)</a>
+</p>
+
+For full interactive lessons, diagrams, audio, and practice, visit [Quarry School](https://quarry.school). Full CC BY 4.0 Markdown course files live in [quarry-courses](https://github.com/framerslab/quarry-courses).
 
 *The OS for humans, the codex of humanity.*
 
@@ -28,7 +35,7 @@ file after it writes. Coverage is line coverage, rounded down. Nothing here is a
 [![Version](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fframerslab%2Fcodex%40badges%2Fversion.json)](package.json)
 [![Licence](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fframerslab%2Fcodex%40badges%2Flicence.json)](LICENSE)
 
-[Browse](https://frame.dev/codex) • [Documentation](docs/DEVELOPMENT.md) • [Contributing](docs/contributing/how-to-submit.md) • [Changelog](docs/CHANGELOG_SYSTEM.md) • [Security](SECURITY.md) • [Discord](https://wilds.ai/discord)
+[Quarry School](https://quarry.school) • [OpenQuarry](https://openquarry.dev) • [Quarry Space (Q2 2027)](https://quarry.space) • [Documentation](docs/DEVELOPMENT.md) • [Contributing](docs/contributing/how-to-submit.md) • [Changelog](docs/CHANGELOG_SYSTEM.md) • [Security](SECURITY.md) • [Discord](https://wilds.ai/discord)
 
 </div>
 
@@ -36,23 +43,24 @@ file after it writes. Coverage is line coverage, rounded down. Nothing here is a
 
 ## Overview
 
-This repository holds the Quarry Codex notes, and [frame.dev/codex](https://frame.dev/codex/) displays them. Each note is an OpenQuarry Markdown file with frontmatter, versioned in this repository and free to reuse under CC BY 4.0.
+This repository holds **Quarry Codex**, mirroring Quarry School's CC BY 4.0 admitted courses 1-to-1 in [OpenQuarry](https://openquarry.dev) Markdown (`fabric.yaml`, `catalogue.yaml`, `codex-connections.json`, and `weaves/<course>/<unit>/<lesson>.md`), free to reuse under CC BY 4.0.
 
-This repository contains:
+- **1-to-1 Weave Hierarchy & Connections** — Every admitted Quarry School course is a `weave` (`weave.yaml`), every unit is a `loom` (`loom.yaml`), and every lesson is a `thread` (`*.md`) carrying full prerequisite, parallel-course, and lesson-to-lesson connections (`relationships` + `codex-connections.json`).
+- **Automated Simple Editions Sync** — On every green Quarry School release, `.github/workflows/codex-sync.yml` builds and validates this tree with `openquarry check` and opens a sync PR (`ci/sync-quarry-school`). Units with signed passing `*.simple.json` files publish as full **Simple Editions**; admitted units awaiting simple versions publish as concise **Distilled Summaries** and upgrade automatically as soon as their simple versions finalize.
+- **Legacy Personal Notes Archive** — Legacy personal docs and wiki files previously under `weaves/` are preserved with a SHA-256 manifest in private `framerslab/codex-internal/deprecated/codex-legacy/`.
+- **LLM + Human Friendly** — YAML frontmatter, OpenQuarry schema compliance, deterministic UUIDs, and automated NLP indexing (`auto-index.yml`).
 
-- **Pure content** - [Weaves](./weaves) (top-level directories), looms (any folder inside a weave), threads (markdown files), tags, and schemas
-- **Markdown-only** - The primary source of truth (OpenQuarry ingests any file type and serializes to markdown)
-- **No UI** - The viewer interface lives at [frame.dev/codex](https://frame.dev/codex)
-- **LLM-optimized** - Structured for knowledge graph ingestion by OpenQuarry and other AI systems
-- **AI + Human Friendly** - YAML frontmatter, semantic embeddings, and beautiful rendering for optimal consumption by both machines and people
+**📚 Browse the knowledge weaves:** All synced course weaves live in [`/weaves`](./weaves), with full cross-course graph data in [`codex-connections.json`](./codex-connections.json).
 
-**📚 Browse the knowledge weaves:** All content is organized in the [`/weaves`](./weaves) directory.
+### The Quarry Ecosystem
 
-### Quarry Codex, Quarry School and OpenQuarry
-
-- **Quarry Codex**: this repository. Distilled notes, curated and version-controlled.
-- **Quarry School**: full courses in the same format at [quarry.school](https://quarry.school), with their files in [quarry-courses](https://github.com/framerslab/quarry-courses) under CC BY 4.0.
-- **OpenQuarry**: the open format both follow, documented at [openquarry.dev](https://openquarry.dev). Its schemas for weaves, looms and threads are in [schema/](schema/), and the Quarry app at [quarry.space](https://quarry.space) reads and writes it.
+| Product | Destination | Role | Status |
+|---|---|---|---|
+| **Quarry School** | [quarry.school](https://quarry.school) | Free interactive courses, diagrams, audio, and practice | Live |
+| **Quarry Codex** | [framerslab/codex](https://github.com/framerslab/codex) (this repository) | 1-to-1 Simple Editions and connected knowledge graph synced from Quarry School on release | Live |
+| **Quarry Courses** | [framerslab/quarry-courses](https://github.com/framerslab/quarry-courses) | Full CC BY 4.0 OpenQuarry Markdown source for Quarry School's courses | Live |
+| **OpenQuarry** | [openquarry.dev](https://openquarry.dev) · [framerslab/openquarry](https://github.com/framerslab/openquarry) | Open Markdown schema (`fabric`/`weave`/`loom`/`thread`) & CLI validator | Live |
+| **Quarry Space** | [quarry.space](https://quarry.space) | Self-organizing, offline-first personal notes app built on OpenQuarry | **Coming Soon — Q2 2027** |
 
 **Schema**: Quarry Codex follows the [OpenQuarry format](schema/) for weaves, looms, and threads. Looms are now inferred from folders (no `looms/` or `strands/` prefixes required) and threads are any markdown files within a weave.
 Thread frontmatter now supports both `extractiveSummary` (deterministic NLP) and `aiSummary` (LLM) fields, plus a `notes` array for short bullet annotations that surface inside the Frame.dev viewer.

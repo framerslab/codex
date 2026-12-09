@@ -1,0 +1,13 @@
+slug: define-your-own-objects
+title: Define your own objects
+kind: unit
+summary: Write a class for a seed packet, make objects from it, give it methods, keep each object's values
+  apart from the values the class shares, and build a second class on the first.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: functions
+  type: follows
+  strength: 1.0

@@ -1,0 +1,13 @@
+slug: text-work-in-small-steps
+title: Text work in small steps
+kind: unit
+summary: Trim the spaces a person typed, cut a line into pieces, join pieces back with a separator, find
+  and replace a fragment, and bring typed categories to one form before comparing them.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: quantities-and-text
+  type: follows
+  strength: 1.0

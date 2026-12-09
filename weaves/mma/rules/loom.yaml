@@ -1,0 +1,14 @@
+slug: rules
+title: What MMA's rules allow
+kind: unit
+summary: This unit covers what the rules of mixed martial arts (MMA) allow, who writes them and who decides
+  how they apply. Its lessons give what the amateur rules set for a bout, the fouls of a professional
+  bout, what a novice may not do, and...
+tags:
+- mma
+- quarry-school
+- sport
+relationships:
+- targetSlug: first-class
+  type: follows
+  strength: 1.0

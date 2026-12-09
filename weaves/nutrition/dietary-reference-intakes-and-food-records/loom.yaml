@@ -1,0 +1,14 @@
+slug: dietary-reference-intakes-and-food-records
+title: Dietary Reference Intakes and food records
+kind: unit
+summary: Name the four Dietary Reference Intakes, tell the EAR from the RDA, work out a share of calories
+  against the macronutrient ranges, read a made-up food record, and compare a made-up three-day average
+  with a range.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: the-dietary-guidelines-for-americans
+  type: follows
+  strength: 1.0

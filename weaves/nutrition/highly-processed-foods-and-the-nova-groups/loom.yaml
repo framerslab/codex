@@ -1,0 +1,14 @@
+slug: highly-processed-foods-and-the-nova-groups
+title: Highly processed foods and the NOVA groups
+kind: unit
+summary: Name the four NOVA groups, place a food in its group, spot an ultra-processed food on its ingredient
+  list, tell a processed food from an ultra-processed one, and read what the Dietary Guidelines say about
+  highly processed foods.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: essential-fatty-acids-and-omega-3s
+  type: follows
+  strength: 1.0

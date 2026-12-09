@@ -1,0 +1,10 @@
+slug: sequences
+title: Sequences
+kind: unit
+summary: 'A sequence is a list of numbers in order. This unit covers the two kinds of formula for one:
+  an explicit formula, which gives any term from its position alone, and a recursive formula, which builds
+  each term from the terms before it. It...'
+tags:
+- college-algebra
+- mathematics
+- quarry-school

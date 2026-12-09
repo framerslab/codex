@@ -1,0 +1,10 @@
+slug: computer-science-foundations
+title: Computer Science Foundations
+kind: course
+description: Use bits to represent two states, numbers, characters and tiny pictures. Trace how a change
+  in the rules changes what the same bits mean.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

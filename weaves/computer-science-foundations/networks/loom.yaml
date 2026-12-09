@@ -1,0 +1,14 @@
+slug: networks
+title: Networks
+kind: unit
+summary: Send a message as numbered pieces on paper, the way data crosses the internet in packets. Put
+  pieces back in order, notice a missing one, acknowledge what arrived and ignore a copy that arrives
+  twice.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: algorithms-on-paper
+  type: follows
+  strength: 1.0

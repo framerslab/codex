@@ -1,0 +1,13 @@
+slug: claims-on-food-labels-and-dietary-supplements
+title: Claims on food labels and dietary supplements
+kind: unit
+summary: Sort a label claim into its kind, check sodium claims and the healthy claim against FDA's numbers,
+  read a Supplement Facts panel, and name what FDA reviews before a supplement is sold.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: nutrition-from-childhood-to-older-age
+  type: follows
+  strength: 1.0

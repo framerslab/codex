@@ -1,0 +1,10 @@
+slug: zeros-of-polynomial-functions
+title: Zeros of polynomial functions
+kind: unit
+summary: '**The big picture:** Find the inputs that make a polynomial equal zero, and build a polynomial
+  from given zeros. A zero gives a factor; dividing out that factor reduces the problem. This unit builds
+  on polynomial division and prepares you...'
+tags:
+- college-algebra
+- mathematics
+- quarry-school

@@ -1,0 +1,10 @@
+slug: inverse-functions
+title: Inverse functions
+kind: unit
+summary: A function takes an input to an output, and its inverse runs the other way, taking each output
+  back to the input it came from. This unit starts with what that undoing means and what the notation
+  f^{−1} says, then shows how to check that...
+tags:
+- college-algebra
+- mathematics
+- quarry-school

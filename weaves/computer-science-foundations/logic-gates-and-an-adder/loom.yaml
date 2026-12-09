@@ -1,0 +1,14 @@
+slug: logic-gates-and-an-adder
+title: Logic gates and an adder
+kind: unit
+summary: Read the truth tables of AND, OR and NOT gates, trace a circuit of two gates, build other gates
+  from NAND gates alone, add two bits with a half adder, and add two-bit numbers with a chain of full
+  adders.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: reason-with-true-and-false
+  type: follows
+  strength: 1.0
