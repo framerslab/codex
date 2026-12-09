@@ -282,16 +282,21 @@ Frame.dev and OpenQuarry consume this content via:
 3. **Index File** - Pre-compiled `index.json` for search
 
 ```javascript
-// Example: Fetch a strand (file at any depth inside a weave)
+// Example: Fetch a lesson thread (file inside a course weave)
 const response = await fetch(
-  'https://raw.githubusercontent.com/framerslab/codex/master/weaves/wiki/architecture/overview.md'
+  'https://raw.githubusercontent.com/framerslab/codex/master/weaves/college-algebra/exponential-functions/compound-interest.md'
 );
+if (!response.ok) {
+  throw new Error(`Failed to fetch lesson: ${response.status} ${response.statusText}`);
+}
 const content = await response.text();
 ```
 
-### Using Quarry as the Codex Viewer
+### Browsing Quarry Codex Across the Ecosystem
 
-The primary UI for browsing Quarry Codex is [Quarry](https://frame.dev/quarry) at [`https://frame.dev/codex`](https://frame.dev/codex):
+- **Interactive lessons & practice:** [Quarry School](https://quarry.school) (`quarry.school`)
+- **Open schema & validator CLI:** [OpenQuarry](https://openquarry.dev) (`openquarry.dev`)
+- **Personal offline-first viewer & workspace:** [Quarry Space](https://quarry.space) — **Coming Soon (Q2 2027)**
 
 - **Browse**: Tree + outline view with loom/strand badges
 - **Search**: NLP-enhanced client-side search (names + content, typo-tolerant)

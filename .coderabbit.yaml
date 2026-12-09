@@ -6,6 +6,7 @@ reviews:
   # The search index files the index publish builds and commits (auto-index.yml, its add-paths): generated, so no review
   # reads them, in the index pull request or in any other. A pattern that starts with ! excludes.
   path_filters:
+    - '!index.json'
     - '!codex-index.json'
     - '!codex-search.json'
     - '!codex-report.json'
