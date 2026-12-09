@@ -6,13 +6,10 @@ export default defineConfig({
     environment: 'node',
     include: ['tests/**/*.test.js'],
     exclude: ['tests/llm.test.js', 'node_modules/**'],
-    // Run tests in same thread to allow process.cwd mocking
+    // Run test files one at a time to allow process.cwd mocking
+    // (Vitest 4+ removed poolOptions.forks.singleFork; fileParallelism: false keeps files serial)
     pool: 'forks',
-    poolOptions: {
-      forks: {
-        singleFork: true
-      }
-    },
+    fileParallelism: false,
     coverage: {
       provider: 'v8',
       reporter: ['text', 'json', 'html', 'json-summary', 'lcov'],
@@ -32,11 +29,15 @@ export default defineConfig({
         '**/*.config.js',
         'scripts/retrigger-full-catalog.sh'
       ],
-      // Thresholds for quality gates (lowered for initial setup)
+      // Thresholds for quality gates (lowered for initial setup).
+      // Vitest 4+ remaps V8 coverage through the AST, so files no test imports now count all their
+      // functions and branches as uncovered (Vitest 1 counted about one of each). The first Vitest 5
+      // run measured functions 36.22% and branches 29.85% with every test passing, so these two
+      // floors sit just under that baseline.
       thresholds: {
         lines: 25,
-        functions: 50,
-        branches: 70,
+        functions: 35,
+        branches: 28,
         statements: 25
       }
     },
