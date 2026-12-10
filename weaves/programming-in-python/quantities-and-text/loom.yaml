@@ -1,0 +1,9 @@
+slug: quantities-and-text
+title: Quantities and text
+kind: unit
+summary: Calculate with numbers, select part of a string and format a line of output. Predict each result
+  before you run the program.
+tags:
+- computing
+- programming-in-python
+- quarry-school

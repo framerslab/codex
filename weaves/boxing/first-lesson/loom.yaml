@@ -1,0 +1,14 @@
+slug: first-lesson
+title: Your first boxing lesson
+kind: unit
+summary: This unit covers how to wrap your hands, how to stand in a boxing stance with your guard up,
+  how to move with the step and slide, the six numbered punches thrown in the air, the first defenses
+  against a jab, and what happens in a first...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

@@ -1,0 +1,13 @@
+slug: how-food-is-broken-down-and-absorbed
+title: How food is broken down and absorbed
+kind: unit
+summary: Follow food through the GI tract, name what proteins, fats and carbohydrates are broken into,
+  match each juice to its organ, and say where nutrients are absorbed.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: how-nutrition-science-works
+  type: follows
+  strength: 1.0

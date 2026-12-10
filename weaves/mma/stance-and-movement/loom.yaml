@@ -1,0 +1,14 @@
+slug: stance-and-movement
+title: The MMA stance and movement
+kind: unit
+summary: This unit covers the MMA stance and how to move in it, as the US Army's combatives manual, TC
+  3-25.150, gives them. Its lessons go through a warm-up from the manual, the fighting stance and how
+  to check it in a mirror, short steps in four...
+tags:
+- mma
+- quarry-school
+- sport
+relationships:
+- targetSlug: rules
+  type: follows
+  strength: 1.0

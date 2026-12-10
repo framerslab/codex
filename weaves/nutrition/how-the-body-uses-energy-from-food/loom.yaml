@@ -1,0 +1,13 @@
+slug: how-the-body-uses-energy-from-food
+title: How the body uses energy from food
+kind: unit
+summary: Tell breakdown from building, follow food energy into ATP, name the three stages of breakdown,
+  say how the body stores extra energy, and say what the body does between meals.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: carbohydrates-fats-and-protein
+  type: follows
+  strength: 1.0

@@ -131,7 +131,7 @@ describe('the index publish job opens a pull request into master, and pushes not
     const download = stepUsing(publish.steps, 'actions/download-artifact');
     expect(download.with.name).toBe(upload.with.name);
     const archived = listed(upload.with.path).sort();
-    expect(archived).toEqual(['codex-blocks.json', 'codex-index.json', 'codex-report.json', 'codex-search.json']);
+    expect(archived).toEqual(['codex-blocks.json', 'codex-index.json', 'codex-report.json', 'codex-search.json', 'index.json']);
     expect(listed(create()?.with['add-paths']).sort()).toEqual(archived);
     const tracked = execFileSync('git', ['ls-files', '--', ...archived], { cwd: path.join(__dirname, '..'), encoding: 'utf8' })
       .split('\n')

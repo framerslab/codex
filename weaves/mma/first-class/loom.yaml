@@ -1,0 +1,14 @@
+slug: first-class
+title: Your first MMA class
+kind: unit
+summary: This unit covers your first mixed martial arts class, from the questions to ask a coach to what
+  to look for in a gym before you join. It sets out how the US Army's combatives manual orders its training,
+  what to bring and wear, and how to...
+tags:
+- mma
+- quarry-school
+- sport
+relationships:
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

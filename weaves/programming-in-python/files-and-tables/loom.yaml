@@ -1,0 +1,14 @@
+slug: files-and-tables
+title: Files and tables
+kind: unit
+summary: Find a file from the folder a program runs in, write text to a file and read it back, read a
+  table of comma-separated rows, turn its numbers from text into numbers on purpose, and write a summary
+  table back.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: functions
+  type: follows
+  strength: 1.0

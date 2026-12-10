@@ -1,0 +1,13 @@
+slug: body-weight-and-its-measures
+title: Body weight and its measures
+kind: unit
+summary: Work out a body mass index, read its categories and what it leaves out, name the ways body fat
+  is measured, work out a waist-to-hip ratio, and name what influences how much people eat.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: how-the-body-uses-energy-from-food
+  type: follows
+  strength: 1.0

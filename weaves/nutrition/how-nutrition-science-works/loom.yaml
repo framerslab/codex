@@ -1,0 +1,14 @@
+slug: how-nutrition-science-works
+title: How nutrition science works
+kind: unit
+summary: Name the steps of the scientific method, sort a study by its type, tell an observation from a
+  cause, follow the evidence-based approach behind nutrition guidelines, and check where a nutrition claim
+  comes from.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: dietary-reference-intakes-and-food-records
+  type: follows
+  strength: 1.0

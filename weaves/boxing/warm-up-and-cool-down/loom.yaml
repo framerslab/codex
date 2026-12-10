@@ -1,0 +1,14 @@
+slug: warm-up-and-cool-down
+title: Warm-up, cool-down and mobility
+kind: unit
+summary: This unit covers how a boxing session is laid out, from a short introduction through to a closing
+  talk, with the length each part takes. It then sets out a warm-up in two parts, general first and then
+  boxing-specific, and a cool-down that...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

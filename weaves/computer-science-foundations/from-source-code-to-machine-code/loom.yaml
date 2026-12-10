@@ -1,0 +1,14 @@
+slug: from-source-code-to-machine-code
+title: From source code to machine code
+kind: unit
+summary: Translate a line written with names into the Pocket computer's instructions, compile a whole
+  program before it runs, interpret a program one line at a time, weigh the two approaches, and translate
+  one line for two different machines.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: instructions-and-running-programs
+  type: follows
+  strength: 1.0

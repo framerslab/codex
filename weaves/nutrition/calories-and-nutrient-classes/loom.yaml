@@ -1,0 +1,13 @@
+slug: calories-and-nutrient-classes
+title: Calories and the six classes of nutrients
+kind: unit
+summary: Name the six classes of nutrients, read the Calories line of a label and work out calories from
+  grams of carbohydrate, protein and fat.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: food-nutrients-and-measurements
+  type: follows
+  strength: 1.0

@@ -11,6 +11,7 @@
  */
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 import matter from 'gray-matter';
 import yaml from 'js-yaml';
 
@@ -148,6 +149,33 @@ function processBlocks(strandPath, title, blocks) {
   blocksIndex.strands[strandPath] = strandBlocks;
 }
 
+const toTagList = (value) => {
+  if (Array.isArray(value)) return value;
+  if (typeof value === 'string') return [value];
+  return [];
+};
+
+export function extractTags(fmData = {}) {
+  const taxonomy = fmData?.taxonomy || {};
+  const raw = [
+    ...toTagList(fmData?.tags),
+    ...toTagList(taxonomy.topics),
+    ...toTagList(taxonomy.subtopics),
+    ...toTagList(taxonomy.topic),
+    ...toTagList(taxonomy.subtopic),
+  ];
+  const seen = new Set();
+  const out = [];
+  for (const item of raw) {
+    if (typeof item !== 'string') continue;
+    const cleaned = item.trim();
+    if (!cleaned || seen.has(cleaned)) continue;
+    seen.add(cleaned);
+    out.push(cleaned);
+  }
+  return out;
+}
+
 function loadStrand(filePath) {
   const raw = read(filePath);
   const fm = matter(raw);
@@ -155,7 +183,7 @@ function loadStrand(filePath) {
   const title = fmData.title || path.basename(filePath, '.md');
   const summary = fmData.summary || '';
   const slug = fmData.slug || path.basename(filePath, '.md');
-  const tags = (fmData.taxonomy?.topic || []).concat(fmData.taxonomy?.subtopic || []);
+  const tags = extractTags(fmData);
   const strandPath = path.relative(ROOT, filePath).replace(/\\/g, '/');
 
   // Process block-level tags from frontmatter
@@ -254,7 +282,7 @@ function walkWeaveDirectory({ weaveDir, weaveSlug, weaveNode, flat }) {
   weaveNode.looms = Array.from(loomMap.values()).sort((a, b) => a.title.localeCompare(b.title));
 }
 
-function buildIndex() {
+function buildIndex({ lightweightOnly = false } = {}) {
   const tags = loadYAML(TAGS_FILE) || {};
   const tree = [];
   const flat = [];
@@ -285,7 +313,7 @@ function buildIndex() {
 
   const now = new Date().toISOString();
 
-  // Build main index
+  // Build main lightweight index
   const index = {
     generatedAt: now,
     tags,
@@ -296,10 +324,12 @@ function buildIndex() {
   fs.writeFileSync(outPath, JSON.stringify(index, null, 2), 'utf8');
   console.log(`✅ Wrote ${outPath} with ${flat.length} threads.`);
 
-  // Also write as codex-index.json for consistency
-  const codexIndexPath = path.join(ROOT, 'codex-index.json');
-  fs.writeFileSync(codexIndexPath, JSON.stringify(index, null, 2), 'utf8');
-  console.log(`✅ Wrote ${codexIndexPath}`);
+  // Write legacy codex-index.json only when not invoked in --lightweight-only mode
+  if (!lightweightOnly) {
+    const codexIndexPath = path.join(ROOT, 'codex-index.json');
+    fs.writeFileSync(codexIndexPath, JSON.stringify(index, null, 2), 'utf8');
+    console.log(`✅ Wrote ${codexIndexPath}`);
+  }
 
   // Build blocks index
   blocksIndex.generatedAt = now;
@@ -319,6 +349,9 @@ function buildIndex() {
   console.log(`      - Pending suggestions: ${blocksIndex.stats.pendingSuggestions}`);
 }
 
-buildIndex();
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) {
+  buildIndex({ lightweightOnly: process.argv.includes('--lightweight-only') });
+}
 
 

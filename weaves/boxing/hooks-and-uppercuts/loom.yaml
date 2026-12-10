@@ -1,0 +1,14 @@
+slug: hooks-and-uppercuts
+title: Hooks and uppercuts
+kind: unit
+summary: This unit covers the hooks and the uppercuts of the lead and the rear hand, to the head and to
+  the body, and the blocks against them to the head. The first lesson holds England Boxing's handbook's
+  points and named errors for the lead...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: straight-punches
+  type: follows
+  strength: 1.0

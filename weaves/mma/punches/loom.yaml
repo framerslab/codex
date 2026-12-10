@@ -1,0 +1,14 @@
+slug: punches
+title: Punches and covers in the MMA stance
+kind: unit
+summary: This unit covers the punches of the US Army's combatives manual, TC 3-25.150, all thrown in the
+  air from the stance of unit 4. Its lessons go through the jab, the cross, the hook and the uppercut,
+  the front cover against a cross and the...
+tags:
+- mma
+- quarry-school
+- sport
+relationships:
+- targetSlug: stance-and-movement
+  type: follows
+  strength: 1.0

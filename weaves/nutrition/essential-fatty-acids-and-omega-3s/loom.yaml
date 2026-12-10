@@ -1,0 +1,13 @@
+slug: essential-fatty-acids-and-omega-3s
+title: Essential fatty acids and omega-3s
+kind: unit
+summary: Tell essential from nonessential fatty acids, read an omega name, name the three main omega-3s,
+  read the recommended amounts of ALA, and find food sources of omega-3s.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: wasted-food-and-sustainable-food-systems
+  type: follows
+  strength: 1.0

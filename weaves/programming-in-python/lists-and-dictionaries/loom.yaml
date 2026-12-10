@@ -1,0 +1,13 @@
+slug: lists-and-dictionaries
+title: Lists and dictionaries
+kind: unit
+summary: 'Keep many values under one name: a list in order, and a dictionary by key. Change an item, look
+  up a key, count repeated labels, and choose the right one for a job.'
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: repeated-work
+  type: follows
+  strength: 1.0

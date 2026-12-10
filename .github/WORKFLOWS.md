@@ -32,8 +32,8 @@ Weekly changelog, weekly @framers/* bump, AI block tags by hand
 - Repository dispatch (frame-deploy-complete)
 
 **Purpose:**
-Builds the search index files, `codex-index.json`, `codex-search.json` and `codex-report.json`, and on `master` publishes them through one pull request:
-- The build-index job builds the three files and archives them with the tracked `codex-blocks.json`, which none of its steps rebuilds: `npm run build:index` does, and it also rewrites `codex-index.json` in its older shape, so the block index stays as last committed. On any other branch the run stops there
+Builds all five search index files (`index.json`, `codex-blocks.json`, `codex-index.json`, `codex-search.json` and `codex-report.json`) and on `master` publishes them through one pull request:
+- The build-index job runs `node ./scripts/build-index.mjs --lightweight-only` to refresh `index.json` and `codex-blocks.json`, followed by `pnpm run index` and `pnpm run build:search` for `codex-index.json`, `codex-report.json`, and `codex-search.json`, then archives all five together. On any other branch the run stops there
 - Neither a push nor a manual dispatch stops on validation errors, since the indexer runs without `--validate`; `npm run index -- --validate` exits 1 on them, and the re-catalog script runs it that way
 - On `master`, the publish-artifacts job checks out `master`'s head and opens or updates one pull request into `master` from `ci/codex-index` carrying them, so the pull request carries the index alone and merges without a conflict even after `master` took an earlier index pull request. It never pushes to `master`, which is protected (below): a commit made in a job has none of the required checks
 - Pushes the branch and opens the pull request with `FRAMERS_BUMP_TOKEN`, as the weekly bump does, so the pull request gets Test Suite and rename-guard. Its commit message carries no skip marker: GitHub starts none of the `pull_request` workflows of a head commit whose message says `[skip ci]`, and the required checks would never report
