@@ -44,7 +44,7 @@ No issue       a change that fits in one pull request (a fix, a review follow-up
 - [ ] **Content type** specified (markdown/code/data/media)
 
 ### Schema Compliance
-- [ ] Follows the appropriate schema (weave/loom/strand)
+- [ ] Follows the appropriate schema (fabric/weave/loom/thread)
 - [ ] All required fields are present
 - [ ] YAML frontmatter is valid (for Markdown files)
 - [ ] File naming follows conventions

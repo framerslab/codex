@@ -1,8 +1,8 @@
 ---
-id: openstrand-architecture-overview
-slug: openstrand-architecture
+id: openquarry-architecture-overview
+slug: openquarry-architecture
 title: OpenQuarry Architecture Overview
-summary: Comprehensive guide to OpenQuarry's knowledge infrastructure, explaining how Weaves, Looms, and Threads work together to create the foundation for Frame Codex
+summary: Comprehensive guide to OpenQuarry's knowledge infrastructure, explaining how Fabrics, Weaves, Looms, and Threads work together to create the foundation for Quarry Codex
 version: 1.0.0
 contentType: markdown
 difficulty: intermediate
@@ -14,23 +14,24 @@ taxonomy:
   topics:
     - architecture
     - getting-started
-tags: [openstrand, architecture, knowledge-graph, weave, loom, strand]
+tags: [openquarry, architecture, knowledge-graph, fabric, weave, loom, thread]
 relationships:
   references:
-    - frame-codex-intro
+    - quarry-codex-intro
     - schema-reference
   seeAlso:
-    - https://openstrand.ai
+    - https://openquarry.dev
+    - https://quarry.school
     - https://frame.dev
 publishing:
   created: 2025-01-15T00:00:00Z
-  updated: 2025-01-15T00:00:00Z
+  updated: 2026-12-10T00:00:00Z
   status: published
 ---
 
 # OpenQuarry Architecture Overview
 
-OpenQuarry is the knowledge infrastructure that powers Frame.dev and Frame Codex. It provides a structured, AI-native way to organize, store, and retrieve humanity's knowledge.
+OpenQuarry is the open knowledge format and infrastructure that powers Quarry School, Quarry Codex, and Frame.dev. It provides a structured, AI-native way to organize, store, and retrieve humanity's knowledge.
 
 ## Core Concepts
 
@@ -64,7 +65,7 @@ OpenQuarry organizes knowledge using four fundamental primitives:
 
 ### Why This Structure?
 
-The Fabric/Weave/Loom/Strand architecture solves several key problems:
+The Fabric/Weave/Loom/Thread architecture solves several key problems:
 
 1. **Isolation**: Weaves are completely independent, preventing knowledge pollution
 2. **Scalability**: Each weave can grow infinitely without affecting others
@@ -82,7 +83,7 @@ across weaves for:
 - Whole-of-corpus synthesis and summarization
 - Global topic maps and knowledge graphs
 
-Fabric-level queries always preserve original weave/loom/strand provenance. OpenQuarry uses this fabric view to let
+Fabric-level queries always preserve original weave/loom/thread provenance. OpenQuarry uses this fabric view to let
 agents and superintelligence move seamlessly across domains while still understanding exactly where every fact came from.
 
 ## How It Works
@@ -91,48 +92,50 @@ agents and superintelligence move seamlessly across domains while still understa
 
 ```
 Fabric (Repository)
-  └── Weave (Universe)
-        └── Loom (Collection / any subdirectory)
-              ├── Strand (Markdown file)
-              ├── Strand (Markdown file)
+  └── Weave (Universe / Course)
+        └── Loom (Collection / Unit / any subdirectory)
+              ├── Thread (Markdown file)
+              ├── Thread (Markdown file)
               └── Loom (Nested subdirectory)
-                    └── Strand (Markdown file)
+                    └── Thread (Markdown file)
 ```
 
-### Example: Frame Ecosystem Weave
+### Example: Course Weave
 
 ```yaml
-# weaves/frame/weave.yaml
-slug: frame
-title: Frame.dev Ecosystem
-description: Complete knowledge base for Frame products and infrastructure
+# weaves/college-algebra/weave.yaml
+slug: college-algebra
+title: College Algebra
+kind: course
+description: Functions, equations, graphs, and algebraic modeling
 ```
 
-This weave contains looms for:
-- OpenQuarry documentation
-- AgentOS guides
-- Frame API reference
-- Architecture patterns
+This weave contains looms (units) for:
+- Power functions and polynomial functions
+- Graphs of polynomial functions
+- Exponential and logarithmic functions
+- Rational functions
 
-💡 **Physical layout**: Loosely structured folders — no `looms/` or `strands/` prefixes are required.
+💡 **Physical layout**: Loosely structured folders — no nested prefix folders are required.
 
 ```
-weaves/frame/
+weaves/college-algebra/
 ├── weave.yaml
-├── overview.md
-├── openstrand/
+├── power-functions-and-polynomial-functions/
 │   ├── loom.yaml
-│   └── architecture.md
-└── guides/agentos/deployment.md
+│   └── polynomial-vocabulary.md
+└── exponential-functions/
+    ├── loom.yaml
+    └── compound-interest.md
 ```
 
-Each folder inside `weaves/frame/` is treated as a loom, and every markdown file (at any depth) is a thread that can reference other threads.
+Each folder inside a weave is treated as a loom, and every markdown file (at any depth) is a thread that can reference other threads.
 
-### Hierarchical Topic Structure (Critical Rule)
+### Hierarchical Topic Structure (Editorial Guidance)
 
-**Folder depth determines topic specificity.** This is a fundamental OpenQuarry principle:
+**Folder depth guides topic specificity.** Keep folder-based browsing and frontmatter `taxonomy.topics` aligned by narrowing topics as you nest content deeper:
 
-> 📐 **Subfolders are SUBTOPICS of their parent folder. Topics MUST become more specific as you go deeper.**
+> **Editorial convention:** Treat subfolders as subtopics of their parent folder, and write more specific `taxonomy.topics` values in deeper folders. Folder structure drives directory browsing, while `taxonomy.topics` drives frontmatter taxonomy; the indexer merges declared and detected topics separately and does not enforce a path-to-topic check.
 
 #### How It Works
 
@@ -141,7 +144,7 @@ weaves/technology/                     # Topic: technology (broad)
 ├── programming/                       # Topic: programming (more specific)
 │   ├── python/                        # Topic: python (even more specific)
 │   │   └── async/                     # Topic: async-python (most specific)
-│   │       └── coroutines.md          # Strand about Python coroutines
+│   │       └── coroutines.md          # Thread about Python coroutines
 │   └── rust/                          # Topic: rust (sibling to python)
 │       └── memory-safety.md
 └── infrastructure/                    # Topic: infrastructure (sibling to programming)
@@ -153,7 +156,7 @@ weaves/technology/                     # Topic: technology (broad)
 - `programming/` is a subtopic of `technology/`
 - `python/` is a subtopic of `programming/`
 - `async/` is a subtopic of `python/`
-- Content in `async/` MUST be about async Python, not general async concepts
+- Content placed in `async/` should focus on async Python rather than general async concepts
 
 #### Topics vs Tags: The Critical Distinction
 
@@ -193,11 +196,11 @@ tags: [python]
 
 #### Why This Matters
 
-1. **AI Navigation**: Superintelligence uses folder structure to understand topic relationships
-2. **Search Precision**: Queries can filter by hierarchy depth for specificity
-3. **Knowledge Graph**: Parent-child topic relationships are inferred from paths
-4. **Validation**: The indexer can detect misplaced content by comparing topics to path
-5. **Learning Paths**: Sequential traversal respects topic dependencies
+1. **AI Navigation**: Folder structure gives readers and models clear parent-child context when browsing
+2. **Search Precision**: Specific frontmatter topics keep taxonomy filters focused
+3. **Knowledge Graph**: Consistent nesting aligns directory browsing with frontmatter taxonomy
+4. **Editorial Review**: Clear folder conventions make misplaced content easy to spot during review (neither `scripts/auto-index.js` nor `scripts/validate.js` compares `taxonomy.topics` against directory paths)
+5. **Learning Paths**: Sequential traversal stays predictable across nested looms
 
 #### Tags Are Free-Form
 
@@ -317,6 +320,6 @@ The system will:
 ## Learn More
 
 - [Schema Reference](./schema-reference.md)
-- [Contributing Guide](../../.github/pull_request_template.md)
-- [Frame Codex](https://frame.dev/codex)
-- [OpenQuarry](https://openstrand.ai)
+- [Contributing Guide](../CONTRIBUTING.md)
+- [Quarry School](https://quarry.school)
+- [OpenQuarry](https://openquarry.dev)

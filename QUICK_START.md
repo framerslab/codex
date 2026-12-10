@@ -1,9 +1,8 @@
-# Frame Codex Quick Start
+# Quarry Codex Quick Start
 
 ## 🚀 Run Initial Catalog (First Time)
 
 ```bash
-cd apps/codex
 npm install
 npm run index -- --validate
 ```
@@ -28,8 +27,7 @@ The run builds the index from master and opens or updates the pull request from 
 ### Option B: Local Script with PR
 
 ```bash
-cd apps/codex
-./scripts/retrigger-full-catalog.sh
+bash scripts/retrigger-full-catalog.sh
 ```
 
 Creates a PR for review. With `AUTO_CATALOG_LAND=true` (or `--land`) the PR gets the `landing` label; it lands after its review comments are read.
@@ -74,7 +72,7 @@ OPENAI_API_KEY=sk-...            # Optional: the AI block enhancement (by hand) 
 **Label re-catalog PRs for landing:**
 ```bash
 # In the shell that runs the re-catalog script
-AUTO_CATALOG_LAND=true ./scripts/retrigger-full-catalog.sh
+AUTO_CATALOG_LAND=true bash scripts/retrigger-full-catalog.sh
 ```
 
 The `landing` label marks a PR whose checks and guards passed; a maintainer lands it after the comment pass.
@@ -83,12 +81,12 @@ The `landing` label marks a PR whose checks and guards passed; a maintainer land
 
 ## 📚 Full Documentation
 
-- **[DEVELOPMENT.md](./docs/DEVELOPMENT.md)** - Complete dev guide
-- **[RECATALOG_GUIDE.md](./docs/RECATALOG_GUIDE.md)** - Re-catalog details
-- **[how-to-submit.md](./docs/contributing/how-to-submit.md)** - Contributor guide
-- **[submission-schema.md](./docs/contributing/submission-schema.md)** - Schema reference
+- **[README.md](./README.md)** - Overview, workflows, and ecosystem guide
+- **[openquarry-architecture.md](./docs/openquarry-architecture.md)** - OpenQuarry four-tier architecture (`fabric` / `weave` / `loom` / `thread`)
+- **[schema-reference.md](./docs/schema-reference.md)** - Fabric, weave, loom, thread, and catalogue schema reference
+- **[CONTRIBUTING.md](./CONTRIBUTING.md)** - Contributor workflow and quality guidelines
 
 ---
 
-*Frame Codex: The OS for humans, the codex of humanity.*
+*Quarry Codex: The OS for humans, the codex of humanity.*
 

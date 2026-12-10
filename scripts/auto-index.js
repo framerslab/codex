@@ -1047,9 +1047,9 @@ class CodexIndexer {
       console.warn('⚠️ SQL cache unavailable, running full index:', error.message);
     }
     
-    // Collect all files first
+    // Collect all files first (only knowledge weaves are indexed)
     const allFiles = [];
-    const dirs = ['weaves', 'schema', 'docs', 'wiki'];
+    const dirs = ['weaves'];
     
     const collectFiles = (dir) => {
       const entries = fs.readdirSync(dir, { withFileTypes: true });
