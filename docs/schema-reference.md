@@ -24,26 +24,50 @@ publishing:
 
 # OpenQuarry Schema Reference
 
-This document provides the complete schema reference for all Quarry Codex and OpenQuarry content types (`fabric`, `weave`, `loom`, `thread`, and `catalogue`).
+This document provides the complete schema reference for all Quarry Codex and OpenQuarry content types (`fabric`, `weave`, `loom`, `thread`, and `catalogue`). The YAML schema files under [`schema/`](../schema/) are the authoritative contract.
 
-## Weave Schema
+## Fabric Schema
 
-A Weave represents a complete, self-contained universe of knowledge.
+A Fabric is the top-level repository or directory containing `weaves/`. Its root manifest (`fabric.yaml`) is optional: a directory or repository holding `weaves/` is a fabric with or without `fabric.yaml`, and a missing manifest reads as version `1`. `.quarry/vault.json` stores per-device app state and is separate from `fabric.yaml`.
 
-### Required Fields
+Authoritative schema: [`schema/fabric.schema.yaml`](../schema/fabric.schema.yaml).
 
-- `slug` (string): Unique identifier, lowercase with hyphens
-- `title` (string): Human-readable name
-- `description` (string): Comprehensive description
+### Required Fields (when `fabric.yaml` is present)
+
+- `format` (string, const): Must be `openquarry`
+- `version` (integer, enum): `1` or `2`
+  - `1`: Pre-rename file names (`weave.yaml`, `loom.yaml`, `strand.schema.yaml`, with `looms/` and `strands/` prefix folders accepted)
+  - `2`: Thread file names (`thread.schema.yaml`, with `looms/` and `strands/` prefix folders accepted on read)
+  - Readers refuse a fabric whose version they do not support.
 
 ### Optional Fields
 
-- `maintainedBy` (object): Maintainer information
-  - `name` (string): Name of person or organization
-  - `url` (string): Contact or website URL
-- `license` (string): Content license (default: MIT)
+- `name` (string): Display name for the fabric
+
+### Example
+
+```yaml
+format: openquarry
+name: Quarry Codex
+version: 2
+```
+
+## Weave Schema
+
+A Weave represents a complete, self-contained universe of knowledge. Authoritative schema: [`schema/weave.schema.yaml`](../schema/weave.schema.yaml).
+
+### Required Fields
+
+- `slug` (string): Unique identifier, lowercase letters, digits, and hyphens (`^[a-z0-9-]+$`)
+- `title` (string): Human-readable name (minimum 3 characters)
+- `description` (string): Comprehensive description (required by `npm run validate`; optional in `schema/weave.schema.yaml`)
+
+### Optional Fields
+
+- `maintainedBy` (string): Name of person or organization maintaining the weave
+- `license` (string): Content license (default: `MIT`)
 - `tags` (array): Categorization tags from controlled vocabulary
-- `kind` (string): What the weave is, as one lowercase word. A weave of kind `course` is a course
+- `kind` (string): What the weave is, as one lowercase word (`^[a-z][a-z0-9-]*$`). A weave of kind `course` is a course
 
 ### Example
 
@@ -51,9 +75,7 @@ A Weave represents a complete, self-contained universe of knowledge.
 slug: frame
 title: Frame.dev Ecosystem
 description: Comprehensive knowledge base for Frame.dev products and infrastructure
-maintainedBy:
-  name: Frame.dev Team
-  url: https://frame.dev
+maintainedBy: Frame.dev Team
 license: MIT
 tags:
   - technology
@@ -63,21 +85,21 @@ tags:
 
 ## Loom Schema
 
-A Loom is a curated collection of related threads within a weave.
+A Loom is a curated collection of related threads within a weave. Authoritative schema: [`schema/loom.schema.yaml`](../schema/loom.schema.yaml).
 
 ### Required Fields
 
-- `slug` (string): Unique identifier within the weave
+- `slug` (string): Unique identifier within the weave (`^[a-z0-9-]+$`)
 - `title` (string): Display title
-- `summary` (string): Brief description
+- `summary` (string): Brief description (required by `npm run validate`; optional in `schema/loom.schema.yaml`)
 
 ### Optional Fields
 
+- `kind` (string): What the loom is, as one lowercase word (`^[a-z][a-z0-9-]*$`). A loom of kind `unit` is a unit of a course
 - `tags` (array): Subject tags for categorization
-- `kind` (string): What the loom is, as one lowercase word. A loom of kind `unit` is a unit of a course
-- `ordering` (object): How threads are organized
-  - `type` (enum): `sequential`, `hierarchical`, or `network`
-  - `items` (array): Ordered list of thread slugs
+- `ordering` (string, enum): `manual`, `alpha`, `date`, or `weight` (default: `manual` in `schema/loom.schema.yaml`)
+  - Note: `scripts/validate.js` checks an older object shape (`ordering.type` / `ordering.items`) and rejects scalar values like `ordering: manual`. Omit optional `ordering` when you want a manifest to pass both `schema/loom.schema.yaml` and `npm run validate`.
+- `relationships` (array): Typed links to other looms (`targetSlug`, `type`: `follows`, `parallels`, `contrasts`, `extends`, or `applies`, and `strength` from `0` to `1`)
 
 ### Example
 
@@ -88,13 +110,6 @@ summary: Essential guides and tutorials for new Frame developers
 tags:
   - tutorial
   - beginner
-ordering:
-  type: sequential
-  items:
-    - installation
-    - hello-world
-    - core-concepts
-    - first-project
 ```
 
 ## Courses and the Catalogue Schema
@@ -162,41 +177,45 @@ entries:
 
 ## Thread Schema
 
-A Thread is an atomic unit of knowledge - a document, image, or dataset.
+A Thread is an atomic unit of knowledge - a document, image, or dataset. Authoritative schema: [`schema/thread.schema.yaml`](../schema/thread.schema.yaml).
 
 ### Required Fields
 
 - `id` (string): Globally unique identifier (UUID)
-- `slug` (string): URL-friendly identifier
+- `slug` (string): URL-friendly identifier (`^[a-z0-9-]+$`)
 - `title` (string): Display title
+- `version` (string): Semantic version (`^\d+\.\d+\.\d+$`, e.g., `1.0.0`)
+- `contentType` (enum): Accepted values from `schema/thread.schema.yaml`:
+  - Teaching roles: `lesson`, `reference`, `exercise`, `assessment`, `project`, `discussion`, `resource`
+  - File kinds: `markdown`, `code`, `data`, `media`
 
 ### Optional Fields
 
-- `summary` (string): Brief abstract (recommended for search)
-- `version` (string): Semantic version (default: 1.0.0)
-- `contentType` (enum): `markdown`, `code`, `data`, or `media`
-- `difficulty` (enum): `beginner`, `intermediate`, `advanced`, or `expert`
+- `summary` (string): Deprecated alias retained for backward compatibility; prefer `extractiveSummary`
+- `extractiveSummary` (string): Deterministic summary generated by static NLP
+- `aiSummary` (string): Optional abstractive summary
+- `notes` (array or string): Curated short notes
+- `difficulty` (enum or object): `beginner`, `intermediate`, `advanced`, or `expert` (or a difficulty score object)
 - `taxonomy` (object): Categorization
   - `subjects` (array): High-level categories
-  - `topics` (array): Specific topics **⚠️ MUST match folder depth - see note below**
-- `tags` (array): Freeform tags **✓ Independent - can be shared across any level**
-- `skills` (array): Learning prerequisites for spiral learning **🎯 Used for path planning**
+  - `topics` (array): Specific topics (editorial guidance: narrow topics with folder depth; see note below)
+- `tags` (array): Freeform tags (independent; can be shared across any level)
+- `teaches` (array): Skill IDs this thread teaches
+- `requires` (array): Skill IDs this thread assumes a reader already has
+- `skills` (array): Learning prerequisites for spiral learning (used for path planning)
 
-> **⚠️ Topics vs Tags vs Skills**:
-> - **Topics** are HIERARCHICAL and must become MORE SPECIFIC as folder depth increases
-> - **Tags** are INDEPENDENT categorization labels - what the content is *about*
-> - **Skills** are PREREQUISITES for learning - what you need to *know* before reading
-> 
-> See [Hierarchical Topic Structure](./openquarry-architecture.md#hierarchical-topic-structure-critical-rule) and [Skills & Spiral Learning](#skills--spiral-learning) below.
+> **Topics vs Tags vs Skills**:
+> - **Topics** follow a hierarchical editorial convention: narrow frontmatter topics as folder depth increases so taxonomy stays aligned with folder browsing (this is editorial guidance, not an automated check run by the indexer)
+> - **Tags** are independent categorization labels describing what the content is *about*
+> - **Skills** are prerequisites describing what you need to *know* before reading
+>
+> See [Hierarchical Topic Structure](./openquarry-architecture.md#hierarchical-topic-structure-editorial-guidance) and [Skills & Spiral Learning](#skills--spiral-learning) below.
 
-- `relationships` (object): Connections to other threads
-  - `requires` (array): Prerequisites
-  - `references` (array): Related threads
-  - `seeAlso` (array): External URLs
+- `relationships` (object or array): Connections to other threads (`prerequisites`, `requires`, `references`, `seeAlso`, or a list of typed link objects)
 - `publishing` (object): Publication metadata
-  - `created` (string): ISO 8601 timestamp
-  - `updated` (string): ISO 8601 timestamp
-  - `status` (enum): `draft`, `published`, `archived`
+  - `status` (enum): `draft`, `review`, `published`, `archived`
+  - `license` (string): Content license (default: `MIT`)
+  - `lastUpdated` (string): Last-updated timestamp
 
 ### Example
 
@@ -406,7 +425,7 @@ You can always override auto-detected skills in frontmatter.
 
 ## Best Practices
 
-1. **Always include metadata**: Title and summary are required
+1. **Always include required metadata**: Include `id`, `slug`, `title`, `version`, and `contentType`, plus a `summary` or `extractiveSummary` for search
 2. **Use UUIDs for IDs**: Generate with `uuidgen` or our template tool
 3. **Tag appropriately**: Use controlled vocabulary when possible
 4. **Define skills for advanced content**: Help build the learning graph

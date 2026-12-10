@@ -302,4 +302,4 @@ rm 2025-01-*.json
 - [JSONL Specification](https://jsonlines.org/)
 - [Conventional Commits](https://www.conventionalcommits.org/)
 - [GitHub GraphQL API](https://docs.github.com/en/graphql)
-- [Frame Codex Changelog System](../docs/CHANGELOG_SYSTEM.md)
+- [Changelog Workflow](../.github/workflows/changelog.yml)

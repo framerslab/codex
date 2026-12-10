@@ -190,6 +190,31 @@ npm run build:index
 cat codex-blocks.json | jq '.stats'
 ```
 
+### Consuming `codex-blocks.json`
+
+CI builds and publishes the compiled block index at the repository root:
+
+- Raw URL: `https://raw.githubusercontent.com/framerslab/codex/master/codex-blocks.json`
+- Top-level fields: `generatedAt`, `version`, `stats`, `tagIndex`, and `strands` (published JSON keys keep their existing names for downstream compatibility).
+
+```javascript
+const response = await fetch(
+  'https://raw.githubusercontent.com/framerslab/codex/master/codex-blocks.json'
+);
+if (!response.ok) {
+  throw new Error(`Failed to fetch block index: ${response.status} ${response.statusText}`);
+}
+const blockIndex = await response.json();
+
+// Resolve a tagIndex hit to its block entry using published field names
+const hits = blockIndex.tagIndex['functions'] ?? [];
+const resolved = hits.map(({ strandPath, blockId, confidence }) => {
+  const entry = blockIndex.strands[strandPath];
+  const block = entry?.blocks.find((b) => b.id === blockId);
+  return { path: strandPath, title: entry?.title, confidence, block };
+});
+```
+
 See [OpenQuarry Architecture](docs/openquarry-architecture.md) and [Schema Reference](docs/schema-reference.md) for format details.
 
 ## Architecture

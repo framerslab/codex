@@ -131,11 +131,11 @@ weaves/college-algebra/
 
 Each folder inside a weave is treated as a loom, and every markdown file (at any depth) is a thread that can reference other threads.
 
-### Hierarchical Topic Structure (Critical Rule)
+### Hierarchical Topic Structure (Editorial Guidance)
 
-**Folder depth determines topic specificity.** This is a fundamental OpenQuarry principle:
+**Folder depth guides topic specificity.** Keep folder-based browsing and frontmatter `taxonomy.topics` aligned by narrowing topics as you nest content deeper:
 
-> 📐 **Subfolders are SUBTOPICS of their parent folder. Topics MUST become more specific as you go deeper.**
+> **Editorial convention:** Treat subfolders as subtopics of their parent folder, and write more specific `taxonomy.topics` values in deeper folders. Folder structure drives directory browsing, while `taxonomy.topics` drives frontmatter taxonomy; the indexer merges declared and detected topics separately and does not enforce a path-to-topic check.
 
 #### How It Works
 
@@ -156,7 +156,7 @@ weaves/technology/                     # Topic: technology (broad)
 - `programming/` is a subtopic of `technology/`
 - `python/` is a subtopic of `programming/`
 - `async/` is a subtopic of `python/`
-- Content in `async/` MUST be about async Python, not general async concepts
+- Content placed in `async/` should focus on async Python rather than general async concepts
 
 #### Topics vs Tags: The Critical Distinction
 
@@ -196,11 +196,11 @@ tags: [python]
 
 #### Why This Matters
 
-1. **AI Navigation**: Superintelligence uses folder structure to understand topic relationships
-2. **Search Precision**: Queries can filter by hierarchy depth for specificity
-3. **Knowledge Graph**: Parent-child topic relationships are inferred from paths
-4. **Validation**: The indexer can detect misplaced content by comparing topics to path
-5. **Learning Paths**: Sequential traversal respects topic dependencies
+1. **AI Navigation**: Folder structure gives readers and models clear parent-child context when browsing
+2. **Search Precision**: Specific frontmatter topics keep taxonomy filters focused
+3. **Knowledge Graph**: Consistent nesting aligns directory browsing with frontmatter taxonomy
+4. **Editorial Review**: Clear folder conventions make misplaced content easy to spot during review (neither `scripts/auto-index.js` nor `scripts/validate.js` compares `taxonomy.topics` against directory paths)
+5. **Learning Paths**: Sequential traversal stays predictable across nested looms
 
 #### Tags Are Free-Form
 

@@ -90,7 +90,7 @@ If you prefer the CLI, follow the traditional flow:
            deep-dive/notes.md  # Nested loom/thread
      ```
 
-   - See [`docs/schema-reference.md`](docs/schema-reference.md) for required fields.
+   - See [`docs/schema-reference.md`](docs/schema-reference.md) and [`schema/thread.schema.yaml`](schema/thread.schema.yaml) for required fields (`id`, `slug`, `title`, `version`, `contentType`).
 
 4. **Validate & Index**
 
