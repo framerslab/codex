@@ -485,3 +485,52 @@ describe('Entity Extraction', () => {
   });
 });
 
+/* ═══════════════════════════════════════════════════════════════════════════
+   INDEX DIRECTORY SCOPE TESTS
+═══════════════════════════════════════════════════════════════════════════ */
+
+describe('Index Directory Scope', () => {
+  it('indexes only weaves/ and excludes docs/, schema/, and wiki/', async () => {
+    const os = require('os');
+    const { CodexIndexer: Indexer } = require('../scripts/auto-index.js');
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'codex-scope-'));
+    const prevCacheDisabled = process.env.SQL_CACHE_DISABLED;
+    process.env.SQL_CACHE_DISABLED = 'true';
+
+    try {
+      const files = {
+        'weaves/sample/unit/lesson.md': [
+          '---',
+          'title: Sample Lesson',
+          'summary: A sample lesson under weaves for scope testing.',
+          '---',
+          '# Sample Lesson',
+          '',
+          'This lesson teaches linear functions, slope, and intercepts with worked examples so it clears the minimum content threshold.',
+        ].join('\n'),
+        'docs/guide.md': '---\ntitle: Internal Guide\nsummary: Internal documentation.\n---\n# Guide\n',
+        'schema/thread.schema.yaml': 'title: ThreadFrontmatter\ntype: object\n',
+        'wiki/overview.md': '---\ntitle: Legacy Wiki\nsummary: Legacy wiki page.\n---\n# Wiki\n',
+      };
+
+      for (const [rel, body] of Object.entries(files)) {
+        const full = path.join(tmpDir, rel);
+        fs.mkdirSync(path.dirname(full), { recursive: true });
+        fs.writeFileSync(full, body, 'utf8');
+      }
+
+      const indexer = new Indexer();
+      await indexer.buildIndex(tmpDir);
+
+      const indexed = JSON.parse(fs.readFileSync(path.join(tmpDir, 'codex-index.json'), 'utf8'));
+      const paths = indexed.map((entry) => entry.path);
+      expect(paths).toEqual(['weaves/sample/unit/lesson.md']);
+      expect(paths.every((p) => p.startsWith('weaves/'))).toBe(true);
+    } finally {
+      if (prevCacheDisabled === undefined) delete process.env.SQL_CACHE_DISABLED;
+      else process.env.SQL_CACHE_DISABLED = prevCacheDisabled;
+      fs.rmSync(tmpDir, { recursive: true, force: true });
+    }
+  });
+});
+

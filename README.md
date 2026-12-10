@@ -19,7 +19,7 @@ For full interactive lessons, diagrams, audio, and practice, visit [Quarry Schoo
 *The OS for humans, the codex of humanity.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-framerslab%2Fcodex-black?logo=github)](https://github.com/framerslab/codex)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/contributing/how-to-submit.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![OpenQuarry](https://img.shields.io/badge/Format-OpenQuarry-purple)](https://openquarry.dev)
 [![Build](https://img.shields.io/github/actions/workflow/status/framerslab/codex/auto-index.yml?label=Index)](https://github.com/framerslab/codex/actions)
 [![Test Suite](https://img.shields.io/github/actions/workflow/status/framerslab/codex/test.yml?label=Tests)](https://github.com/framerslab/codex/actions/workflows/test.yml)
@@ -35,7 +35,7 @@ file after it writes. Coverage is line coverage, rounded down. Nothing here is a
 [![Version](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fframerslab%2Fcodex%40badges%2Fversion.json)](package.json)
 [![Licence](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fframerslab%2Fcodex%40badges%2Flicence.json)](LICENSE)
 
-[Quarry School](https://quarry.school) • [OpenQuarry](https://openquarry.dev) • [Quarry Space (Q2 2027)](https://quarry.space) • [Documentation](docs/DEVELOPMENT.md) • [Contributing](docs/contributing/how-to-submit.md) • [Changelog](docs/CHANGELOG_SYSTEM.md) • [Security](SECURITY.md) • [Discord](https://wilds.ai/discord)
+[Quarry School](https://quarry.school) • [OpenQuarry](https://openquarry.dev) • [Quarry Space (Q2 2027)](https://quarry.space) • [Architecture](docs/openquarry-architecture.md) • [Schema](docs/schema-reference.md) • [Contributing](CONTRIBUTING.md) • [Quick Start](QUICK_START.md) • [Discord](https://wilds.ai/discord)
 
 </div>
 
@@ -47,7 +47,7 @@ This repository holds **Quarry Codex**, mirroring Quarry School's CC BY 4.0 admi
 
 - **1-to-1 Weave Hierarchy & Connections** — Every admitted Quarry School course is a `weave` (`weave.yaml`), every unit is a `loom` (`loom.yaml`), and every lesson is a `thread` (`*.md`) carrying full prerequisite, parallel-course, and lesson-to-lesson connections (`relationships` + `codex-connections.json`).
 - **Automated Simple Editions Sync** — On every green Quarry School release, `.github/workflows/codex-sync.yml` builds and validates this tree with `openquarry check` and opens a sync PR (`ci/sync-quarry-school`). Units with signed passing `*.simple.json` files publish as full **Simple Editions**; admitted units awaiting simple versions publish as concise **Distilled Summaries** and upgrade automatically as soon as their simple versions finalize.
-- **Legacy Personal Notes Archive** — Legacy personal docs and wiki files previously under `weaves/` are preserved with a SHA-256 manifest in private `framerslab/codex-internal/deprecated/codex-legacy/`.
+- **Legacy Archive** — Legacy personal weaves (`deprecated/codex-legacy/`) and internal legacy docs (`deprecated/docs/`) are preserved with SHA-256 manifests in private `framerslab/codex-internal`.
 - **LLM + Human Friendly** — YAML frontmatter, OpenQuarry schema compliance, deterministic UUIDs, and automated NLP indexing (`auto-index.yml`).
 
 **📚 Browse the knowledge weaves:** All synced course weaves live in [`/weaves`](./weaves), with full cross-course graph data in [`codex-connections.json`](./codex-connections.json).
@@ -62,8 +62,8 @@ This repository holds **Quarry Codex**, mirroring Quarry School's CC BY 4.0 admi
 | **OpenQuarry** | [openquarry.dev](https://openquarry.dev) · [framerslab/openquarry](https://github.com/framerslab/openquarry) | Open Markdown schema (`fabric`/`weave`/`loom`/`thread`) & CLI validator | Live |
 | **Quarry Space** | [quarry.space](https://quarry.space) | Self-organizing, offline-first personal notes app built on OpenQuarry | **Coming Soon — Q2 2027** |
 
-**Schema**: Quarry Codex follows the [OpenQuarry format](schema/) for weaves, looms, and threads. Looms are now inferred from folders (no `looms/` or `strands/` prefixes required) and threads are any markdown files within a weave.
-Thread frontmatter now supports both `extractiveSummary` (deterministic NLP) and `aiSummary` (LLM) fields, plus a `notes` array for short bullet annotations that surface inside the Frame.dev viewer.
+**Schema**: Quarry Codex follows the [OpenQuarry format](schema/) for fabrics, weaves, looms, and threads. Looms are inferred from folders inside each weave, and threads are Markdown files at any depth within a weave.
+Thread frontmatter supports both `extractiveSummary` (deterministic NLP) and `aiSummary` (LLM) fields, plus a `notes` array for short bullet annotations that surface inside the viewer.
 
 ## 🔄 Automated Indexing Workflow
 
@@ -74,7 +74,7 @@ Quarry Codex uses a **hybrid NLP + LLM approach** with smart caching and manual 
 1. **TF-IDF Analysis** - Extracts keywords based on term frequency and inverse document frequency
 2. **N-gram Extraction** - Identifies multi-word phrases and technical terms
 3. **Vocabulary Matching** - Auto-tags content using controlled vocabulary from `tags/index.yaml`
-4. **Schema Validation** - Ensures compliance with OpenQuarry schema (weave/loom/strand structure with organic folders)
+4. **Schema Validation** - Ensures compliance with OpenQuarry schema (fabric/weave/loom/thread structure with organic folders)
 5. **Duplicate Detection** - Catches near-duplicate content using fuzzy matching
 6. **Content Quality** - Minimum length, forbidden patterns (lorem ipsum, TODO)
 
@@ -120,7 +120,7 @@ SQL_CACHE_DISABLED=true          # Force full re-index (bypass cache)
 AI_PROVIDER=disabled             # Call no model
 ```
 
-No workflow merges a pull request or turns on GitHub's auto-merge: a PR is merged after its reviews and comments are read, fixed or answered and its threads resolved. A workflow whose checks and guards pass adds the `landing` label and one comment instead. The re-catalog script does the same for its PR when `AUTO_CATALOG_LAND=true` is in its environment (see [docs/RECATALOG_GUIDE.md](docs/RECATALOG_GUIDE.md)).
+No workflow merges a pull request or turns on GitHub's auto-merge: a PR is merged after its reviews and comments are read, fixed or answered and its threads resolved. A workflow whose checks and guards pass adds the `landing` label and one comment instead. The re-catalog script does the same for its PR when `AUTO_CATALOG_LAND=true` is in its environment (see [QUICK_START.md](QUICK_START.md)).
 
 **Per-file overrides** (in frontmatter):
 ```yaml
@@ -190,7 +190,7 @@ npm run build:index
 cat codex-blocks.json | jq '.stats'
 ```
 
-See [HYBRID_TAGGING_DATAFLOW.md](docs/HYBRID_TAGGING_DATAFLOW.md) for complete architecture.
+See [OpenQuarry Architecture](docs/openquarry-architecture.md) and [Schema Reference](docs/schema-reference.md) for format details.
 
 ## Architecture
 
@@ -248,27 +248,31 @@ These assets are completely static, so they can be hosted on GitHub Pages or any
 
 ```
 codex/
-├── schema/              # JSON/YAML schemas for validation
+├── fabric.yaml         # OpenQuarry fabric manifest
+├── catalogue.yaml      # Course catalogue and subject tree
+├── schema/             # JSON/YAML schemas for validation
+│   ├── fabric.schema.yaml
+│   ├── catalogue.schema.yaml
 │   ├── weave.schema.yaml
 │   ├── loom.schema.yaml
-│   └── strand.schema.yaml
+│   └── thread.schema.yaml
 ├── tags/               # Controlled vocabulary
-│   └── index.yaml     # Subjects, topics, subtopics
-├── weaves/            # Knowledge universes (each top-level folder = weave)
-│   ├── frame/
+│   └── index.yaml      # Subjects, topics, subtopics
+├── weaves/             # Knowledge universes (each top-level folder = weave)
+│   ├── college-algebra/
 │   │   ├── weave.yaml
-│   │   ├── overview.md                     # Strand at weave root
-│   │   ├── research/                      # Loom (folder) inferred automatically
-│   │   │   ├── loom.yaml (optional)
-│   │   │   └── roadmap.md
-│   │   └── guides/building/primer.md      # Nested loom (guides/building)
-│   └── wiki/
-├── docs/              # Documentation & static assets
+│   │   └── exponential-functions/         # Loom (folder) inferred automatically
+│   │       ├── loom.yaml
+│   │       └── compound-interest.md       # Thread (lesson)
+│   └── ...
+├── docs/               # Architecture, schema reference & static assets
+│   ├── openquarry-architecture.md
+│   ├── schema-reference.md
 │   ├── logos/
 │   └── assets/
-├── scripts/           # Build and utility scripts
+├── scripts/            # Build and utility scripts
 │   └── build-index.mjs
-└── index.json        # Generated search index
+└── index.json          # Generated search index (weaves/ only)
 ```
 
 ## Usage
@@ -298,7 +302,7 @@ const content = await response.text();
 - **Open schema & validator CLI:** [OpenQuarry](https://openquarry.dev) (`openquarry.dev`)
 - **Personal offline-first viewer & workspace:** [Quarry Space](https://quarry.space) — **Coming Soon (Q2 2027)**
 
-- **Browse**: Tree + outline view with loom/strand badges
+- **Browse**: Tree + outline view with weave/loom/thread badges
 - **Search**: NLP-enhanced client-side search (names + content, typo-tolerant)
 - **Bookmarks & History**: Stored locally in your browser
 - **Contribution Modal**: AI-assisted PR creation with optional GitHub PAT
@@ -369,7 +373,7 @@ We welcome contributions! Our automated systems help ensure quality:
 - Valid schema compliance  
 - Proper categorization  
 
-See [Contributing Guide](docs/contributing/how-to-submit.md) for details.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ---
 

@@ -1,8 +1,8 @@
 ---
 id: schema-reference-guide
 slug: schema-reference
-title: Frame Codex Schema Reference
-summary: Complete reference for Weave, Loom, and Thread schemas with examples and validation rules
+title: OpenQuarry Schema Reference
+summary: Complete reference for Fabric, Weave, Loom, Thread, and Catalogue schemas with examples and validation rules
 version: 1.0.0
 contentType: markdown
 difficulty: intermediate
@@ -12,19 +12,19 @@ taxonomy:
   topics:
     - api-reference
     - architecture
-tags: [schema, yaml, validation, weave, loom, strand]
+tags: [schema, yaml, validation, openquarry, fabric, weave, loom, thread]
 relationships:
   references:
-    - openstrand-architecture
+    - openquarry-architecture
 publishing:
   created: 2025-01-15T00:00:00Z
-  updated: 2025-01-15T00:00:00Z
+  updated: 2026-12-10T00:00:00Z
   status: published
 ---
 
-# Frame Codex Schema Reference
+# OpenQuarry Schema Reference
 
-This document provides the complete schema reference for all Frame Codex content types.
+This document provides the complete schema reference for all Quarry Codex and OpenQuarry content types (`fabric`, `weave`, `loom`, `thread`, and `catalogue`).
 
 ## Weave Schema
 
@@ -187,7 +187,7 @@ A Thread is an atomic unit of knowledge - a document, image, or dataset.
 > - **Tags** are INDEPENDENT categorization labels - what the content is *about*
 > - **Skills** are PREREQUISITES for learning - what you need to *know* before reading
 > 
-> See [Hierarchical Topic Structure](./openstrand-architecture.md#hierarchical-topic-structure-critical-rule) and [Skills & Spiral Learning](#skills--spiral-learning) below.
+> See [Hierarchical Topic Structure](./openquarry-architecture.md#hierarchical-topic-structure-critical-rule) and [Skills & Spiral Learning](#skills--spiral-learning) below.
 
 - `relationships` (object): Connections to other threads
   - `requires` (array): Prerequisites
@@ -203,9 +203,9 @@ A Thread is an atomic unit of knowledge - a document, image, or dataset.
 ```yaml
 ---
 id: 550e8400-e29b-41d4-a716-446655440000
-slug: openstrand-architecture
-title: OpenStrand Architecture Overview
-summary: Comprehensive guide to OpenStrand's system architecture and design principles
+slug: openquarry-architecture
+title: OpenQuarry Architecture Overview
+summary: Comprehensive guide to OpenQuarry's system architecture and design principles
 version: 1.2.0
 contentType: markdown
 difficulty: intermediate
@@ -217,7 +217,7 @@ taxonomy:
     - architecture
     - getting-started
 tags:
-  - openstrand
+  - openquarry
   - architecture
   - knowledge-graph
 skills:
@@ -228,14 +228,14 @@ relationships:
   requires:
     - core-concepts
   references:
-    - frame-codex-intro
+    - quarry-codex-intro
     - api-reference
   seeAlso:
-    - https://openstrand.ai
-    - https://frame.dev
+    - https://openquarry.dev
+    - https://quarry.school
 publishing:
   created: 2025-01-15T00:00:00Z
-  updated: 2025-01-15T00:00:00Z
+  updated: 2026-12-10T00:00:00Z
   status: published
 ---
 
@@ -303,12 +303,12 @@ The indexer will suggest additions to the vocabulary based on frequently occurri
 npm run validate
 
 # Validate specific files
-npm run validate -- --files weaves/frame/openstrand/architecture.md
+npm run validate -- --files weaves/college-algebra/exponential-functions/compound-interest.md
 
 # Check for duplicates
 npm run check-duplicates
 
-# Generate a new strand template
+# Generate a new thread template
 npm run generate-template -- "My New Document"
 ```
 
@@ -374,7 +374,7 @@ The spiral learning algorithm uses skills to:
 ### Example: Skills in Action
 
 ```yaml
-# Advanced strand requiring multiple skills
+# Advanced thread requiring multiple skills
 ---
 title: Building a Real-time Dashboard
 difficulty: advanced
@@ -425,6 +425,6 @@ Schemas may evolve over time. When they do:
 
 ## Learn More
 
-- [OpenQuarry Architecture](./openstrand-architecture.md)
-- [Contributing Guide](../.github/pull_request_template.md)
-- [Auto-Indexing Documentation](../scripts/auto-index.js)
+- [OpenQuarry Architecture](./openquarry-architecture.md)
+- [Contributing Guide](../CONTRIBUTING.md)
+- [Auto-Indexing Script](../scripts/auto-index.js)

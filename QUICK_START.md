@@ -1,4 +1,4 @@
-# Frame Codex Quick Start
+# Quarry Codex Quick Start
 
 ## 🚀 Run Initial Catalog (First Time)
 
@@ -83,12 +83,12 @@ The `landing` label marks a PR whose checks and guards passed; a maintainer land
 
 ## 📚 Full Documentation
 
-- **[DEVELOPMENT.md](./docs/DEVELOPMENT.md)** - Complete dev guide
-- **[RECATALOG_GUIDE.md](./docs/RECATALOG_GUIDE.md)** - Re-catalog details
-- **[how-to-submit.md](./docs/contributing/how-to-submit.md)** - Contributor guide
-- **[submission-schema.md](./docs/contributing/submission-schema.md)** - Schema reference
+- **[README.md](./README.md)** - Overview, workflows, and ecosystem guide
+- **[openquarry-architecture.md](./docs/openquarry-architecture.md)** - OpenQuarry four-tier architecture (`fabric` / `weave` / `loom` / `thread`)
+- **[schema-reference.md](./docs/schema-reference.md)** - Weave, loom, thread, and catalogue schema reference
+- **[CONTRIBUTING.md](./CONTRIBUTING.md)** - Contributor workflow and quality guidelines
 
 ---
 
-*Frame Codex: The OS for humans, the codex of humanity.*
+*Quarry Codex: The OS for humans, the codex of humanity.*
 

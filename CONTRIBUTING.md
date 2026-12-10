@@ -1,18 +1,18 @@
-# Contributing to Frame Codex
+# Contributing to Quarry Codex
 
-Welcome! This document is a high-level, human-friendly guide for contributing to **Frame Codex**.  
-For the full, step-by-step workflow, see [`docs/contributing/how-to-submit.md`](docs/contributing/how-to-submit.md).
+Welcome! This document is a guide for contributing to **Quarry Codex**, structured in the [OpenQuarry](https://openquarry.dev) format (`fabric` / `weave` / `loom` / `thread`).
+For schema details and architecture background, see [`docs/schema-reference.md`](docs/schema-reference.md) and [`docs/openquarry-architecture.md`](docs/openquarry-architecture.md).
 
 ---
 
-## 1. What is Frame Codex?
+## 1. What is Quarry Codex?
 
-Frame Codex is a **data-only, markdown-first knowledge fabric** designed for AI systems:
+Quarry Codex is a **data-only, markdown-first knowledge fabric** in the OpenQuarry format designed for people and AI systems:
 
-- **Fabric** – The entire repository: a collection of weaves.
-- **Weave** – Top-level knowledge universe (e.g. `weaves/frame/`, `weaves/wiki/`).
-- **Loom** – Any subdirectory inside a weave (topic/module, inferred from folders).
-- **Thread** – Individual markdown file at any depth inside a weave (atomic unit).
+- **Fabric** – The entire repository: a collection of weaves (`fabric.yaml`, `catalogue.yaml`).
+- **Weave** – Top-level knowledge universe or course (e.g. `weaves/college-algebra/`, `weaves/nutrition/`).
+- **Loom** – Any subdirectory inside a weave (unit/topic/module, inferred from folders).
+- **Thread** – Individual markdown file at any depth inside a weave (atomic lesson or note).
 
 There is **no UI** in this repo. The primary viewer lives at:
 
@@ -81,16 +81,16 @@ If you prefer the CLI, follow the traditional flow:
 
      ```text
      weaves/
-       [weave]/                # e.g. frame/, wiki/, technology/
+       [weave]/                # e.g. college-algebra/, nutrition/
          weave.yaml
          overview.md           # Thread at weave root
-         guides/               # Loom (folder inferred from path)
+         unit-name/            # Loom (folder inferred from path)
            loom.yaml           # Optional
            intro.md            # Thread
-           deep-dive/notes.md  # Nested loom/strand
+           deep-dive/notes.md  # Nested loom/thread
      ```
 
-   - See [`docs/contributing/submission-schema.md`](docs/contributing/submission-schema.md) for required fields.
+   - See [`docs/schema-reference.md`](docs/schema-reference.md) for required fields.
 
 4. **Validate & Index**
 
@@ -151,8 +151,8 @@ You can reuse the Frame.dev Codex UI to render **any** Codex-style repository:
 
 For full details, examples, and schema reference, see:
 
-- [`docs/contributing/how-to-submit.md`](docs/contributing/how-to-submit.md)
-- [`docs/contributing/submission-schema.md`](docs/contributing/submission-schema.md)
 - [`docs/openquarry-architecture.md`](docs/openquarry-architecture.md)
+- [`docs/schema-reference.md`](docs/schema-reference.md)
+- [`QUICK_START.md`](QUICK_START.md)
 
 
