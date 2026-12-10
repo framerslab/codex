@@ -1,0 +1,14 @@
+slug: nutrition-from-childhood-to-older-age
+title: Nutrition from childhood to older age
+kind: unit
+summary: Read the Guidelines' calorie ranges for children and teenagers and for adults, name what the
+  Guidelines say changes in childhood and adolescence, name the nutrients older adults are more likely
+  to fall short on, and read the fluid gap in...
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: nutrition-from-pregnancy-to-the-toddler-years
+  type: follows
+  strength: 1.0

@@ -1,0 +1,13 @@
+slug: hexadecimal-and-negative-numbers
+title: Hexadecimal and negative numbers
+kind: unit
+summary: Write four bits as one hexadecimal digit, read a hexadecimal number's value, write a negative
+  number in two's complement, and read and add two's-complement numbers.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: logic-gates-and-an-adder
+  type: follows
+  strength: 1.0

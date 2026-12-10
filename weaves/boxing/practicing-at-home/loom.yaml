@@ -1,0 +1,17 @@
+slug: practicing-at-home
+title: Practicing at home
+kind: unit
+summary: 'This unit covers a short plan for practice at home, done in the air as shadow rounds; the wraps
+  and gloves that bag work takes, and why bag work starts in a club; and three ways to check your stance:
+  a mirror, the ten-second replay and...'
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: first-lesson
+  type: follows
+  strength: 1.0
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

@@ -1,0 +1,13 @@
+slug: records-in-a-collection
+title: Records in a collection
+kind: unit
+summary: Keep a name and a count together as a pair, loop over a list of such records, number them with
+  enumerate, sort numbers and words, and trace what happens when two names share one list.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: lists-and-dictionaries
+  type: follows
+  strength: 1.0

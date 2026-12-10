@@ -1,0 +1,13 @@
+slug: wasted-food-and-sustainable-food-systems
+title: Wasted food and sustainable food systems
+kind: unit
+summary: Tell food loss from food waste, read how much food the U.S. wastes, rank the ways to manage wasted
+  food, tell composting from landfilling, and name the three dimensions of a sustainable food system.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: handling-storing-and-cooking-food
+  type: follows
+  strength: 1.0

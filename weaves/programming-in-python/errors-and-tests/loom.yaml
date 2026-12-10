@@ -1,0 +1,13 @@
+slug: errors-and-tests
+title: Errors and tests
+kind: unit
+summary: Tell what kind of failure stopped a program, shrink it to one input, catch the exception you
+  expect, and keep checks that state the right answer before the code runs.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: functions
+  type: follows
+  strength: 1.0

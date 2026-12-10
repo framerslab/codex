@@ -1,0 +1,14 @@
+slug: major-and-trace-minerals
+title: Major and trace minerals
+kind: unit
+summary: Sort the minerals into major and trace, say where the body keeps its calcium, read the adult
+  intake figures and their units, find a food source of a mineral, and name the condition linked with
+  too little.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: fat-soluble-and-water-soluble-vitamins
+  type: follows
+  strength: 1.0

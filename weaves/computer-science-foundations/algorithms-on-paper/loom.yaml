@@ -1,0 +1,13 @@
+slug: algorithms-on-paper
+title: Algorithms on paper
+kind: unit
+summary: Write a procedure as numbered steps with a named input and output. Trace its decisions and its
+  repetition by hand, then test it with inputs chosen to show a mistake.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: reason-with-true-and-false
+  type: follows
+  strength: 1.0

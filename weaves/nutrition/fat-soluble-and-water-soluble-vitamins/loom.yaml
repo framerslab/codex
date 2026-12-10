@@ -1,0 +1,13 @@
+slug: fat-soluble-and-water-soluble-vitamins
+title: Fat-soluble and water-soluble vitamins
+kind: unit
+summary: Sort the thirteen vitamins into fat-soluble and water-soluble, say which the body stores, and
+  match vitamins to their jobs, their food sources and the conditions linked with too little of them.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: body-weight-and-its-measures
+  type: follows
+  strength: 1.0

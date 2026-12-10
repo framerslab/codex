@@ -1,0 +1,14 @@
+slug: solving-right-triangles
+title: Solving right triangles
+kind: unit
+summary: This unit puts sine, cosine and tangent and their inverses to work on right triangles. It finds
+  a side from an angle and a side, an angle from two sides with the inverse keys, every part of a triangle
+  from two sides or from a side and an...
+tags:
+- mathematics
+- quarry-school
+- trigonometry
+relationships:
+- targetSlug: inverse-trigonometric-functions
+  type: follows
+  strength: 1.0

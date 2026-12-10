@@ -1,0 +1,14 @@
+slug: going-further-in-a-club
+title: Going further in a club
+kind: unit
+summary: This unit covers the two straight punches to the body and the elbow block, gone through in the
+  air; the three basic counters and covering up; infighting, the ropes and the corner, and tactics against
+  different opponents; how a coach holds...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: practicing-at-home
+  type: follows
+  strength: 1.0

@@ -1,0 +1,10 @@
+slug: sum-and-difference-formulas
+title: Sum and difference formulas
+kind: unit
+summary: 'This unit opens with a warning you can check with numbers: a trig function does not split over
+  a plus sign, and cos(a + b) is not the same as cos a + cos b. You then find the true rule for cos(a
+  − b) by measuring one chord of the unit...'
+tags:
+- mathematics
+- quarry-school
+- trigonometry

@@ -1,0 +1,17 @@
+slug: defense
+title: Defense you can practice alone
+kind: unit
+summary: 'This unit covers boxing defenses in their solo form, practiced alone and slowly in the air:
+  the block guard and outside parry against the jab, the forearm block and lead-hand parry against the
+  rear hand, and the elbow block against body...'
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: straight-punches
+  type: follows
+  strength: 1.0
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

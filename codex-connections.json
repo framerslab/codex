@@ -1,0 +1,4097 @@
+{
+  "version": 1,
+  "source": "quarry-school",
+  "source_commit": "0764d281d45a67af0b9d0e5e2ce7001816ea0d07",
+  "site": "https://quarry.school",
+  "codex": "https://github.com/framerslab/codex",
+  "openquarry": "https://openquarry.dev",
+  "quarry_space": {
+    "url": "https://quarry.space",
+    "status": "coming-soon",
+    "target": "Q2 2027"
+  },
+  "counts": {
+    "public_units": 120,
+    "admitted_units": 92,
+    "held_units": 28,
+    "simple_ready_units": 5,
+    "total_lessons": 499,
+    "simple_lessons": 31
+  },
+  "courses": {
+    "college-algebra": {
+      "id": "college-algebra",
+      "title": "College Algebra",
+      "home": "mathematics",
+      "subjects": [
+        "mathematics"
+      ],
+      "requires": [],
+      "parallels": [],
+      "units": [
+        {
+          "id": "college-algebra/inverse-functions",
+          "slug": "inverse-functions",
+          "title": "Inverse functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means",
+            "college-algebra/inverse-functions/checking-that-two-functions-are-inverses",
+            "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+            "college-algebra/inverse-functions/domain-and-range-trade-places",
+            "college-algebra/inverse-functions/reading-an-inverse-from-a-table-and-from-a-graph",
+            "college-algebra/inverse-functions/restricting-a-domain-so-an-inverse-exists",
+            "college-algebra/inverse-functions/finding-the-inverse-of-a-formula-by-swapping-and-solving"
+          ],
+          "simple_ready": true,
+          "simple_lessons": 7
+        },
+        {
+          "id": "college-algebra/complex-numbers",
+          "slug": "complex-numbers",
+          "title": "Complex numbers",
+          "requires": [],
+          "lessons": [
+            "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+            "college-algebra/complex-numbers/a-complex-number-as-a-point-in-a-plane",
+            "college-algebra/complex-numbers/adding-and-subtracting-complex-numbers",
+            "college-algebra/complex-numbers/multiplying-complex-numbers",
+            "college-algebra/complex-numbers/the-conjugate-and-dividing-complex-numbers",
+            "college-algebra/complex-numbers/powers-of-i-repeat-every-four"
+          ],
+          "simple_ready": true,
+          "simple_lessons": 6
+        },
+        {
+          "id": "college-algebra/quadratic-functions",
+          "slug": "quadratic-functions",
+          "title": "Quadratic functions",
+          "requires": [
+            "college-algebra/complex-numbers"
+          ],
+          "lessons": [
+            "college-algebra/quadratic-functions/the-parabola-and-its-parts",
+            "college-algebra/quadratic-functions/the-vertex-form-f-x-a-x-h-2-k",
+            "college-algebra/quadratic-functions/from-general-form-to-vertex-form",
+            "college-algebra/quadratic-functions/domain-and-range-of-a-quadratic",
+            "college-algebra/quadratic-functions/largest-and-smallest-values-in-a-word-problem",
+            "college-algebra/quadratic-functions/the-intercepts-and-what-the-discriminant-says"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/power-functions-and-polynomial-functions",
+          "slug": "power-functions-and-polynomial-functions",
+          "title": "Power functions and polynomial functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/power-functions-and-polynomial-functions/power-functions",
+            "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-power-function",
+            "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+            "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-polynomial-comes-from-its-leading-term",
+            "college-algebra/power-functions-and-polynomial-functions/intercepts-of-a-polynomial",
+            "college-algebra/power-functions-and-polynomial-functions/turning-points"
+          ],
+          "simple_ready": true,
+          "simple_lessons": 6
+        },
+        {
+          "id": "college-algebra/graphs-of-polynomial-functions",
+          "slug": "graphs-of-polynomial-functions",
+          "title": "Graphs of polynomial functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form",
+            "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero",
+            "college-algebra/graphs-of-polynomial-functions/the-intermediate-value-theorem",
+            "college-algebra/graphs-of-polynomial-functions/sketching-a-polynomial-from-its-features",
+            "college-algebra/graphs-of-polynomial-functions/writing-a-formula-from-a-graph",
+            "college-algebra/graphs-of-polynomial-functions/largest-and-smallest-values-on-an-interval"
+          ],
+          "simple_ready": true,
+          "simple_lessons": 6
+        },
+        {
+          "id": "college-algebra/dividing-polynomials",
+          "slug": "dividing-polynomials",
+          "title": "Dividing polynomials",
+          "requires": [],
+          "lessons": [
+            "college-algebra/dividing-polynomials/polynomial-long-division",
+            "college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder",
+            "college-algebra/dividing-polynomials/synthetic-division-by-x-c",
+            "college-algebra/dividing-polynomials/dividing-by-a-divisor-of-degree-two",
+            "college-algebra/dividing-polynomials/what-a-zero-remainder-means"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/zeros-of-polynomial-functions",
+          "slug": "zeros-of-polynomial-functions",
+          "title": "Zeros of polynomial functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/zeros-of-polynomial-functions/the-remainder-theorem",
+            "college-algebra/zeros-of-polynomial-functions/the-factor-theorem",
+            "college-algebra/zeros-of-polynomial-functions/the-rational-zero-theorem",
+            "college-algebra/zeros-of-polynomial-functions/finding-every-zero-step-by-step",
+            "college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs",
+            "college-algebra/zeros-of-polynomial-functions/building-a-polynomial-from-its-zeros",
+            "college-algebra/zeros-of-polynomial-functions/descartes-rule-of-signs"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/rational-functions",
+          "slug": "rational-functions",
+          "title": "Rational functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/rational-functions/the-reciprocal-function-and-arrow-notation",
+            "college-algebra/rational-functions/the-domain-of-a-rational-function",
+            "college-algebra/rational-functions/vertical-asymptotes-and-holes",
+            "college-algebra/rational-functions/horizontal-and-slant-asymptotes",
+            "college-algebra/rational-functions/intercepts-of-a-rational-function",
+            "college-algebra/rational-functions/graphing-a-rational-function-from-its-features",
+            "college-algebra/rational-functions/writing-a-rational-function-from-its-graph"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/inverses-and-radical-functions",
+          "slug": "inverses-and-radical-functions",
+          "title": "Inverses and radical functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/inverses-and-radical-functions/why-a-quadratic-needs-its-domain-cut-to-have-an-inverse",
+            "college-algebra/inverses-and-radical-functions/finding-the-inverse-of-a-quadratic-on-a-cut-domain",
+            "college-algebra/inverses-and-radical-functions/inverses-of-other-polynomials",
+            "college-algebra/inverses-and-radical-functions/radical-functions-and-their-domains",
+            "college-algebra/inverses-and-radical-functions/inverses-of-rational-functions",
+            "college-algebra/inverses-and-radical-functions/a-function-and-its-inverse-undo-each-other"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/linear-and-rational-equations",
+          "slug": "linear-and-rational-equations",
+          "title": "Linear and rational equations",
+          "requires": [],
+          "lessons": [
+            "college-algebra/linear-and-rational-equations/solving-a-linear-equation",
+            "college-algebra/linear-and-rational-equations/one-solution-none-or-every-number",
+            "college-algebra/linear-and-rational-equations/linear-equations-with-fractions",
+            "college-algebra/linear-and-rational-equations/rational-equations",
+            "college-algebra/linear-and-rational-equations/solving-a-formula-for-one-variable"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/exponential-functions",
+          "slug": "exponential-functions",
+          "title": "Exponential functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/exponential-functions/linear-growth-adds-exponential-growth-multiplies",
+            "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+            "college-algebra/exponential-functions/growth-and-decay-by-a-percent",
+            "college-algebra/exponential-functions/find-the-equation-from-two-points",
+            "college-algebra/exponential-functions/compound-interest",
+            "college-algebra/exponential-functions/the-number-e-and-continuous-growth"
+          ],
+          "simple_ready": true,
+          "simple_lessons": 6
+        },
+        {
+          "id": "college-algebra/logarithmic-functions",
+          "slug": "logarithmic-functions",
+          "title": "Logarithmic functions",
+          "requires": [],
+          "lessons": [
+            "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+            "college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator",
+            "college-algebra/logarithmic-functions/common-and-natural-logarithms",
+            "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/properties-of-logarithms",
+          "slug": "properties-of-logarithms",
+          "title": "Properties of logarithms",
+          "requires": [],
+          "lessons": [
+            "college-algebra/properties-of-logarithms/the-product-rule",
+            "college-algebra/properties-of-logarithms/the-quotient-rule",
+            "college-algebra/properties-of-logarithms/the-power-rule",
+            "college-algebra/properties-of-logarithms/expanding-and-condensing",
+            "college-algebra/properties-of-logarithms/change-of-base"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/exponential-and-logarithmic-equations",
+          "slug": "exponential-and-logarithmic-equations",
+          "title": "Exponential and logarithmic equations",
+          "requires": [],
+          "lessons": [
+            "college-algebra/exponential-and-logarithmic-equations/rewrite-both-sides-with-one-base",
+            "college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides",
+            "college-algebra/exponential-and-logarithmic-equations/solve-a-logarithmic-equation",
+            "college-algebra/exponential-and-logarithmic-equations/doubling-time-and-growth-equations"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/exponential-and-logarithmic-inequalities",
+          "slug": "exponential-and-logarithmic-inequalities",
+          "title": "Exponential and logarithmic inequalities",
+          "requires": [],
+          "lessons": [
+            "college-algebra/exponential-and-logarithmic-inequalities/exponential-inequalities-with-one-base",
+            "college-algebra/exponential-and-logarithmic-inequalities/exponential-inequalities-with-logarithms",
+            "college-algebra/exponential-and-logarithmic-inequalities/logarithmic-inequalities",
+            "college-algebra/exponential-and-logarithmic-inequalities/inequalities-from-models"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/exponential-and-logarithmic-models",
+          "slug": "exponential-and-logarithmic-models",
+          "title": "Exponential and logarithmic models",
+          "requires": [],
+          "lessons": [
+            "college-algebra/exponential-and-logarithmic-models/half-life-and-doubling-time",
+            "college-algebra/exponential-and-logarithmic-models/newton-s-law-of-cooling",
+            "college-algebra/exponential-and-logarithmic-models/logistic-growth",
+            "college-algebra/exponential-and-logarithmic-models/an-exponential-model-in-base-e",
+            "college-algebra/exponential-and-logarithmic-models/choosing-a-model-for-data"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/systems-of-two-linear-equations",
+          "slug": "systems-of-two-linear-equations",
+          "title": "Systems of two linear equations",
+          "requires": [],
+          "lessons": [
+            "college-algebra/systems-of-two-linear-equations/what-solves-a-system",
+            "college-algebra/systems-of-two-linear-equations/the-substitution-method",
+            "college-algebra/systems-of-two-linear-equations/the-elimination-method",
+            "college-algebra/systems-of-two-linear-equations/no-solution-or-infinitely-many",
+            "college-algebra/systems-of-two-linear-equations/writing-a-system-from-a-story"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "college-algebra/sequences",
+          "slug": "sequences",
+          "title": "Sequences",
+          "requires": [],
+          "lessons": [
+            "college-algebra/sequences/sequences-and-explicit-formulas",
+            "college-algebra/sequences/recursive-formulas",
+            "college-algebra/sequences/factorial-notation",
+            "college-algebra/sequences/arithmetic-sequences",
+            "college-algebra/sequences/geometric-sequences"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/college-algebra/"
+    },
+    "trigonometry": {
+      "id": "trigonometry",
+      "title": "Trigonometry",
+      "home": "mathematics",
+      "subjects": [
+        "mathematics"
+      ],
+      "requires": [
+        "college-algebra"
+      ],
+      "parallels": [],
+      "units": [
+        {
+          "id": "trigonometry/inverse-trigonometric-functions",
+          "slug": "inverse-trigonometric-functions",
+          "title": "Inverse trigonometric functions",
+          "requires": [],
+          "lessons": [
+            "trigonometry/inverse-trigonometric-functions/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse",
+            "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+            "trigonometry/inverse-trigonometric-functions/the-inverse-cosine",
+            "trigonometry/inverse-trigonometric-functions/the-inverse-tangent",
+            "trigonometry/inverse-trigonometric-functions/exact-values-by-the-sign-and-the-quadrant",
+            "trigonometry/inverse-trigonometric-functions/a-function-and-its-inverse-undo-each-other-with-conditions",
+            "trigonometry/inverse-trigonometric-functions/mixing-the-functions-with-a-right-triangle",
+            "trigonometry/inverse-trigonometric-functions/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "trigonometry/solving-right-triangles",
+          "slug": "solving-right-triangles",
+          "title": "Solving right triangles",
+          "requires": [
+            "trigonometry/inverse-trigonometric-functions"
+          ],
+          "lessons": [
+            "trigonometry/solving-right-triangles/a-side-from-an-angle-and-a-side",
+            "trigonometry/solving-right-triangles/an-angle-from-two-sides",
+            "trigonometry/solving-right-triangles/solving-a-whole-right-triangle",
+            "trigonometry/solving-right-triangles/angles-of-elevation-and-depression"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "trigonometry/trigonometric-identities",
+          "slug": "trigonometric-identities",
+          "title": "Trigonometric identities",
+          "requires": [],
+          "lessons": [
+            "trigonometry/trigonometric-identities/what-an-identity-is-and-how-it-differs-from-an-equation",
+            "trigonometry/trigonometric-identities/the-reciprocal-and-quotient-identities",
+            "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+            "trigonometry/trigonometric-identities/even-and-odd-what-a-negative-angle-does",
+            "trigonometry/trigonometric-identities/simplifying-an-expression-step-by-step",
+            "trigonometry/trigonometric-identities/proving-an-identity-by-working-on-one-side",
+            "trigonometry/trigonometric-identities/the-usual-mistakes-in-a-proof"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "trigonometry/sum-and-difference-formulas",
+          "slug": "sum-and-difference-formulas",
+          "title": "Sum and difference formulas",
+          "requires": [],
+          "lessons": [
+            "trigonometry/sum-and-difference-formulas/why-cos-a-b-is-not-cos-a-cos-b",
+            "trigonometry/sum-and-difference-formulas/the-cosine-of-a-difference-from-a-distance-on-the-circle",
+            "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas",
+            "trigonometry/sum-and-difference-formulas/exact-values-of-angles-such-as-15-degrees-and-75-degrees",
+            "trigonometry/sum-and-difference-formulas/the-tangent-of-a-sum-or-a-difference",
+            "trigonometry/sum-and-difference-formulas/using-the-formulas-from-one-value-of-each-angle",
+            "trigonometry/sum-and-difference-formulas/reading-a-formula-backwards"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "trigonometry/trigonometric-equations",
+          "slug": "trigonometric-equations",
+          "title": "Trigonometric equations",
+          "requires": [],
+          "lessons": [
+            "trigonometry/trigonometric-equations/what-it-means-to-solve-a-trigonometric-equation",
+            "trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn",
+            "trigonometry/trigonometric-equations/writing-every-solution-with-the-period",
+            "trigonometry/trigonometric-equations/equations-with-a-multiple-of-the-angle",
+            "trigonometry/trigonometric-equations/equations-that-factor-like-a-quadratic",
+            "trigonometry/trigonometric-equations/rewriting-with-an-identity-first",
+            "trigonometry/trigonometric-equations/equations-a-calculator-finishes",
+            "trigonometry/trigonometric-equations/checking-for-extra-solutions-after-squaring"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "trigonometry/double-angle-and-half-angle-formulas",
+          "slug": "double-angle-and-half-angle-formulas",
+          "title": "Double-angle and half-angle formulas",
+          "requires": [],
+          "lessons": [
+            "trigonometry/double-angle-and-half-angle-formulas/the-double-angle-formulas-from-the-sum-formulas",
+            "trigonometry/double-angle-and-half-angle-formulas/the-three-forms-of-cos-2t-and-when-to-use-each",
+            "trigonometry/double-angle-and-half-angle-formulas/finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant",
+            "trigonometry/double-angle-and-half-angle-formulas/the-power-reducing-formulas",
+            "trigonometry/double-angle-and-half-angle-formulas/the-half-angle-formulas-and-the-sign-of-the-answer",
+            "trigonometry/double-angle-and-half-angle-formulas/exact-values-such-as-sin-22-5-degrees-and-cos-105-degrees",
+            "trigonometry/double-angle-and-half-angle-formulas/equations-with-a-double-angle"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/trigonometry/"
+    },
+    "boxing": {
+      "id": "boxing",
+      "title": "Boxing",
+      "home": "sport",
+      "subjects": [
+        "sport"
+      ],
+      "requires": [],
+      "parallels": [],
+      "units": [
+        {
+          "id": "boxing/ready-to-train",
+          "slug": "ready-to-train",
+          "title": "Ready to train",
+          "requires": [],
+          "lessons": [
+            "boxing/ready-to-train/is-now-a-good-time",
+            "boxing/ready-to-train/who-this-course-is-for",
+            "boxing/ready-to-train/stop-signs",
+            "boxing/ready-to-train/how-hard-is-hard",
+            "boxing/ready-to-train/kit-and-space"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/first-lesson",
+          "slug": "first-lesson",
+          "title": "Your first boxing lesson",
+          "requires": [
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/first-lesson/before-you-start",
+            "boxing/first-lesson/what-happens-in-a-first-class",
+            "boxing/first-lesson/wrap-your-hands",
+            "boxing/first-lesson/stance-and-guard",
+            "boxing/first-lesson/footwork",
+            "boxing/first-lesson/the-jab-and-the-cross",
+            "boxing/first-lesson/blocking-straight-punches",
+            "boxing/first-lesson/hooks-and-uppercuts",
+            "boxing/first-lesson/first-combinations-and-shadow-boxing",
+            "boxing/first-lesson/cool-down-and-when-to-stop"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/warm-up-and-cool-down",
+          "slug": "warm-up-and-cool-down",
+          "title": "Warm-up, cool-down and mobility",
+          "requires": [
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/warm-up-and-cool-down/parts-of-a-session",
+            "boxing/warm-up-and-cool-down/a-boxers-warm-up",
+            "boxing/warm-up-and-cool-down/cool-down-and-stretching",
+            "boxing/warm-up-and-cool-down/mobility-and-balance"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/practicing-at-home",
+          "slug": "practicing-at-home",
+          "title": "Practicing at home",
+          "requires": [
+            "boxing/first-lesson",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/practicing-at-home/a-15-minute-practice-plan",
+            "boxing/practicing-at-home/bag-work",
+            "boxing/practicing-at-home/check-yourself-on-camera"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/stance-and-footwork",
+          "slug": "stance-and-footwork",
+          "title": "Stance and footwork, the bodies' way",
+          "requires": [
+            "boxing/first-lesson",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/stance-and-footwork/balance",
+            "boxing/stance-and-footwork/stance-and-guard-errors",
+            "boxing/stance-and-footwork/four-moves-and-circling",
+            "boxing/stance-and-footwork/orthodox-and-southpaw",
+            "boxing/stance-and-footwork/pendulum-steps",
+            "boxing/stance-and-footwork/side-step-and-pivots",
+            "boxing/stance-and-footwork/distance"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/building-up",
+          "slug": "building-up",
+          "title": "Building up: how much, how hard, and rest",
+          "requires": [
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/building-up/how-much-a-week",
+            "boxing/building-up/rest-sleep-and-soreness",
+            "boxing/building-up/what-a-round-asks",
+            "boxing/building-up/an-aerobic-base",
+            "boxing/building-up/skipping-rope",
+            "boxing/building-up/speed-and-coordination",
+            "boxing/building-up/little-and-often"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/straight-punches",
+          "slug": "straight-punches",
+          "title": "Straight punches done right",
+          "requires": [
+            "boxing/stance-and-footwork",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/straight-punches/the-pivot",
+            "boxing/straight-punches/the-jab-points-and-errors",
+            "boxing/straight-punches/the-straight-rear-hand",
+            "boxing/straight-punches/straight-punches-with-a-step",
+            "boxing/straight-punches/the-blind-jab",
+            "boxing/straight-punches/five-steps-for-any-punch"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/defense",
+          "slug": "defense",
+          "title": "Defense you can practice alone",
+          "requires": [
+            "boxing/straight-punches",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/defense/block-guard-and-outside-parry",
+            "boxing/defense/forearm-block-and-lead-parry",
+            "boxing/defense/the-inside-parry",
+            "boxing/defense/the-elbow-block",
+            "boxing/defense/push-away-and-side-step",
+            "boxing/defense/the-jump-back",
+            "boxing/defense/the-duck-and-the-lay-back",
+            "boxing/defense/ducking-to-the-side",
+            "boxing/defense/the-roll-under-a-hook",
+            "boxing/defense/the-outside-slip",
+            "boxing/defense/the-inside-slip",
+            "boxing/defense/the-shoulder-roll",
+            "boxing/defense/defense-with-a-partner"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/hooks-and-uppercuts",
+          "slug": "hooks-and-uppercuts",
+          "title": "Hooks and uppercuts",
+          "requires": [
+            "boxing/straight-punches"
+          ],
+          "lessons": [
+            "boxing/hooks-and-uppercuts/the-lead-hook",
+            "boxing/hooks-and-uppercuts/the-rear-hook",
+            "boxing/hooks-and-uppercuts/the-rear-uppercut",
+            "boxing/hooks-and-uppercuts/the-lead-uppercut",
+            "boxing/hooks-and-uppercuts/hooks-to-the-body",
+            "boxing/hooks-and-uppercuts/uppercuts-to-the-body",
+            "boxing/hooks-and-uppercuts/the-overhand",
+            "boxing/hooks-and-uppercuts/defending-hooks-and-uppercuts"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/combinations-and-counters",
+          "slug": "combinations-and-counters",
+          "title": "Combinations and counters",
+          "requires": [
+            "boxing/hooks-and-uppercuts",
+            "boxing/defense",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/combinations-and-counters/combinations-with-the-jab",
+            "boxing/combinations-and-counters/rear-hand-and-hook-combinations",
+            "boxing/combinations-and-counters/switch-of-attack",
+            "boxing/combinations-and-counters/feints",
+            "boxing/combinations-and-counters/single-shot-counters",
+            "boxing/combinations-and-counters/keep-combinations-short"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/looking-after-yourself",
+          "slug": "looking-after-yourself",
+          "title": "Looking after hands, shoulders and head",
+          "requires": [
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/looking-after-yourself/hands-and-wrists",
+            "boxing/looking-after-yourself/shoulders-elbows-back-shins",
+            "boxing/looking-after-yourself/knocks-to-the-head",
+            "boxing/looking-after-yourself/after-an-injury"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/shadow-rounds-and-bag-work",
+          "slug": "shadow-rounds-and-bag-work",
+          "title": "Shadow rounds and bag work",
+          "requires": [
+            "boxing/combinations-and-counters",
+            "boxing/building-up",
+            "boxing/warm-up-and-cool-down",
+            "boxing/looking-after-yourself",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/shadow-rounds-and-bag-work/shadow-boxing-in-rounds",
+            "boxing/shadow-rounds-and-bag-work/kinds-of-bag",
+            "boxing/shadow-rounds-and-bag-work/bag-work-in-a-club"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/going-further-in-a-club",
+          "slug": "going-further-in-a-club",
+          "title": "Going further in a club",
+          "requires": [
+            "boxing/practicing-at-home"
+          ],
+          "lessons": [
+            "boxing/going-further-in-a-club/body-shots-and-their-defense",
+            "boxing/going-further-in-a-club/counter-punching-and-covering-up",
+            "boxing/going-further-in-a-club/infighting-the-ropes-and-the-corner",
+            "boxing/going-further-in-a-club/tactics-against-different-opponents",
+            "boxing/going-further-in-a-club/pad-work-with-a-partner",
+            "boxing/going-further-in-a-club/sparring-what-clubs-require"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/sparring-readiness",
+          "slug": "sparring-readiness",
+          "title": "Before you spar",
+          "requires": [
+            "boxing/going-further-in-a-club",
+            "boxing/defense",
+            "boxing/looking-after-yourself",
+            "boxing/ready-to-train"
+          ],
+          "lessons": [
+            "boxing/sparring-readiness/what-sparring-means-for-your-head",
+            "boxing/sparring-readiness/three-kinds-of-sparring",
+            "boxing/sparring-readiness/what-a-club-requires",
+            "boxing/sparring-readiness/suspensions-and-coming-back",
+            "boxing/sparring-readiness/equipment-by-stage"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "boxing/joining-a-club",
+          "slug": "joining-a-club",
+          "title": "Joining a club and a first competition",
+          "requires": [
+            "boxing/going-further-in-a-club"
+          ],
+          "lessons": [
+            "boxing/joining-a-club/finding-and-joining-a-club",
+            "boxing/joining-a-club/rules-every-club-teaches",
+            "boxing/joining-a-club/a-first-competition",
+            "boxing/joining-a-club/boxing-after-35-or-40"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/boxing/"
+    },
+    "mma": {
+      "id": "mma",
+      "title": "Mixed martial arts (MMA)",
+      "home": "sport",
+      "subjects": [
+        "sport"
+      ],
+      "requires": [],
+      "parallels": [],
+      "units": [
+        {
+          "id": "mma/ready-to-train",
+          "slug": "ready-to-train",
+          "title": "Ready to train",
+          "requires": [],
+          "lessons": [
+            "mma/ready-to-train/is-now-a-good-time",
+            "mma/ready-to-train/who-this-course-is-for",
+            "mma/ready-to-train/stop-signs",
+            "mma/ready-to-train/knocks-to-the-head",
+            "mma/ready-to-train/how-hard-is-hard",
+            "mma/ready-to-train/kit-space-and-mats",
+            "mma/ready-to-train/the-tap"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "mma/first-class",
+          "slug": "first-class",
+          "title": "Your first MMA class",
+          "requires": [
+            "mma/ready-to-train"
+          ],
+          "lessons": [
+            "mma/first-class/what-happens-in-a-first-class",
+            "mma/first-class/what-to-bring",
+            "mma/first-class/skin-cuts-and-clean-kit",
+            "mma/first-class/saying-no-and-stopping",
+            "mma/first-class/pacing-yourself",
+            "mma/first-class/judging-a-gym"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "mma/rules",
+          "slug": "rules",
+          "title": "What MMA's rules allow",
+          "requires": [
+            "mma/first-class"
+          ],
+          "lessons": [
+            "mma/rules/who-sets-the-rules",
+            "mma/rules/amateur-rules",
+            "mma/rules/fouls",
+            "mma/rules/novice-limits",
+            "mma/rules/weight-cutting"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "mma/stance-and-movement",
+          "slug": "stance-and-movement",
+          "title": "The MMA stance and movement",
+          "requires": [
+            "mma/rules"
+          ],
+          "lessons": [
+            "mma/stance-and-movement/warming-up",
+            "mma/stance-and-movement/the-fighting-stance",
+            "mma/stance-and-movement/footwork",
+            "mma/stance-and-movement/stand-in-base",
+            "mma/stance-and-movement/range",
+            "mma/stance-and-movement/fitness-for-mma"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "mma/punches",
+          "slug": "punches",
+          "title": "Punches and covers in the MMA stance",
+          "requires": [
+            "mma/stance-and-movement"
+          ],
+          "lessons": [
+            "mma/punches/the-jab",
+            "mma/punches/the-cross",
+            "mma/punches/the-hook",
+            "mma/punches/the-uppercut",
+            "mma/punches/covers",
+            "mma/punches/slips-and-catches",
+            "mma/punches/combinations-and-counters",
+            "mma/punches/shadow-rounds"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "mma/kicks",
+          "slug": "kicks",
+          "title": "Kicks",
+          "requires": [
+            "mma/punches"
+          ],
+          "lessons": [
+            "mma/kicks/the-push-kick",
+            "mma/kicks/the-round-kick",
+            "mma/kicks/defending-kicks",
+            "mma/kicks/kicks-in-a-club"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/mma/"
+    },
+    "programming-in-python": {
+      "id": "programming-in-python",
+      "title": "Programming in Python",
+      "home": "computing",
+      "subjects": [
+        "computing"
+      ],
+      "requires": [],
+      "parallels": [
+        {
+          "course": "computer-science-foundations",
+          "why": "Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code."
+        }
+      ],
+      "units": [
+        {
+          "id": "programming-in-python/quantities-and-text",
+          "slug": "quantities-and-text",
+          "title": "Quantities and text",
+          "requires": [],
+          "lessons": [
+            "programming-in-python/quantities-and-text/choose-an-arithmetic-operator",
+            "programming-in-python/quantities-and-text/group-a-calculation",
+            "programming-in-python/quantities-and-text/keep-a-remainder",
+            "programming-in-python/quantities-and-text/index-and-slice-a-label",
+            "programming-in-python/quantities-and-text/format-a-line-of-output"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/text-work-in-small-steps",
+          "slug": "text-work-in-small-steps",
+          "title": "Text work in small steps",
+          "requires": [
+            "programming-in-python/quantities-and-text"
+          ],
+          "lessons": [
+            "programming-in-python/text-work-in-small-steps/strip-surrounding-spaces",
+            "programming-in-python/text-work-in-small-steps/split-a-short-line",
+            "programming-in-python/text-work-in-small-steps/join-words-with-a-separator",
+            "programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment",
+            "programming-in-python/text-work-in-small-steps/normalize-a-typed-category"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/decisions",
+          "slug": "decisions",
+          "title": "Decisions",
+          "requires": [
+            "programming-in-python/quantities-and-text"
+          ],
+          "lessons": [
+            "programming-in-python/decisions/ask-a-true-or-false-question",
+            "programming-in-python/decisions/choose-a-branch",
+            "programming-in-python/decisions/handle-a-boundary-value",
+            "programming-in-python/decisions/combine-two-conditions",
+            "programming-in-python/decisions/trace-a-ticket-rule"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/repeated-work",
+          "slug": "repeated-work",
+          "title": "Repeated work",
+          "requires": [
+            "programming-in-python/decisions"
+          ],
+          "lessons": [
+            "programming-in-python/repeated-work/read-a-for-loop",
+            "programming-in-python/repeated-work/choose-the-bounds-of-range",
+            "programming-in-python/repeated-work/trace-a-while-loop",
+            "programming-in-python/repeated-work/keep-a-running-total",
+            "programming-in-python/repeated-work/stop-a-search-at-a-match"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/lists-and-dictionaries",
+          "slug": "lists-and-dictionaries",
+          "title": "Lists and dictionaries",
+          "requires": [
+            "programming-in-python/repeated-work"
+          ],
+          "lessons": [
+            "programming-in-python/lists-and-dictionaries/build-an-ordered-list",
+            "programming-in-python/lists-and-dictionaries/update-an-item-by-index",
+            "programming-in-python/lists-and-dictionaries/look-up-a-key",
+            "programming-in-python/lists-and-dictionaries/count-repeated-labels",
+            "programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/records-in-a-collection",
+          "slug": "records-in-a-collection",
+          "title": "Records in a collection",
+          "requires": [
+            "programming-in-python/lists-and-dictionaries"
+          ],
+          "lessons": [
+            "programming-in-python/records-in-a-collection/unpack-a-pair",
+            "programming-in-python/records-in-a-collection/read-a-list-of-records",
+            "programming-in-python/records-in-a-collection/keep-an-index-with-enumerate",
+            "programming-in-python/records-in-a-collection/sort-numbers-and-strings",
+            "programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/functions",
+          "slug": "functions",
+          "title": "Functions",
+          "requires": [
+            "programming-in-python/decisions"
+          ],
+          "lessons": [
+            "programming-in-python/functions/give-a-repeated-task-a-name",
+            "programming-in-python/functions/pass-an-argument",
+            "programming-in-python/functions/return-a-result",
+            "programming-in-python/functions/trace-a-local-name",
+            "programming-in-python/functions/compose-two-small-functions"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/organize-a-small-program",
+          "slug": "organize-a-small-program",
+          "title": "Organize a small program",
+          "requires": [
+            "programming-in-python/functions"
+          ],
+          "lessons": [
+            "programming-in-python/organize-a-small-program/import-a-standard-module",
+            "programming-in-python/organize-a-small-program/read-a-qualified-name",
+            "programming-in-python/organize-a-small-program/draw-repeatable-random-numbers",
+            "programming-in-python/organize-a-small-program/document-a-function-with-a-docstring",
+            "programming-in-python/organize-a-small-program/trace-the-programs-entry-point"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/readable-code",
+          "slug": "readable-code",
+          "title": "Readable code",
+          "requires": [
+            "programming-in-python/functions",
+            "programming-in-python/organize-a-small-program"
+          ],
+          "lessons": [
+            "programming-in-python/readable-code/write-a-comment",
+            "programming-in-python/readable-code/choose-a-valid-name",
+            "programming-in-python/readable-code/keep-clear-of-the-keywords",
+            "programming-in-python/readable-code/name-things-the-pep-8-way",
+            "programming-in-python/readable-code/space-a-line-for-a-reader"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/files-and-tables",
+          "slug": "files-and-tables",
+          "title": "Files and tables",
+          "requires": [
+            "programming-in-python/functions"
+          ],
+          "lessons": [
+            "programming-in-python/files-and-tables/locate-a-file-relative-to-the-working-directory",
+            "programming-in-python/files-and-tables/open-and-close-a-text-file",
+            "programming-in-python/files-and-tables/read-csv-rows",
+            "programming-in-python/files-and-tables/convert-a-column-deliberately",
+            "programming-in-python/files-and-tables/write-a-summary-csv"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/errors-and-tests",
+          "slug": "errors-and-tests",
+          "title": "Errors and tests",
+          "requires": [
+            "programming-in-python/functions"
+          ],
+          "lessons": [
+            "programming-in-python/errors-and-tests/classify-a-failure",
+            "programming-in-python/errors-and-tests/reduce-it-to-one-input",
+            "programming-in-python/errors-and-tests/catch-a-specific-exception",
+            "programming-in-python/errors-and-tests/write-an-expected-result-check",
+            "programming-in-python/errors-and-tests/keep-a-regression-case"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "programming-in-python/define-your-own-objects",
+          "slug": "define-your-own-objects",
+          "title": "Define your own objects",
+          "requires": [
+            "programming-in-python/functions"
+          ],
+          "lessons": [
+            "programming-in-python/define-your-own-objects/make-an-object-from-a-class",
+            "programming-in-python/define-your-own-objects/give-a-class-a-method",
+            "programming-in-python/define-your-own-objects/keep-each-objects-own-values",
+            "programming-in-python/define-your-own-objects/build-a-class-on-another",
+            "programming-in-python/define-your-own-objects/override-a-method"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/programming-in-python/"
+    },
+    "computer-science-foundations": {
+      "id": "computer-science-foundations",
+      "title": "Computer Science Foundations",
+      "home": "computing",
+      "subjects": [
+        "computing"
+      ],
+      "requires": [],
+      "parallels": [
+        {
+          "course": "programming-in-python",
+          "why": "Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code."
+        }
+      ],
+      "units": [
+        {
+          "id": "computer-science-foundations/reason-with-true-and-false",
+          "slug": "reason-with-true-and-false",
+          "title": "Reason with true and false",
+          "requires": [],
+          "lessons": [
+            "computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate",
+            "computer-science-foundations/reason-with-true-and-false/fill-an-and-table",
+            "computer-science-foundations/reason-with-true-and-false/fill-an-or-table",
+            "computer-science-foundations/reason-with-true-and-false/negate-a-condition",
+            "computer-science-foundations/reason-with-true-and-false/check-two-rules"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/logic-gates-and-an-adder",
+          "slug": "logic-gates-and-an-adder",
+          "title": "Logic gates and an adder",
+          "requires": [
+            "computer-science-foundations/reason-with-true-and-false"
+          ],
+          "lessons": [
+            "computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table",
+            "computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates",
+            "computer-science-foundations/logic-gates-and-an-adder/build-other-gates-from-nand",
+            "computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder",
+            "computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/hexadecimal-and-negative-numbers",
+          "slug": "hexadecimal-and-negative-numbers",
+          "title": "Hexadecimal and negative numbers",
+          "requires": [
+            "computer-science-foundations/logic-gates-and-an-adder"
+          ],
+          "lessons": [
+            "computer-science-foundations/hexadecimal-and-negative-numbers/write-four-bits-as-one-hex-digit",
+            "computer-science-foundations/hexadecimal-and-negative-numbers/read-a-hex-numbers-value",
+            "computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement",
+            "computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/memory-from-gates",
+          "slug": "memory-from-gates",
+          "title": "Memory from gates",
+          "requires": [
+            "computer-science-foundations/logic-gates-and-an-adder"
+          ],
+          "lessons": [
+            "computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch",
+            "computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises",
+            "computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register",
+            "computer-science-foundations/memory-from-gates/find-a-value-by-its-address"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/algorithms-on-paper",
+          "slug": "algorithms-on-paper",
+          "title": "Algorithms on paper",
+          "requires": [
+            "computer-science-foundations/reason-with-true-and-false"
+          ],
+          "lessons": [
+            "computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs",
+            "computer-science-foundations/algorithms-on-paper/write-an-unambiguous-instruction",
+            "computer-science-foundations/algorithms-on-paper/trace-a-decision",
+            "computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends",
+            "computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/instructions-and-running-programs",
+          "slug": "instructions-and-running-programs",
+          "title": "Instructions and running programs",
+          "requires": [
+            "computer-science-foundations/algorithms-on-paper"
+          ],
+          "lessons": [
+            "computer-science-foundations/instructions-and-running-programs/decode-an-invented-instruction",
+            "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address",
+            "computer-science-foundations/instructions-and-running-programs/step-through-a-conditional-jump",
+            "computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks",
+            "computer-science-foundations/instructions-and-running-programs/distinguish-working-memory-and-persistent-files"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/from-source-code-to-machine-code",
+          "slug": "from-source-code-to-machine-code",
+          "title": "From source code to machine code",
+          "requires": [
+            "computer-science-foundations/instructions-and-running-programs"
+          ],
+          "lessons": [
+            "computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions",
+            "computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs",
+            "computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time",
+            "computer-science-foundations/from-source-code-to-machine-code/compare-compiled-and-interpreted-programs",
+            "computer-science-foundations/from-source-code-to-machine-code/translate-one-line-for-two-machines"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/search-sort-and-cost",
+          "slug": "search-sort-and-cost",
+          "title": "Search, sort and cost",
+          "requires": [
+            "computer-science-foundations/algorithms-on-paper"
+          ],
+          "lessons": [
+            "computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search",
+            "computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search",
+            "computer-science-foundations/search-sort-and-cost/insert-one-card-into-sorted-order",
+            "computer-science-foundations/search-sort-and-cost/trace-a-sort-on-repeated-keys",
+            "computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/operating-systems",
+          "slug": "operating-systems",
+          "title": "Operating systems",
+          "requires": [
+            "computer-science-foundations/instructions-and-running-programs"
+          ],
+          "lessons": [
+            "computer-science-foundations/operating-systems/say-what-an-operating-system-does",
+            "computer-science-foundations/operating-systems/follow-a-process-through-its-states",
+            "computer-science-foundations/operating-systems/schedule-processes-round-robin",
+            "computer-science-foundations/operating-systems/give-each-process-its-own-memory"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/networks",
+          "slug": "networks",
+          "title": "Networks",
+          "requires": [
+            "computer-science-foundations/algorithms-on-paper"
+          ],
+          "lessons": [
+            "computer-science-foundations/networks/agree-on-a-message-format",
+            "computer-science-foundations/networks/split-a-message-into-numbered-pieces",
+            "computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order",
+            "computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol",
+            "computer-science-foundations/networks/explain-a-duplicate-request"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "computer-science-foundations/encryption-and-security",
+          "slug": "encryption-and-security",
+          "title": "Encryption and security",
+          "requires": [
+            "computer-science-foundations/networks"
+          ],
+          "lessons": [
+            "computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher",
+            "computer-science-foundations/encryption-and-security/break-a-weak-cipher",
+            "computer-science-foundations/encryption-and-security/share-a-key-or-publish-one",
+            "computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash",
+            "computer-science-foundations/encryption-and-security/add-a-second-factor-and-spot-an-attack"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/computer-science-foundations/"
+    },
+    "nutrition": {
+      "id": "nutrition",
+      "title": "Nutrition",
+      "home": "food-and-nutrition",
+      "subjects": [
+        "food-and-nutrition"
+      ],
+      "requires": [],
+      "parallels": [],
+      "units": [
+        {
+          "id": "nutrition/read-a-food-label",
+          "slug": "read-a-food-label",
+          "title": "Read a food label",
+          "requires": [],
+          "lessons": [
+            "nutrition/read-a-food-label/find-the-serving",
+            "nutrition/read-a-food-label/scale-a-portion",
+            "nutrition/read-a-food-label/read-percent-daily-value",
+            "nutrition/read-a-food-label/total-and-added-sugars",
+            "nutrition/read-a-food-label/compare-two-labels"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/food-nutrients-and-measurements",
+          "slug": "food-nutrients-and-measurements",
+          "title": "Food, nutrients and measurements",
+          "requires": [
+            "nutrition/read-a-food-label"
+          ],
+          "lessons": [
+            "nutrition/food-nutrients-and-measurements/distinguish-food-from-nutrient",
+            "nutrition/food-nutrients-and-measurements/sort-macro-and-micronutrients",
+            "nutrition/food-nutrients-and-measurements/read-grams-milligrams-and-micrograms",
+            "nutrition/food-nutrients-and-measurements/compare-entries-per-100-g",
+            "nutrition/food-nutrients-and-measurements/choose-a-matching-food-record"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/calories-and-nutrient-classes",
+          "slug": "calories-and-nutrient-classes",
+          "title": "Calories and the six classes of nutrients",
+          "requires": [
+            "nutrition/food-nutrients-and-measurements"
+          ],
+          "lessons": [
+            "nutrition/calories-and-nutrient-classes/name-the-six-classes-of-nutrients",
+            "nutrition/calories-and-nutrient-classes/read-the-calories-line",
+            "nutrition/calories-and-nutrient-classes/work-out-calories-from-grams",
+            "nutrition/calories-and-nutrient-classes/sort-nutrients-to-get-less-of-and-more-of",
+            "nutrition/calories-and-nutrient-classes/compare-energy-in-and-energy-out"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/the-dietary-guidelines-for-americans",
+          "slug": "the-dietary-guidelines-for-americans",
+          "title": "The Dietary Guidelines for Americans",
+          "requires": [
+            "nutrition/calories-and-nutrient-classes"
+          ],
+          "lessons": [
+            "nutrition/the-dietary-guidelines-for-americans/name-who-publishes-the-guidelines",
+            "nutrition/the-dietary-guidelines-for-americans/read-the-daily-serving-goals",
+            "nutrition/the-dietary-guidelines-for-americans/work-out-a-protein-goal",
+            "nutrition/the-dietary-guidelines-for-americans/check-a-meal-for-added-sugars",
+            "nutrition/the-dietary-guidelines-for-americans/check-sodium-and-saturated-fat"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/dietary-reference-intakes-and-food-records",
+          "slug": "dietary-reference-intakes-and-food-records",
+          "title": "Dietary Reference Intakes and food records",
+          "requires": [
+            "nutrition/the-dietary-guidelines-for-americans"
+          ],
+          "lessons": [
+            "nutrition/dietary-reference-intakes-and-food-records/name-the-four-reference-values",
+            "nutrition/dietary-reference-intakes-and-food-records/tell-the-ear-from-the-rda",
+            "nutrition/dietary-reference-intakes-and-food-records/read-the-macronutrient-ranges",
+            "nutrition/dietary-reference-intakes-and-food-records/read-a-food-record",
+            "nutrition/dietary-reference-intakes-and-food-records/compare-a-few-days-with-a-reference-value"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/how-nutrition-science-works",
+          "slug": "how-nutrition-science-works",
+          "title": "How nutrition science works",
+          "requires": [
+            "nutrition/dietary-reference-intakes-and-food-records"
+          ],
+          "lessons": [
+            "nutrition/how-nutrition-science-works/name-the-steps-of-the-scientific-method",
+            "nutrition/how-nutrition-science-works/sort-a-study-by-its-type",
+            "nutrition/how-nutrition-science-works/tell-an-observation-from-a-cause",
+            "nutrition/how-nutrition-science-works/follow-the-evidence-based-approach",
+            "nutrition/how-nutrition-science-works/check-where-a-claim-comes-from"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/how-food-is-broken-down-and-absorbed",
+          "slug": "how-food-is-broken-down-and-absorbed",
+          "title": "How food is broken down and absorbed",
+          "requires": [
+            "nutrition/how-nutrition-science-works"
+          ],
+          "lessons": [
+            "nutrition/how-food-is-broken-down-and-absorbed/trace-the-gi-tract",
+            "nutrition/how-food-is-broken-down-and-absorbed/name-what-each-nutrient-is-broken-into",
+            "nutrition/how-food-is-broken-down-and-absorbed/match-each-juice-to-its-organ",
+            "nutrition/how-food-is-broken-down-and-absorbed/follow-food-as-muscles-push-it",
+            "nutrition/how-food-is-broken-down-and-absorbed/say-where-nutrients-are-absorbed"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/carbohydrates-fats-and-protein",
+          "slug": "carbohydrates-fats-and-protein",
+          "title": "Carbohydrates, fats and protein",
+          "requires": [
+            "nutrition/how-food-is-broken-down-and-absorbed"
+          ],
+          "lessons": [
+            "nutrition/carbohydrates-fats-and-protein/sort-sugars-starches-and-fiber",
+            "nutrition/carbohydrates-fats-and-protein/read-the-carbohydrate-lines",
+            "nutrition/carbohydrates-fats-and-protein/name-the-three-kinds-of-lipids",
+            "nutrition/carbohydrates-fats-and-protein/tell-saturated-unsaturated-and-trans-fats-apart",
+            "nutrition/carbohydrates-fats-and-protein/name-the-parts-and-jobs-of-a-protein"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/how-the-body-uses-energy-from-food",
+          "slug": "how-the-body-uses-energy-from-food",
+          "title": "How the body uses energy from food",
+          "requires": [
+            "nutrition/carbohydrates-fats-and-protein"
+          ],
+          "lessons": [
+            "nutrition/how-the-body-uses-energy-from-food/tell-breakdown-from-building",
+            "nutrition/how-the-body-uses-energy-from-food/follow-food-energy-into-atp",
+            "nutrition/how-the-body-uses-energy-from-food/name-the-three-stages-of-breakdown",
+            "nutrition/how-the-body-uses-energy-from-food/say-how-the-body-stores-extra-energy",
+            "nutrition/how-the-body-uses-energy-from-food/say-what-the-body-does-between-meals"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/body-weight-and-its-measures",
+          "slug": "body-weight-and-its-measures",
+          "title": "Body weight and its measures",
+          "requires": [
+            "nutrition/how-the-body-uses-energy-from-food"
+          ],
+          "lessons": [
+            "nutrition/body-weight-and-its-measures/work-out-a-body-mass-index",
+            "nutrition/body-weight-and-its-measures/read-the-bmi-categories",
+            "nutrition/body-weight-and-its-measures/name-the-ways-body-fat-is-measured",
+            "nutrition/body-weight-and-its-measures/work-out-a-waist-to-hip-ratio",
+            "nutrition/body-weight-and-its-measures/name-what-influences-how-much-people-eat"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/fat-soluble-and-water-soluble-vitamins",
+          "slug": "fat-soluble-and-water-soluble-vitamins",
+          "title": "Fat-soluble and water-soluble vitamins",
+          "requires": [
+            "nutrition/body-weight-and-its-measures"
+          ],
+          "lessons": [
+            "nutrition/fat-soluble-and-water-soluble-vitamins/sort-the-thirteen-vitamins",
+            "nutrition/fat-soluble-and-water-soluble-vitamins/say-which-vitamins-the-body-stores",
+            "nutrition/fat-soluble-and-water-soluble-vitamins/match-a-vitamin-to-its-job",
+            "nutrition/fat-soluble-and-water-soluble-vitamins/find-a-food-source-of-a-vitamin",
+            "nutrition/fat-soluble-and-water-soluble-vitamins/name-the-condition-linked-with-too-little"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/major-and-trace-minerals",
+          "slug": "major-and-trace-minerals",
+          "title": "Major and trace minerals",
+          "requires": [
+            "nutrition/fat-soluble-and-water-soluble-vitamins"
+          ],
+          "lessons": [
+            "nutrition/major-and-trace-minerals/sort-minerals-into-major-and-trace",
+            "nutrition/major-and-trace-minerals/say-where-the-body-keeps-its-calcium",
+            "nutrition/major-and-trace-minerals/read-the-adult-intake-figures",
+            "nutrition/major-and-trace-minerals/find-a-food-source-of-a-mineral",
+            "nutrition/major-and-trace-minerals/name-the-condition-linked-with-too-little"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/water-and-fluid-balance",
+          "slug": "water-and-fluid-balance",
+          "title": "Water and fluid balance",
+          "requires": [
+            "nutrition/major-and-trace-minerals"
+          ],
+          "lessons": [
+            "nutrition/water-and-fluid-balance/name-the-jobs-of-water",
+            "nutrition/water-and-fluid-balance/add-up-the-water-in",
+            "nutrition/water-and-fluid-balance/sort-the-water-out",
+            "nutrition/water-and-fluid-balance/read-the-water-in-foods",
+            "nutrition/water-and-fluid-balance/follow-how-the-body-keeps-the-balance"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/nutrition-and-physical-activity",
+          "slug": "nutrition-and-physical-activity",
+          "title": "Nutrition and physical activity",
+          "requires": [
+            "nutrition/water-and-fluid-balance"
+          ],
+          "lessons": [
+            "nutrition/nutrition-and-physical-activity/name-the-elements-of-fitness",
+            "nutrition/nutrition-and-physical-activity/read-the-adult-activity-recommendations",
+            "nutrition/nutrition-and-physical-activity/tell-anaerobic-from-aerobic-metabolism",
+            "nutrition/nutrition-and-physical-activity/follow-the-fuel-as-exercise-goes-on",
+            "nutrition/nutrition-and-physical-activity/say-why-water-needs-rise-during-exercise"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/nutrition-from-pregnancy-to-the-toddler-years",
+          "slug": "nutrition-from-pregnancy-to-the-toddler-years",
+          "title": "Nutrition from pregnancy to the toddler years",
+          "requires": [
+            "nutrition/nutrition-and-physical-activity"
+          ],
+          "lessons": [
+            "nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-the-calorie-changes-by-stage",
+            "nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-the-weight-gain-ranges",
+            "nutrition/nutrition-from-pregnancy-to-the-toddler-years/name-the-intake-values-that-rise-in-pregnancy",
+            "nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-the-steps-for-feeding-in-the-first-year",
+            "nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-signs-of-readiness-hunger-and-fullness"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/nutrition-from-childhood-to-older-age",
+          "slug": "nutrition-from-childhood-to-older-age",
+          "title": "Nutrition from childhood to older age",
+          "requires": [
+            "nutrition/nutrition-from-pregnancy-to-the-toddler-years"
+          ],
+          "lessons": [
+            "nutrition/nutrition-from-childhood-to-older-age/read-calorie-ranges-for-children-and-teenagers",
+            "nutrition/nutrition-from-childhood-to-older-age/read-calorie-ranges-for-adults",
+            "nutrition/nutrition-from-childhood-to-older-age/name-what-changes-in-childhood-and-adolescence",
+            "nutrition/nutrition-from-childhood-to-older-age/name-the-nutrients-older-adults-fall-short-on",
+            "nutrition/nutrition-from-childhood-to-older-age/read-the-fluid-gap-in-older-age"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/claims-on-food-labels-and-dietary-supplements",
+          "slug": "claims-on-food-labels-and-dietary-supplements",
+          "title": "Claims on food labels and dietary supplements",
+          "requires": [
+            "nutrition/nutrition-from-childhood-to-older-age"
+          ],
+          "lessons": [
+            "nutrition/claims-on-food-labels-and-dietary-supplements/sort-a-label-claim-into-its-kind",
+            "nutrition/claims-on-food-labels-and-dietary-supplements/check-a-sodium-claim-against-its-definition",
+            "nutrition/claims-on-food-labels-and-dietary-supplements/check-a-food-against-the-healthy-claim",
+            "nutrition/claims-on-food-labels-and-dietary-supplements/read-a-supplement-facts-panel",
+            "nutrition/claims-on-food-labels-and-dietary-supplements/name-what-fda-reviews-before-a-supplement-is-sold"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/food-security-and-food-assistance",
+          "slug": "food-security-and-food-assistance",
+          "title": "Food security and food assistance",
+          "requires": [
+            "nutrition/claims-on-food-labels-and-dietary-supplements"
+          ],
+          "lessons": [
+            "nutrition/food-security-and-food-assistance/name-the-four-ranges-of-food-security",
+            "nutrition/food-security-and-food-assistance/tell-food-insecurity-from-hunger",
+            "nutrition/food-security-and-food-assistance/classify-a-household-from-its-answers",
+            "nutrition/food-security-and-food-assistance/read-the-national-food-security-figures",
+            "nutrition/food-security-and-food-assistance/name-the-federal-food-assistance-programs"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/protein-quality-and-protein-needs",
+          "slug": "protein-quality-and-protein-needs",
+          "title": "Protein quality and protein needs",
+          "requires": [
+            "nutrition/food-security-and-food-assistance"
+          ],
+          "lessons": [
+            "nutrition/protein-quality-and-protein-needs/name-the-essential-amino-acids",
+            "nutrition/protein-quality-and-protein-needs/tell-complete-from-incomplete-protein-sources",
+            "nutrition/protein-quality-and-protein-needs/pair-complementary-proteins",
+            "nutrition/protein-quality-and-protein-needs/read-a-protein-quality-score",
+            "nutrition/protein-quality-and-protein-needs/work-out-a-protein-rda"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/fiber-whole-grains-and-the-ingredient-list",
+          "slug": "fiber-whole-grains-and-the-ingredient-list",
+          "title": "Fiber, whole grains and the ingredient list",
+          "requires": [
+            "nutrition/protein-quality-and-protein-needs"
+          ],
+          "lessons": [
+            "nutrition/fiber-whole-grains-and-the-ingredient-list/tell-soluble-from-insoluble-fiber",
+            "nutrition/fiber-whole-grains-and-the-ingredient-list/sort-whole-grains-from-refined-grains",
+            "nutrition/fiber-whole-grains-and-the-ingredient-list/read-the-order-of-an-ingredient-list",
+            "nutrition/fiber-whole-grains-and-the-ingredient-list/find-the-whole-grain-on-an-ingredient-list",
+            "nutrition/fiber-whole-grains-and-the-ingredient-list/add-up-fiber-against-the-adequate-intake"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/handling-storing-and-cooking-food",
+          "slug": "handling-storing-and-cooking-food",
+          "title": "Handling, storing and cooking food",
+          "requires": [
+            "nutrition/fiber-whole-grains-and-the-ingredient-list"
+          ],
+          "lessons": [
+            "nutrition/handling-storing-and-cooking-food/name-the-four-steps-for-handling-food",
+            "nutrition/handling-storing-and-cooking-food/tell-a-food-infection-from-a-food-intoxication",
+            "nutrition/handling-storing-and-cooking-food/read-the-minimum-internal-temperatures",
+            "nutrition/handling-storing-and-cooking-food/keep-food-out-of-the-danger-zone",
+            "nutrition/handling-storing-and-cooking-food/name-who-oversees-the-food-supply"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/wasted-food-and-sustainable-food-systems",
+          "slug": "wasted-food-and-sustainable-food-systems",
+          "title": "Wasted food and sustainable food systems",
+          "requires": [
+            "nutrition/handling-storing-and-cooking-food"
+          ],
+          "lessons": [
+            "nutrition/wasted-food-and-sustainable-food-systems/tell-food-loss-from-food-waste",
+            "nutrition/wasted-food-and-sustainable-food-systems/read-how-much-food-the-us-wastes",
+            "nutrition/wasted-food-and-sustainable-food-systems/rank-the-ways-to-manage-wasted-food",
+            "nutrition/wasted-food-and-sustainable-food-systems/tell-composting-from-landfilling",
+            "nutrition/wasted-food-and-sustainable-food-systems/name-the-three-dimensions-of-a-sustainable-food-system"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/essential-fatty-acids-and-omega-3s",
+          "slug": "essential-fatty-acids-and-omega-3s",
+          "title": "Essential fatty acids and omega-3s",
+          "requires": [
+            "nutrition/wasted-food-and-sustainable-food-systems"
+          ],
+          "lessons": [
+            "nutrition/essential-fatty-acids-and-omega-3s/tell-essential-from-nonessential-fatty-acids",
+            "nutrition/essential-fatty-acids-and-omega-3s/read-an-omega-name",
+            "nutrition/essential-fatty-acids-and-omega-3s/name-the-three-main-omega-3s",
+            "nutrition/essential-fatty-acids-and-omega-3s/read-the-recommended-amounts-of-ala",
+            "nutrition/essential-fatty-acids-and-omega-3s/find-food-sources-of-omega-3s"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        },
+        {
+          "id": "nutrition/highly-processed-foods-and-the-nova-groups",
+          "slug": "highly-processed-foods-and-the-nova-groups",
+          "title": "Highly processed foods and the NOVA groups",
+          "requires": [
+            "nutrition/essential-fatty-acids-and-omega-3s"
+          ],
+          "lessons": [
+            "nutrition/highly-processed-foods-and-the-nova-groups/name-the-four-nova-groups",
+            "nutrition/highly-processed-foods-and-the-nova-groups/place-a-food-in-its-nova-group",
+            "nutrition/highly-processed-foods-and-the-nova-groups/spot-an-ultra-processed-food-on-its-ingredient-list",
+            "nutrition/highly-processed-foods-and-the-nova-groups/tell-a-processed-food-from-an-ultra-processed-one",
+            "nutrition/highly-processed-foods-and-the-nova-groups/read-what-the-guidelines-say-about-highly-processed-foods"
+          ],
+          "simple_ready": false,
+          "simple_lessons": 0
+        }
+      ],
+      "url": "https://quarry.school/courses/nutrition/"
+    }
+  },
+  "lesson_links": {
+    "college-algebra/inverse-functions/checking-that-two-functions-are-inverses": [
+      {
+        "lesson": "college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means",
+        "uses": "Using that an inverse sends each output back to its input"
+      }
+    ],
+    "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test": [
+      {
+        "lesson": "college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means",
+        "uses": "Seeing that a shared output would give the inverse two answers"
+      }
+    ],
+    "college-algebra/inverse-functions/domain-and-range-trade-places": [
+      {
+        "lesson": "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+        "uses": "Confirming the function is one-to-one so its inverse exists"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means",
+        "uses": "Reading f(a) = b and f inverse of b = a as the same fact"
+      }
+    ],
+    "college-algebra/inverse-functions/reading-an-inverse-from-a-table-and-from-a-graph": [
+      {
+        "lesson": "college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means",
+        "uses": "Turning each pair of f around for the inverse"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+        "uses": "Checking one-to-one with the horizontal line test first"
+      }
+    ],
+    "college-algebra/inverse-functions/restricting-a-domain-so-an-inverse-exists": [
+      {
+        "lesson": "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+        "uses": "Choosing a piece of the domain that passes the horizontal line test"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/domain-and-range-trade-places",
+        "uses": "Trading the restricted domain and the range for the inverse"
+      }
+    ],
+    "college-algebra/inverse-functions/finding-the-inverse-of-a-formula-by-swapping-and-solving": [
+      {
+        "lesson": "college-algebra/inverse-functions/restricting-a-domain-so-an-inverse-exists",
+        "uses": "Carrying a restricted domain into the swapped equation"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/domain-and-range-trade-places",
+        "uses": "Using that the inverse's domain is the original range"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/checking-that-two-functions-are-inverses",
+        "uses": "Checking the inverse by composing back to the start"
+      }
+    ],
+    "college-algebra/complex-numbers/a-complex-number-as-a-point-in-a-plane": [
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Using the imaginary unit i, whose square is −1"
+      }
+    ],
+    "college-algebra/complex-numbers/adding-and-subtracting-complex-numbers": [
+      {
+        "lesson": "college-algebra/complex-numbers/a-complex-number-as-a-point-in-a-plane",
+        "uses": "Treating the real part and the imaginary part as separate directions"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Treating i as one fixed number that follows the rules of arithmetic"
+      }
+    ],
+    "college-algebra/complex-numbers/multiplying-complex-numbers": [
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Replacing i² with −1"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/adding-and-subtracting-complex-numbers",
+        "uses": "Collecting real terms together and i terms together"
+      }
+    ],
+    "college-algebra/complex-numbers/the-conjugate-and-dividing-complex-numbers": [
+      {
+        "lesson": "college-algebra/complex-numbers/multiplying-complex-numbers",
+        "uses": "Multiplying a complex number by its conjugate term by term"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Replacing i² with −1 so the denominator becomes real"
+      }
+    ],
+    "college-algebra/complex-numbers/powers-of-i-repeat-every-four": [
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Building each power of i from i² = −1"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/multiplying-complex-numbers",
+        "uses": "Multiplying complex numbers in longer calculations"
+      }
+    ],
+    "college-algebra/quadratic-functions/the-vertex-form-f-x-a-x-h-2-k": [
+      {
+        "lesson": "college-algebra/quadratic-functions/the-parabola-and-its-parts",
+        "uses": "Reading the vertex, axis and opening named in the previous lesson"
+      }
+    ],
+    "college-algebra/quadratic-functions/from-general-form-to-vertex-form": [
+      {
+        "lesson": "college-algebra/quadratic-functions/the-vertex-form-f-x-a-x-h-2-k",
+        "uses": "Rewriting toward vertex form, whose turning point is visible"
+      }
+    ],
+    "college-algebra/quadratic-functions/domain-and-range-of-a-quadratic": [
+      {
+        "lesson": "college-algebra/quadratic-functions/from-general-form-to-vertex-form",
+        "uses": "Finding the vertex input from the general form"
+      },
+      {
+        "lesson": "college-algebra/quadratic-functions/the-vertex-form-f-x-a-x-h-2-k",
+        "uses": "Using vertex form, where the square is never negative, to bound the outputs"
+      }
+    ],
+    "college-algebra/quadratic-functions/largest-and-smallest-values-in-a-word-problem": [
+      {
+        "lesson": "college-algebra/quadratic-functions/domain-and-range-of-a-quadratic",
+        "uses": "Using the vertex height as the largest or smallest output"
+      },
+      {
+        "lesson": "college-algebra/quadratic-functions/from-general-form-to-vertex-form",
+        "uses": "Finding the vertex input as −b over 2a"
+      }
+    ],
+    "college-algebra/quadratic-functions/the-intercepts-and-what-the-discriminant-says": [
+      {
+        "lesson": "college-algebra/quadratic-functions/the-parabola-and-its-parts",
+        "uses": "Placing a single touching point at the vertex"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Writing complex roots with i when the discriminant is negative"
+      }
+    ],
+    "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-power-function": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/power-functions",
+        "uses": "Reading a power function as kx^{p} with its coefficient k and power p"
+      }
+    ],
+    "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/power-functions",
+        "uses": "Building a polynomial as a sum of power functions kx^{p}"
+      }
+    ],
+    "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-polynomial-comes-from-its-leading-term": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-power-function",
+        "uses": "Applying the end-behavior rules of the power function y = a_{n}x^{n}"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Finding the degree and the leading term"
+      }
+    ],
+    "college-algebra/power-functions-and-polynomial-functions/intercepts-of-a-polynomial": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Reading f(0) as the constant term"
+      }
+    ],
+    "college-algebra/power-functions-and-polynomial-functions/turning-points": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Using the degree to bound the number of turns"
+      }
+    ],
+    "college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/intercepts-of-a-polynomial",
+        "uses": "Finding x-intercepts by setting each factor to zero"
+      }
+    ],
+    "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero": [
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form",
+        "uses": "Finding each zero from its factor before counting repeats"
+      }
+    ],
+    "college-algebra/graphs-of-polynomial-functions/the-intermediate-value-theorem": [
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero",
+        "uses": "Allowing for zeros where the graph touches and turns without a sign change"
+      }
+    ],
+    "college-algebra/graphs-of-polynomial-functions/sketching-a-polynomial-from-its-features": [
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form",
+        "uses": "Finding the zeros from the factors"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero",
+        "uses": "Crossing at odd multiplicity and touching at even multiplicity"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/the-intermediate-value-theorem",
+        "uses": "Keeping one sign on each interval between neighboring zeros"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-polynomial-comes-from-its-leading-term",
+        "uses": "Drawing the ends from the leading term"
+      }
+    ],
+    "college-algebra/graphs-of-polynomial-functions/writing-a-formula-from-a-graph": [
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form",
+        "uses": "Turning each zero back into a factor"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero",
+        "uses": "Choosing even powers for touches and odd powers for crossings"
+      }
+    ],
+    "college-algebra/dividing-polynomials/polynomial-long-division": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Comparing degrees and dividing leading terms"
+      }
+    ],
+    "college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder": [
+      {
+        "lesson": "college-algebra/dividing-polynomials/polynomial-long-division",
+        "uses": "Reading the quotient and remainder that long division produces"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Checking that the remainder has lower degree than the divisor"
+      }
+    ],
+    "college-algebra/dividing-polynomials/synthetic-division-by-x-c": [
+      {
+        "lesson": "college-algebra/dividing-polynomials/polynomial-long-division",
+        "uses": "Doing the same cancellations as long division in a shorter table"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder",
+        "uses": "Checking the result with dividend = divisor × quotient + remainder"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Listing coefficients in descending powers with zeros for missing powers"
+      }
+    ],
+    "college-algebra/dividing-polynomials/dividing-by-a-divisor-of-degree-two": [
+      {
+        "lesson": "college-algebra/dividing-polynomials/polynomial-long-division",
+        "uses": "Using long division, since the shortcut table does not fit a quadratic divisor"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder",
+        "uses": "Allowing a remainder of lower degree than the divisor"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/synthetic-division-by-x-c",
+        "uses": "Knowing the synthetic table fits only a linear divisor, so a divisor of degree two needs long division"
+      }
+    ],
+    "college-algebra/dividing-polynomials/what-a-zero-remainder-means": [
+      {
+        "lesson": "college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder",
+        "uses": "Reading dividend = divisor × quotient when the remainder is zero"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/synthetic-division-by-x-c",
+        "uses": "Testing a proposed factor x − c by synthetic division"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/the-remainder-theorem": [
+      {
+        "lesson": "college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder",
+        "uses": "Writing the division as dividend = divisor × quotient + remainder"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/synthetic-division-by-x-c",
+        "uses": "Reading the remainder as the last entry of synthetic division"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/the-factor-theorem": [
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-remainder-theorem",
+        "uses": "Reading f(c) as the remainder of division by x − c"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/what-a-zero-remainder-means",
+        "uses": "Reading a zero remainder as an exact factor"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form",
+        "uses": "Setting a linear factor equal to zero to find its zero c"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/the-rational-zero-theorem": [
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-factor-theorem",
+        "uses": "Turning a zero remainder into a linear factor to finish factoring"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Naming the constant term and the leading coefficient"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/finding-every-zero-step-by-step": [
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-rational-zero-theorem",
+        "uses": "Listing the rational candidates"
+      },
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-factor-theorem",
+        "uses": "Splitting off a factor once a zero is found"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/synthetic-division-by-x-c",
+        "uses": "Dividing by x − c with synthetic division, zero placeholders included"
+      },
+      {
+        "lesson": "college-algebra/quadratic-functions/the-intercepts-and-what-the-discriminant-says",
+        "uses": "Solving the quadratic quotient with the quadratic formula"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs": [
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/finding-every-zero-step-by-step",
+        "uses": "Dividing out each zero found to lower the degree, as in the step-by-step zero search"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number",
+        "uses": "Writing nonreal zeros with i"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/the-conjugate-and-dividing-complex-numbers",
+        "uses": "Pairing each nonreal zero with its conjugate"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero",
+        "uses": "Counting zeros with multiplicity"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/building-a-polynomial-from-its-zeros": [
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-factor-theorem",
+        "uses": "Turning each zero c into a factor x − c"
+      },
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs",
+        "uses": "Adding the conjugate partner of a nonreal zero"
+      },
+      {
+        "lesson": "college-algebra/complex-numbers/the-conjugate-and-dividing-complex-numbers",
+        "uses": "Multiplying conjugate factors to get real coefficients"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/writing-a-formula-from-a-graph",
+        "uses": "Using a point off the x-axis to find the multiplier"
+      }
+    ],
+    "college-algebra/zeros-of-polynomial-functions/descartes-rule-of-signs": [
+      {
+        "lesson": "college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs",
+        "uses": "Using the degree count and the even number of nonreal zeros"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero",
+        "uses": "Counting repeated zeros with their multiplicity"
+      }
+    ],
+    "college-algebra/rational-functions/the-domain-of-a-rational-function": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Reading the top and bottom of the fraction as polynomials"
+      }
+    ],
+    "college-algebra/rational-functions/vertical-asymptotes-and-holes": [
+      {
+        "lesson": "college-algebra/rational-functions/the-domain-of-a-rational-function",
+        "uses": "Starting from the inputs that make the bottom zero"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/the-reciprocal-function-and-arrow-notation",
+        "uses": "Using that dividing by a tiny number gives a huge output"
+      }
+    ],
+    "college-algebra/rational-functions/horizontal-and-slant-asymptotes": [
+      {
+        "lesson": "college-algebra/rational-functions/the-reciprocal-function-and-arrow-notation",
+        "uses": "Using that 1/x goes to 0 for huge x"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Finding the degree of the top and of the bottom"
+      },
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-polynomial-comes-from-its-leading-term",
+        "uses": "Letting the leading terms decide behavior far from zero"
+      },
+      {
+        "lesson": "college-algebra/dividing-polynomials/polynomial-long-division",
+        "uses": "Dividing top by bottom to find the slant line"
+      }
+    ],
+    "college-algebra/rational-functions/intercepts-of-a-rational-function": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/intercepts-of-a-polynomial",
+        "uses": "Finding the y-intercept by putting 0 in for x"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/the-domain-of-a-rational-function",
+        "uses": "Listing the domain from the original bottom"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/vertical-asymptotes-and-holes",
+        "uses": "Telling a hole from an x-intercept"
+      }
+    ],
+    "college-algebra/rational-functions/graphing-a-rational-function-from-its-features": [
+      {
+        "lesson": "college-algebra/rational-functions/horizontal-and-slant-asymptotes",
+        "uses": "Drawing the asymptotes first"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/intercepts-of-a-rational-function",
+        "uses": "Plotting the intercepts"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/vertical-asymptotes-and-holes",
+        "uses": "Marking a hole where a canceled factor leaves no copy in the bottom"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/sketching-a-polynomial-from-its-features",
+        "uses": "Testing one point per interval because the sign holds between split points"
+      }
+    ],
+    "college-algebra/rational-functions/writing-a-rational-function-from-its-graph": [
+      {
+        "lesson": "college-algebra/rational-functions/intercepts-of-a-rational-function",
+        "uses": "Turning an x-intercept into a factor of the top"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/vertical-asymptotes-and-holes",
+        "uses": "Turning a vertical asymptote into a factor of the bottom"
+      },
+      {
+        "lesson": "college-algebra/graphs-of-polynomial-functions/writing-a-formula-from-a-graph",
+        "uses": "Finding the multiplier a from one more point"
+      }
+    ],
+    "college-algebra/inverses-and-radical-functions/why-a-quadratic-needs-its-domain-cut-to-have-an-inverse": [
+      {
+        "lesson": "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+        "uses": "Ruling out an inverse for a function that is not one-to-one"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/restricting-a-domain-so-an-inverse-exists",
+        "uses": "Keeping half of the inputs so each output has one input"
+      },
+      {
+        "lesson": "college-algebra/quadratic-functions/the-parabola-and-its-parts",
+        "uses": "Using the parabola's mirror symmetry across its axis"
+      },
+      {
+        "lesson": "college-algebra/quadratic-functions/the-vertex-form-f-x-a-x-h-2-k",
+        "uses": "Reading the vertex from vertex form, with h of opposite sign to the one shown"
+      }
+    ],
+    "college-algebra/inverses-and-radical-functions/finding-the-inverse-of-a-quadratic-on-a-cut-domain": [
+      {
+        "lesson": "college-algebra/inverse-functions/finding-the-inverse-of-a-formula-by-swapping-and-solving",
+        "uses": "Swapping x and y and solving for y"
+      },
+      {
+        "lesson": "college-algebra/inverses-and-radical-functions/why-a-quadratic-needs-its-domain-cut-to-have-an-inverse",
+        "uses": "Carrying the cut domain into the swap"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/domain-and-range-trade-places",
+        "uses": "Trading domain and range between the function and its inverse"
+      }
+    ],
+    "college-algebra/inverses-and-radical-functions/inverses-of-other-polynomials": [
+      {
+        "lesson": "college-algebra/power-functions-and-polynomial-functions/polynomial-vocabulary",
+        "uses": "Reading a cubic as a polynomial with highest power 3"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+        "uses": "Showing the cubic is one-to-one with the horizontal line test"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/finding-the-inverse-of-a-formula-by-swapping-and-solving",
+        "uses": "Swapping x and y and solving for y"
+      }
+    ],
+    "college-algebra/inverses-and-radical-functions/inverses-of-rational-functions": [
+      {
+        "lesson": "college-algebra/inverse-functions/finding-the-inverse-of-a-formula-by-swapping-and-solving",
+        "uses": "Swapping x and y and solving for y"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/the-domain-of-a-rational-function",
+        "uses": "Excluding the input that makes the bottom zero"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/domain-and-range-trade-places",
+        "uses": "Trading domain and range for the inverse"
+      }
+    ],
+    "college-algebra/inverses-and-radical-functions/a-function-and-its-inverse-undo-each-other": [
+      {
+        "lesson": "college-algebra/inverse-functions/checking-that-two-functions-are-inverses",
+        "uses": "Composing both orders to check for x"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/reading-an-inverse-from-a-table-and-from-a-graph",
+        "uses": "Reflecting the graph across y = x"
+      }
+    ],
+    "college-algebra/linear-and-rational-equations/one-solution-none-or-every-number": [
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/solving-a-linear-equation",
+        "uses": "Solving by steps that each give an equivalent equation"
+      }
+    ],
+    "college-algebra/linear-and-rational-equations/linear-equations-with-fractions": [
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/solving-a-linear-equation",
+        "uses": "Multiplying both sides by the same nonzero number to get an equivalent equation"
+      }
+    ],
+    "college-algebra/linear-and-rational-equations/rational-equations": [
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/linear-equations-with-fractions",
+        "uses": "Clearing denominators with the least common denominator"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/the-domain-of-a-rational-function",
+        "uses": "Finding the values that make a denominator zero"
+      }
+    ],
+    "college-algebra/linear-and-rational-equations/solving-a-formula-for-one-variable": [
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/solving-a-linear-equation",
+        "uses": "Using the same equation-solving steps with other letters held fixed"
+      },
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/linear-equations-with-fractions",
+        "uses": "Clearing fractions first"
+      },
+      {
+        "lesson": "college-algebra/inverses-and-radical-functions/inverses-of-rational-functions",
+        "uses": "Gathering every term with the variable on one side and factoring it out"
+      }
+    ],
+    "college-algebra/exponential-functions/growth-and-decay-by-a-percent": [
+      {
+        "lesson": "college-algebra/exponential-functions/linear-growth-adds-exponential-growth-multiplies",
+        "uses": "Treating a repeated percent change as repeated multiplication"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+        "uses": "Writing the model with a starting amount and a growth factor"
+      }
+    ],
+    "college-algebra/exponential-functions/find-the-equation-from-two-points": [
+      {
+        "lesson": "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+        "uses": "Reading the starting amount as the output at input 0"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/linear-growth-adds-exponential-growth-multiplies",
+        "uses": "Comparing outputs by their ratio to find the factor"
+      },
+      {
+        "lesson": "college-algebra/inverses-and-radical-functions/inverses-of-other-polynomials",
+        "uses": "Undoing a cube with a cube root"
+      }
+    ],
+    "college-algebra/exponential-functions/compound-interest": [
+      {
+        "lesson": "college-algebra/exponential-functions/growth-and-decay-by-a-percent",
+        "uses": "Multiplying the balance by 1 plus the rate at each payment"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+        "uses": "Recognizing growth by a fixed factor as an exponential function"
+      }
+    ],
+    "college-algebra/exponential-functions/the-number-e-and-continuous-growth": [
+      {
+        "lesson": "college-algebra/exponential-functions/compound-interest",
+        "uses": "Compounding more often with a smaller share per payment"
+      }
+    ],
+    "college-algebra/logarithmic-functions/what-a-logarithm-asks": [
+      {
+        "lesson": "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+        "uses": "Using the exponential function b^{x} with a positive base other than 1"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means",
+        "uses": "Running a function backward from an output to its input"
+      }
+    ],
+    "college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+        "uses": "Reading a logarithm as the exponent from its definition"
+      },
+      {
+        "lesson": "college-algebra/inverses-and-radical-functions/a-function-and-its-inverse-undo-each-other",
+        "uses": "Using that a function and its inverse undo each other"
+      }
+    ],
+    "college-algebra/logarithmic-functions/common-and-natural-logarithms": [
+      {
+        "lesson": "college-algebra/exponential-functions/the-number-e-and-continuous-growth",
+        "uses": "Using the number e as a base"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator",
+        "uses": "Applying the exact-value facts with base 10 or e"
+      }
+    ],
+    "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph": [
+      {
+        "lesson": "college-algebra/inverse-functions/reading-an-inverse-from-a-table-and-from-a-graph",
+        "uses": "Swapping the coordinates of each point to graph the inverse"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator",
+        "uses": "Using log_{b} (b^{y}) = y to show every real number is a logarithm"
+      },
+      {
+        "lesson": "college-algebra/rational-functions/vertical-asymptotes-and-holes",
+        "uses": "Marking a vertical asymptote that the graph approaches but never touches"
+      }
+    ],
+    "college-algebra/properties-of-logarithms/the-product-rule": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+        "uses": "Reading a logarithm as an exponent"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator",
+        "uses": "Evaluating a logarithm of a power of its base"
+      }
+    ],
+    "college-algebra/properties-of-logarithms/the-quotient-rule": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+        "uses": "Reading a logarithm as an exponent"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator",
+        "uses": "Evaluating a logarithm of a power of its base"
+      }
+    ],
+    "college-algebra/properties-of-logarithms/the-power-rule": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+        "uses": "Reading a logarithm as an exponent"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph",
+        "uses": "Requiring a positive input for the logarithm"
+      }
+    ],
+    "college-algebra/properties-of-logarithms/expanding-and-condensing": [
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-product-rule",
+        "uses": "Applying the product rule only to positive factors"
+      },
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-quotient-rule",
+        "uses": "Combining a difference of logarithms as a quotient"
+      },
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-power-rule",
+        "uses": "Moving a coefficient up as an exponent"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph",
+        "uses": "Stating where every logarithm's input is positive"
+      }
+    ],
+    "college-algebra/properties-of-logarithms/change-of-base": [
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-power-rule",
+        "uses": "Bringing the exponent down with the power rule"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/common-and-natural-logarithms",
+        "uses": "Using the base-10 and base-e keys"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides": [
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-power-rule",
+        "uses": "Bringing the exponent down with the power rule"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-equations/solve-a-logarithmic-equation": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+        "uses": "Rewriting a logarithm in exponential form"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph",
+        "uses": "Checking that every logarithm's input is positive"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-equations/doubling-time-and-growth-equations": [
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides",
+        "uses": "Taking a logarithm to bring down an unknown exponent"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/the-number-e-and-continuous-growth",
+        "uses": "Using the continuous growth model with base e"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/growth-and-decay-by-a-percent",
+        "uses": "Using yearly percent growth as the factor 1 + r"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-inequalities/exponential-inequalities-with-one-base": [
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-equations/rewrite-both-sides-with-one-base",
+        "uses": "Writing both sides as powers of one base and comparing the exponents"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+        "uses": "Reading growth from a base above 1 and decay from a base between 0 and 1"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-inequalities/exponential-inequalities-with-logarithms": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph",
+        "uses": "Using that the logarithm with base above 1 is increasing"
+      },
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-power-rule",
+        "uses": "Bringing the exponent down as a factor"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-inequalities/logarithmic-inequalities": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph",
+        "uses": "Requiring every logarithm's input to be positive"
+      },
+      {
+        "lesson": "college-algebra/logarithmic-functions/what-a-logarithm-asks",
+        "uses": "Reading the logarithm as the inverse of the exponential"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-inequalities/exponential-inequalities-with-one-base",
+        "uses": "Reversing the order for a base between 0 and 1"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-inequalities/inequalities-from-models": [
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-inequalities/exponential-inequalities-with-logarithms",
+        "uses": "Solving the condition with the methods of the last two lessons"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-inequalities/logarithmic-inequalities",
+        "uses": "Rewriting a logarithm condition as a comparison with a power"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/growth-and-decay-by-a-percent",
+        "uses": "Modeling a balance that grows by a percent a year as repeated multiplication by 1 + rate"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-models/half-life-and-doubling-time": [
+      {
+        "lesson": "college-algebra/exponential-functions/linear-growth-adds-exponential-growth-multiplies",
+        "uses": "Multiplying by the same factor over equal intervals"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-equations/doubling-time-and-growth-equations",
+        "uses": "Finding a doubling time or half-life as ln 2 over the rate"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides",
+        "uses": "Solving for an unknown exponent with a logarithm"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-models/newton-s-law-of-cooling": [
+      {
+        "lesson": "college-algebra/exponential-functions/the-number-e-and-continuous-growth",
+        "uses": "Modeling a quantity whose rate of change is proportional to itself with base e"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides",
+        "uses": "Isolating the power and taking ln to find k or a time"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-models/logistic-growth": [
+      {
+        "lesson": "college-algebra/exponential-functions/the-number-e-and-continuous-growth",
+        "uses": "Recognizing early logistic growth as exponential growth in base e"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides",
+        "uses": "Solving for the time with a logarithm"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-models/an-exponential-model-in-base-e": [
+      {
+        "lesson": "college-algebra/logarithmic-functions/common-and-natural-logarithms",
+        "uses": "Using e raised to ln b to give back b"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/growth-and-decay-by-a-percent",
+        "uses": "Turning a yearly percent growth rate into the factor b = 1 + r"
+      }
+    ],
+    "college-algebra/exponential-and-logarithmic-models/choosing-a-model-for-data": [
+      {
+        "lesson": "college-algebra/exponential-functions/linear-growth-adds-exponential-growth-multiplies",
+        "uses": "Testing for an exponential model by a constant ratio"
+      },
+      {
+        "lesson": "college-algebra/properties-of-logarithms/the-product-rule",
+        "uses": "Seeing a logarithmic model add a fixed amount when x is multiplied by a factor"
+      },
+      {
+        "lesson": "college-algebra/exponential-and-logarithmic-models/logistic-growth",
+        "uses": "Recognizing logistic growth that levels off at a ceiling"
+      }
+    ],
+    "college-algebra/systems-of-two-linear-equations/the-substitution-method": [
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/solving-a-linear-equation",
+        "uses": "Solving the resulting one-unknown linear equation"
+      },
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/one-solution-none-or-every-number",
+        "uses": "Reading a leftover false or true statement as no solution or infinitely many"
+      }
+    ],
+    "college-algebra/systems-of-two-linear-equations/the-elimination-method": [
+      {
+        "lesson": "college-algebra/systems-of-two-linear-equations/the-substitution-method",
+        "uses": "Finding the remaining unknown by substituting the first solution into an original equation"
+      }
+    ],
+    "college-algebra/systems-of-two-linear-equations/no-solution-or-infinitely-many": [
+      {
+        "lesson": "college-algebra/systems-of-two-linear-equations/the-elimination-method",
+        "uses": "Adding multiples of the equations to eliminate the unknowns"
+      },
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/one-solution-none-or-every-number",
+        "uses": "Reading a true leftover statement as every point and a false one as none"
+      }
+    ],
+    "college-algebra/systems-of-two-linear-equations/writing-a-system-from-a-story": [
+      {
+        "lesson": "college-algebra/systems-of-two-linear-equations/the-substitution-method",
+        "uses": "Solving the system by substitution"
+      },
+      {
+        "lesson": "college-algebra/systems-of-two-linear-equations/the-elimination-method",
+        "uses": "Solving the system by elimination"
+      },
+      {
+        "lesson": "college-algebra/systems-of-two-linear-equations/what-solves-a-system",
+        "uses": "Checking the pair in both equations"
+      }
+    ],
+    "college-algebra/sequences/recursive-formulas": [
+      {
+        "lesson": "college-algebra/sequences/sequences-and-explicit-formulas",
+        "uses": "Using indexed sequence terms while changing the rule to depend on an earlier term"
+      }
+    ],
+    "college-algebra/sequences/factorial-notation": [
+      {
+        "lesson": "college-algebra/sequences/recursive-formulas",
+        "uses": "Building the value for one factorial from the preceding factorial"
+      }
+    ],
+    "college-algebra/sequences/arithmetic-sequences": [
+      {
+        "lesson": "college-algebra/sequences/recursive-formulas",
+        "uses": "Building each term from the term before it"
+      },
+      {
+        "lesson": "college-algebra/sequences/sequences-and-explicit-formulas",
+        "uses": "Finding a term by putting its position in the explicit formula"
+      }
+    ],
+    "college-algebra/sequences/geometric-sequences": [
+      {
+        "lesson": "college-algebra/sequences/recursive-formulas",
+        "uses": "Building each term from the term before it"
+      },
+      {
+        "lesson": "college-algebra/sequences/arithmetic-sequences",
+        "uses": "Telling a common ratio from a common difference"
+      },
+      {
+        "lesson": "college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x",
+        "uses": "Seeing the step count in the exponent, as in an exponential function"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse": [
+      {
+        "lesson": "college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test",
+        "uses": "Using the horizontal line test to decide whether an inverse exists"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/restricting-a-domain-so-an-inverse-exists",
+        "uses": "Cutting the domain so the function becomes one-to-one"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/the-inverse-sine": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse",
+        "uses": "Using sine on its restricted domain only"
+      },
+      {
+        "lesson": "college-algebra/inverse-functions/domain-and-range-trade-places",
+        "uses": "Trading domain and range between sine and its inverse"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/the-inverse-cosine": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+        "uses": "Comparing with the inverse sine's range, from −π/2 to π/2"
+      },
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse",
+        "uses": "Cutting cosine to a domain where it is one-to-one"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/the-inverse-tangent": [
+      {
+        "lesson": "college-algebra/rational-functions/horizontal-and-slant-asymptotes",
+        "uses": "Reading levels the outputs approach as horizontal asymptotes"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/exact-values-by-the-sign-and-the-quadrant": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+        "uses": "Using the inverse sine's range on the right half of the circle"
+      },
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-cosine",
+        "uses": "Using the inverse cosine's range on the top half"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/a-function-and-its-inverse-undo-each-other-with-conditions": [
+      {
+        "lesson": "college-algebra/inverses-and-radical-functions/a-function-and-its-inverse-undo-each-other",
+        "uses": "Composing a function and its inverse, with each domain stated"
+      },
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+        "uses": "Reading arcsin x as the angle whose sine is x"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/mixing-the-functions-with-a-right-triangle": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+        "uses": "Taking the principal value of the inverse sine"
+      },
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/exact-values-by-the-sign-and-the-quadrant",
+        "uses": "Choosing the angle's quadrant from the input's sign"
+      }
+    ],
+    "trigonometry/inverse-trigonometric-functions/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+        "uses": "Knowing the inverse keys give the principal value only"
+      }
+    ],
+    "trigonometry/solving-right-triangles/an-angle-from-two-sides": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers",
+        "uses": "Finding the angle with the inverse keys"
+      }
+    ],
+    "trigonometry/solving-right-triangles/solving-a-whole-right-triangle": [
+      {
+        "lesson": "trigonometry/solving-right-triangles/a-side-from-an-angle-and-a-side",
+        "uses": "Finding sides from a side and an angle by the ratios"
+      },
+      {
+        "lesson": "trigonometry/solving-right-triangles/an-angle-from-two-sides",
+        "uses": "Finding an angle from two sides by an inverse ratio"
+      }
+    ],
+    "trigonometry/solving-right-triangles/angles-of-elevation-and-depression": [
+      {
+        "lesson": "trigonometry/solving-right-triangles/a-side-from-an-angle-and-a-side",
+        "uses": "Choosing a ratio and solving for the unknown side"
+      },
+      {
+        "lesson": "trigonometry/solving-right-triangles/solving-a-whole-right-triangle",
+        "uses": "Applying the right-triangle ratios to the triangle formed by the height, the ground distance and the line of sight"
+      }
+    ],
+    "trigonometry/trigonometric-identities/the-reciprocal-and-quotient-identities": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/what-an-identity-is-and-how-it-differs-from-an-equation",
+        "uses": "Stating where each identity holds"
+      }
+    ],
+    "trigonometry/trigonometric-identities/simplifying-an-expression-step-by-step": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-reciprocal-and-quotient-identities",
+        "uses": "Rewriting every function in sine and cosine"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/even-and-odd-what-a-negative-angle-does",
+        "uses": "Removing negative angles with the even and odd rules"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+        "uses": "Using the Pythagorean identities as named steps"
+      }
+    ],
+    "trigonometry/trigonometric-identities/proving-an-identity-by-working-on-one-side": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/what-an-identity-is-and-how-it-differs-from-an-equation",
+        "uses": "Reading an identity as equal at every angle where both sides are defined"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/simplifying-an-expression-step-by-step",
+        "uses": "Rewriting one side a step at a time"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+        "uses": "Using the Pythagorean identities and their rearrangements as known facts"
+      }
+    ],
+    "trigonometry/trigonometric-identities/the-usual-mistakes-in-a-proof": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/proving-an-identity-by-working-on-one-side",
+        "uses": "Changing only one side of the claim"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/simplifying-an-expression-step-by-step",
+        "uses": "Naming an identity or algebra move at each step"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/why-cos-a-b-is-not-cos-a-cos-b": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/what-an-identity-is-and-how-it-differs-from-an-equation",
+        "uses": "Disproving a claimed identity with one counterexample"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/the-cosine-of-a-difference-from-a-distance-on-the-circle": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+        "uses": "Simplifying with cos²t + sin²t = 1"
+      },
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/why-cos-a-b-is-not-cos-a-cos-b",
+        "uses": "Reading cos(a − b) as one cosine of the gap"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas": [
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-difference-from-a-distance-on-the-circle",
+        "uses": "Starting from the formula for cos(a − b)"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/even-and-odd-what-a-negative-angle-does",
+        "uses": "Replacing cos(−b) and sin(−b)"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/exact-values-of-angles-such-as-15-degrees-and-75-degrees": [
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas",
+        "uses": "Building the value from the sum and difference formulas"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/the-tangent-of-a-sum-or-a-difference": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-reciprocal-and-quotient-identities",
+        "uses": "Writing tangent as sine over cosine"
+      },
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas",
+        "uses": "Expanding with the sine and cosine sum formulas"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/using-the-formulas-from-one-value-of-each-angle": [
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas",
+        "uses": "Applying the sine sum formula"
+      }
+    ],
+    "trigonometry/sum-and-difference-formulas/reading-a-formula-backwards": [
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas",
+        "uses": "Recognizing the expanded sine difference formula"
+      },
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-difference-from-a-distance-on-the-circle",
+        "uses": "Recognizing the pattern of a cosine formula"
+      },
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-tangent-of-a-sum-or-a-difference",
+        "uses": "Recognizing a fraction of tangents as a tangent formula"
+      }
+    ],
+    "trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn": [
+      {
+        "lesson": "trigonometry/trigonometric-equations/what-it-means-to-solve-a-trigonometric-equation",
+        "uses": "Asking for every angle on one turn with the given value"
+      }
+    ],
+    "trigonometry/trigonometric-equations/writing-every-solution-with-the-period": [
+      {
+        "lesson": "trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn",
+        "uses": "Finding every solution on one turn first"
+      }
+    ],
+    "trigonometry/trigonometric-equations/equations-with-a-multiple-of-the-angle": [
+      {
+        "lesson": "trigonometry/trigonometric-equations/writing-every-solution-with-the-period",
+        "uses": "Repeating each solution after a full turn"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn",
+        "uses": "Finding every inside angle with the given value"
+      }
+    ],
+    "trigonometry/trigonometric-equations/equations-that-factor-like-a-quadratic": [
+      {
+        "lesson": "trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn",
+        "uses": "Solving sin t = u for each answer u"
+      }
+    ],
+    "trigonometry/trigonometric-equations/rewriting-with-an-identity-first": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+        "uses": "Replacing a squared function with the Pythagorean identity"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-reciprocal-and-quotient-identities",
+        "uses": "Turning sin t over cos t into tan t"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-equations/equations-that-factor-like-a-quadratic",
+        "uses": "Treating one remaining function as a single unknown"
+      }
+    ],
+    "trigonometry/trigonometric-equations/equations-a-calculator-finishes": [
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers",
+        "uses": "Knowing an inverse key shows only one angle"
+      },
+      {
+        "lesson": "trigonometry/inverse-trigonometric-functions/the-inverse-sine",
+        "uses": "Using the inverse sine's range on the right half of the circle"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn",
+        "uses": "Finding the second angle in the other quadrant"
+      }
+    ],
+    "trigonometry/trigonometric-equations/checking-for-extra-solutions-after-squaring": [
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+        "uses": "Simplifying with sin² t + cos² t = 1"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/the-double-angle-formulas-from-the-sum-formulas": [
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-cosine-of-a-sum-and-the-sine-formulas",
+        "uses": "Putting t for both angles in the sine and cosine sum formulas"
+      },
+      {
+        "lesson": "trigonometry/sum-and-difference-formulas/the-tangent-of-a-sum-or-a-difference",
+        "uses": "Putting t for both angles in the tangent sum formula"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/the-three-forms-of-cos-2t-and-when-to-use-each": [
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-double-angle-formulas-from-the-sum-formulas",
+        "uses": "Starting from cos 2t = cos²t − sin²t"
+      },
+      {
+        "lesson": "trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle",
+        "uses": "Replacing one square with the Pythagorean identity"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant": [
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-double-angle-formulas-from-the-sum-formulas",
+        "uses": "Using sin 2t = 2 sin t cos t"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/the-power-reducing-formulas": [
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-three-forms-of-cos-2t-and-when-to-use-each",
+        "uses": "Solving a form of cos 2t for the square"
+      },
+      {
+        "lesson": "college-algebra/linear-and-rational-equations/solving-a-formula-for-one-variable",
+        "uses": "Isolating one quantity in a formula"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/the-half-angle-formulas-and-the-sign-of-the-answer": [
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-power-reducing-formulas",
+        "uses": "Reading a power-reducing formula with t/2 in place of the angle"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/exact-values-such-as-sin-22-5-degrees-and-cos-105-degrees": [
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-half-angle-formulas-and-the-sign-of-the-answer",
+        "uses": "Using the half-angle formula from the cosine of the double"
+      }
+    ],
+    "trigonometry/double-angle-and-half-angle-formulas/equations-with-a-double-angle": [
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-double-angle-formulas-from-the-sum-formulas",
+        "uses": "Rewriting sin 2t in terms of t"
+      },
+      {
+        "lesson": "trigonometry/double-angle-and-half-angle-formulas/the-three-forms-of-cos-2t-and-when-to-use-each",
+        "uses": "Choosing the form of cos 2t that matches the rest of the equation"
+      }
+    ],
+    "boxing/practicing-at-home/bag-work": [
+      {
+        "lesson": "boxing/first-lesson/wrap-your-hands",
+        "uses": "Applying the earlier hand-wrapping lesson to supervised bag work"
+      }
+    ],
+    "boxing/practicing-at-home/check-yourself-on-camera": [
+      {
+        "lesson": "boxing/first-lesson/stance-and-guard",
+        "uses": "Checking the stance using feedback from a mirror or camera"
+      }
+    ],
+    "boxing/defense/the-inside-parry": [
+      {
+        "lesson": "boxing/defense/forearm-block-and-lead-parry",
+        "uses": "Naming the variation of the lead-arm parry the previous lesson introduced"
+      }
+    ],
+    "boxing/defense/the-jump-back": [
+      {
+        "lesson": "boxing/first-lesson/stance-and-guard",
+        "uses": "Using the stance as the starting and finishing position for a foot defense"
+      }
+    ],
+    "boxing/defense/ducking-to-the-side": [
+      {
+        "lesson": "boxing/first-lesson/stance-and-guard",
+        "uses": "Recognizing the neutral stance as the position the drill returns to"
+      }
+    ],
+    "boxing/defense/the-roll-under-a-hook": [
+      {
+        "lesson": "boxing/defense/ducking-to-the-side",
+        "uses": "Reusing the knee bend from the side duck when practicing the roll alone in front of a mirror"
+      }
+    ],
+    "boxing/defense/the-outside-slip": [
+      {
+        "lesson": "boxing/first-lesson/stance-and-guard",
+        "uses": "Keeping the guard in place while a defensive movement is practiced"
+      }
+    ],
+    "boxing/defense/the-inside-slip": [
+      {
+        "lesson": "boxing/defense/the-outside-slip",
+        "uses": "Comparing the two slip directions and their practice requirements"
+      }
+    ],
+    "boxing/defense/the-shoulder-roll": [
+      {
+        "lesson": "boxing/first-lesson/stance-and-guard",
+        "uses": "Starting the solo shoulder roll in the boxing stance and returning to it after each roll"
+      }
+    ],
+    "boxing/hooks-and-uppercuts/the-overhand": [
+      {
+        "lesson": "boxing/straight-punches/the-straight-rear-hand",
+        "uses": "Reusing the hip turn taught for the straight rear hand."
+      }
+    ],
+    "boxing/hooks-and-uppercuts/defending-hooks-and-uppercuts": [
+      {
+        "lesson": "boxing/first-lesson/stance-and-guard",
+        "uses": "Working each block from the boxing stance and returning to it"
+      }
+    ],
+    "boxing/combinations-and-counters/feints": [
+      {
+        "lesson": "boxing/straight-punches/the-jab-points-and-errors",
+        "uses": "Using the start of the jab for the lead-arm feint and practicing the full jab afterward."
+      }
+    ],
+    "boxing/going-further-in-a-club/counter-punching-and-covering-up": [
+      {
+        "lesson": "boxing/going-further-in-a-club/body-shots-and-their-defense",
+        "uses": "Using the straight rear-hand punch to the body to counter a jab"
+      }
+    ],
+    "boxing/going-further-in-a-club/infighting-the-ropes-and-the-corner": [
+      {
+        "lesson": "boxing/stance-and-footwork/distance",
+        "uses": "Recognizing close range as the context for infighting in the ring"
+      }
+    ],
+    "boxing/going-further-in-a-club/tactics-against-different-opponents": [
+      {
+        "lesson": "boxing/stance-and-footwork/side-step-and-pivots",
+        "uses": "Using the previously taught sidestep to move off a line in the ring"
+      }
+    ],
+    "boxing/going-further-in-a-club/pad-work-with-a-partner": [
+      {
+        "lesson": "boxing/first-lesson/wrap-your-hands",
+        "uses": "Wrapping your hands before hitting pads"
+      }
+    ],
+    "mma/first-class/saying-no-and-stopping": [
+      {
+        "lesson": "mma/ready-to-train/the-tap",
+        "uses": "Using a tap to communicate that a partner should stop"
+      }
+    ],
+    "mma/first-class/pacing-yourself": [
+      {
+        "lesson": "mma/ready-to-train/how-hard-is-hard",
+        "uses": "Using the talk test and effort scale during class"
+      }
+    ],
+    "mma/rules/amateur-rules": [
+      {
+        "lesson": "mma/rules/who-sets-the-rules",
+        "uses": "Naming the amateur or professional ABC rules document before giving the round length"
+      }
+    ],
+    "mma/stance-and-movement/footwork": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Setting the fighting stance before stepping"
+      }
+    ],
+    "mma/stance-and-movement/range": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Keeping the head above the hips while changing range, as the stance sets it"
+      },
+      {
+        "lesson": "mma/stance-and-movement/footwork",
+        "uses": "Keeping the stance while moving through footwork to control range"
+      }
+    ],
+    "mma/stance-and-movement/stand-in-base": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Setting the fighting stance to finish standing up in base"
+      }
+    ],
+    "mma/punches/the-jab": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Throwing the jab from the fighting stance"
+      }
+    ],
+    "mma/punches/the-cross": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Throwing the cross from the fighting stance"
+      }
+    ],
+    "mma/punches/the-hook": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Throwing the hook from the fighting stance"
+      }
+    ],
+    "mma/punches/the-uppercut": [
+      {
+        "lesson": "mma/stance-and-movement/the-fighting-stance",
+        "uses": "Throwing the uppercut from the fighting stance"
+      }
+    ],
+    "mma/punches/covers": [
+      {
+        "lesson": "mma/punches/the-cross",
+        "uses": "Covering against a cross"
+      },
+      {
+        "lesson": "mma/punches/the-hook",
+        "uses": "Covering against a hook"
+      }
+    ],
+    "mma/punches/slips-and-catches": [
+      {
+        "lesson": "mma/punches/the-jab",
+        "uses": "Defending the jab by catching or slipping it"
+      }
+    ],
+    "mma/punches/combinations-and-counters": [
+      {
+        "lesson": "mma/punches/the-jab",
+        "uses": "Throwing the jab as punch 1 of the combinations"
+      },
+      {
+        "lesson": "mma/punches/the-cross",
+        "uses": "Throwing the cross as punch 2 of the combinations"
+      },
+      {
+        "lesson": "mma/punches/the-hook",
+        "uses": "Throwing the hook as punch 3 of the combinations"
+      }
+    ],
+    "mma/punches/shadow-rounds": [
+      {
+        "lesson": "mma/punches/combinations-and-counters",
+        "uses": "The round timer cues the manual's combinations 1 and 4, drilled in that lesson"
+      }
+    ],
+    "mma/kicks/the-push-kick": [
+      {
+        "lesson": "mma/punches/the-cross",
+        "uses": "Following the push kick with a jab and a cross"
+      }
+    ],
+    "mma/kicks/the-round-kick": [
+      {
+        "lesson": "mma/punches/the-hook",
+        "uses": "Throwing the round kick after the jab or the hook"
+      }
+    ],
+    "mma/kicks/defending-kicks": [
+      {
+        "lesson": "mma/stance-and-movement/footwork",
+        "uses": "Evading a kick with unit 4's backward footwork"
+      }
+    ],
+    "mma/kicks/kicks-in-a-club": [
+      {
+        "lesson": "mma/rules/amateur-rules",
+        "uses": "The gear an amateur bout requires"
+      }
+    ],
+    "programming-in-python/quantities-and-text/group-a-calculation": [
+      {
+        "lesson": "programming-in-python/quantities-and-text/choose-an-arithmetic-operator",
+        "uses": "Adding and multiplying numeric amounts"
+      }
+    ],
+    "programming-in-python/decisions/choose-a-branch": [
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "Evaluating `weight > 23` as `True` or `False`"
+      }
+    ],
+    "programming-in-python/decisions/handle-a-boundary-value": [
+      {
+        "lesson": "programming-in-python/decisions/choose-a-branch",
+        "uses": "Using `else` for the price when the earlier conditions are false"
+      }
+    ],
+    "programming-in-python/decisions/combine-two-conditions": [
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "Writing `age > 12` and `age < 18` as complete comparisons"
+      }
+    ],
+    "programming-in-python/decisions/trace-a-ticket-rule": [
+      {
+        "lesson": "programming-in-python/decisions/handle-a-boundary-value",
+        "uses": "Checking which ticket price applies when a strict comparison excludes the age cutoff"
+      }
+    ],
+    "programming-in-python/repeated-work/choose-the-bounds-of-range": [
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "Supplying the for loop's sequence of items"
+      }
+    ],
+    "programming-in-python/repeated-work/trace-a-while-loop": [
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "Testing a true-or-false condition before each pass"
+      }
+    ],
+    "programming-in-python/repeated-work/keep-a-running-total": [
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "Adding a value once for each item in a sequence"
+      }
+    ],
+    "programming-in-python/repeated-work/stop-a-search-at-a-match": [
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "Tracing each item in order when a search finds no match"
+      }
+    ],
+    "programming-in-python/lists-and-dictionaries/build-an-ordered-list": [
+      {
+        "lesson": "programming-in-python/quantities-and-text/index-and-slice-a-label",
+        "uses": "Reading a sequence position by a zero-based index"
+      }
+    ],
+    "programming-in-python/lists-and-dictionaries/update-an-item-by-index": [
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/build-an-ordered-list",
+        "uses": "Using a list index to select the item that changes"
+      }
+    ],
+    "programming-in-python/lists-and-dictionaries/count-repeated-labels": [
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/look-up-a-key",
+        "uses": "Using a dictionary entry for each label and updating its value"
+      },
+      {
+        "lesson": "programming-in-python/repeated-work/keep-a-running-total",
+        "uses": "Updating a running count once per item"
+      }
+    ],
+    "programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster": [
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/build-an-ordered-list",
+        "uses": "Looking up a list member by position"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/look-up-a-key",
+        "uses": "Looking up a dictionary value by its unique key"
+      }
+    ],
+    "programming-in-python/functions/pass-an-argument": [
+      {
+        "lesson": "programming-in-python/functions/give-a-repeated-task-a-name",
+        "uses": "Calling a defined function so its body runs"
+      }
+    ],
+    "programming-in-python/functions/return-a-result": [
+      {
+        "lesson": "programming-in-python/functions/pass-an-argument",
+        "uses": "Following a value from an argument into a function call"
+      }
+    ],
+    "programming-in-python/functions/compose-two-small-functions": [
+      {
+        "lesson": "programming-in-python/functions/return-a-result",
+        "uses": "Taking one function's returned value as another call's argument"
+      },
+      {
+        "lesson": "programming-in-python/quantities-and-text/choose-an-arithmetic-operator",
+        "uses": "Multiplying unit price by quantity"
+      }
+    ],
+    "programming-in-python/text-work-in-small-steps/split-a-short-line": [
+      {
+        "lesson": "programming-in-python/quantities-and-text/index-and-slice-a-label",
+        "uses": "Picking one item by its index, counted from 0 as in a string"
+      },
+      {
+        "lesson": "programming-in-python/text-work-in-small-steps/strip-surrounding-spaces",
+        "uses": "Stripping the spaces left around a piece"
+      }
+    ],
+    "programming-in-python/text-work-in-small-steps/join-words-with-a-separator": [
+      {
+        "lesson": "programming-in-python/text-work-in-small-steps/split-a-short-line",
+        "uses": "Splitting a line into pieces before joining them in a new form"
+      }
+    ],
+    "programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment": [
+      {
+        "lesson": "programming-in-python/text-work-in-small-steps/strip-surrounding-spaces",
+        "uses": "Assigning the returned copy to keep the changed text"
+      },
+      {
+        "lesson": "programming-in-python/quantities-and-text/index-and-slice-a-label",
+        "uses": "Reading an index as a position in a string"
+      }
+    ],
+    "programming-in-python/text-work-in-small-steps/normalize-a-typed-category": [
+      {
+        "lesson": "programming-in-python/text-work-in-small-steps/strip-surrounding-spaces",
+        "uses": "Stripping the spaces at both ends of typed text"
+      }
+    ],
+    "programming-in-python/files-and-tables/open-and-close-a-text-file": [
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "Looping over a file one line at a time"
+      }
+    ],
+    "programming-in-python/files-and-tables/read-csv-rows": [
+      {
+        "lesson": "programming-in-python/files-and-tables/open-and-close-a-text-file",
+        "uses": "Opening a file with an encoding inside a with block"
+      },
+      {
+        "lesson": "programming-in-python/text-work-in-small-steps/split-a-short-line",
+        "uses": "Reading a field from a list by its zero-based index"
+      },
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "Looping over the rows one at a time"
+      }
+    ],
+    "programming-in-python/files-and-tables/convert-a-column-deliberately": [
+      {
+        "lesson": "programming-in-python/files-and-tables/read-csv-rows",
+        "uses": "Every field a CSV reader gives is a string"
+      }
+    ],
+    "programming-in-python/files-and-tables/write-a-summary-csv": [
+      {
+        "lesson": "programming-in-python/files-and-tables/read-csv-rows",
+        "uses": "Reading the written rows back with csv.reader"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/count-repeated-labels",
+        "uses": "Building a dictionary of totals for the summary"
+      },
+      {
+        "lesson": "programming-in-python/files-and-tables/open-and-close-a-text-file",
+        "uses": "Opening the output file with \"w\" inside a with block"
+      }
+    ],
+    "programming-in-python/errors-and-tests/reduce-it-to-one-input": [
+      {
+        "lesson": "programming-in-python/errors-and-tests/classify-a-failure",
+        "uses": "Telling a runtime error and a wrong answer from a syntax error"
+      }
+    ],
+    "programming-in-python/errors-and-tests/catch-a-specific-exception": [
+      {
+        "lesson": "programming-in-python/errors-and-tests/classify-a-failure",
+        "uses": "Naming the type of a runtime error from its message"
+      },
+      {
+        "lesson": "programming-in-python/files-and-tables/convert-a-column-deliberately",
+        "uses": "int() raising a ValueError on text that is not a whole number"
+      }
+    ],
+    "programming-in-python/errors-and-tests/write-an-expected-result-check": [
+      {
+        "lesson": "programming-in-python/functions/return-a-result",
+        "uses": "Checking the value a function returns"
+      },
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "Comparing two values with =="
+      }
+    ],
+    "programming-in-python/errors-and-tests/keep-a-regression-case": [
+      {
+        "lesson": "programming-in-python/errors-and-tests/write-an-expected-result-check",
+        "uses": "Writing an assert with a hand-worked expected value"
+      },
+      {
+        "lesson": "programming-in-python/errors-and-tests/reduce-it-to-one-input",
+        "uses": "Keeping the small failing input the reduction found"
+      }
+    ],
+    "programming-in-python/organize-a-small-program/read-a-qualified-name": [
+      {
+        "lesson": "programming-in-python/organize-a-small-program/import-a-standard-module",
+        "uses": "Importing a module and writing its names after the module's name and a dot"
+      }
+    ],
+    "programming-in-python/organize-a-small-program/draw-repeatable-random-numbers": [
+      {
+        "lesson": "programming-in-python/organize-a-small-program/import-a-standard-module",
+        "uses": "Importing a standard module and calling its functions by the module's name"
+      },
+      {
+        "lesson": "programming-in-python/repeated-work/choose-the-bounds-of-range",
+        "uses": "range() stopping before its end value"
+      }
+    ],
+    "programming-in-python/organize-a-small-program/document-a-function-with-a-docstring": [
+      {
+        "lesson": "programming-in-python/functions/give-a-repeated-task-a-name",
+        "uses": "Defining a function with a def line and an indented body"
+      }
+    ],
+    "programming-in-python/organize-a-small-program/trace-the-programs-entry-point": [
+      {
+        "lesson": "programming-in-python/functions/give-a-repeated-task-a-name",
+        "uses": "A def line defines a function without running its body; a call runs it"
+      },
+      {
+        "lesson": "programming-in-python/decisions/choose-a-branch",
+        "uses": "An if test that runs its block only when the condition is true"
+      },
+      {
+        "lesson": "programming-in-python/organize-a-small-program/import-a-standard-module",
+        "uses": "Writing the import lines at the top of a file"
+      }
+    ],
+    "programming-in-python/records-in-a-collection/read-a-list-of-records": [
+      {
+        "lesson": "programming-in-python/records-in-a-collection/unpack-a-pair",
+        "uses": "Unpacking a tuple into one name per item"
+      },
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "A for loop that takes the items of a sequence one at a time, in order"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/build-an-ordered-list",
+        "uses": "Reading a list item by its index, counted from 0"
+      }
+    ],
+    "programming-in-python/records-in-a-collection/keep-an-index-with-enumerate": [
+      {
+        "lesson": "programming-in-python/repeated-work/read-a-for-loop",
+        "uses": "A for loop that gives its name each item of a sequence in turn"
+      },
+      {
+        "lesson": "programming-in-python/records-in-a-collection/unpack-a-pair",
+        "uses": "Unpacking a pair into two names"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/build-an-ordered-list",
+        "uses": "A list's indexes, counted from 0"
+      }
+    ],
+    "programming-in-python/records-in-a-collection/sort-numbers-and-strings": [
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "Comparing two numbers or two strings by order"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/update-an-item-by-index",
+        "uses": "A list is mutable: a method can change it in place"
+      },
+      {
+        "lesson": "programming-in-python/records-in-a-collection/read-a-list-of-records",
+        "uses": "A list of records, one tuple per record"
+      }
+    ],
+    "programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list": [
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/update-an-item-by-index",
+        "uses": "Changing a list in place with append"
+      },
+      {
+        "lesson": "programming-in-python/records-in-a-collection/unpack-a-pair",
+        "uses": "A tuple cannot be changed after it is made"
+      }
+    ],
+    "programming-in-python/define-your-own-objects/make-an-object-from-a-class": [
+      {
+        "lesson": "programming-in-python/functions/pass-an-argument",
+        "uses": "Passing the values written in a call to a function's parameters"
+      },
+      {
+        "lesson": "programming-in-python/functions/give-a-repeated-task-a-name",
+        "uses": "A function's name followed by parentheses calls it; the name alone does not"
+      },
+      {
+        "lesson": "programming-in-python/functions/trace-a-local-name",
+        "uses": "A parameter, and any name a function's body assigns, is local to one call and ends with it"
+      }
+    ],
+    "programming-in-python/define-your-own-objects/give-a-class-a-method": [
+      {
+        "lesson": "programming-in-python/define-your-own-objects/make-an-object-from-a-class",
+        "uses": "An object made from a class, with attributes stored on it"
+      },
+      {
+        "lesson": "programming-in-python/functions/return-a-result",
+        "uses": "Returning a value from a function to its caller"
+      },
+      {
+        "lesson": "programming-in-python/functions/pass-an-argument",
+        "uses": "Tying the arguments of a call to the parameters in order"
+      },
+      {
+        "lesson": "programming-in-python/repeated-work/keep-a-running-total",
+        "uses": "The short form `+=` adds to a value and keeps the result: `count += 1` adds 1 to `count`, much like `count = count + 1`"
+      },
+      {
+        "lesson": "programming-in-python/functions/trace-a-local-name",
+        "uses": "A name used in a function's body is local when the body assigns it, and is otherwise looked up among the global names"
+      }
+    ],
+    "programming-in-python/define-your-own-objects/keep-each-objects-own-values": [
+      {
+        "lesson": "programming-in-python/define-your-own-objects/make-an-object-from-a-class",
+        "uses": "`__init__` storing values on each new object through `self`, and a name read on an object looked for on the object, then in its class"
+      },
+      {
+        "lesson": "programming-in-python/define-your-own-objects/give-a-class-a-method",
+        "uses": "Calling a method through an object, which becomes `self` inside it"
+      },
+      {
+        "lesson": "programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list",
+        "uses": "One list reached through several names, so a change made through one name shows through all of them"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/update-an-item-by-index",
+        "uses": "`append` adds an item at the end of a list and changes the list itself"
+      }
+    ],
+    "programming-in-python/define-your-own-objects/build-a-class-on-another": [
+      {
+        "lesson": "programming-in-python/define-your-own-objects/give-a-class-a-method",
+        "uses": "Calling a method through an object, which becomes `self` inside it"
+      },
+      {
+        "lesson": "programming-in-python/define-your-own-objects/make-an-object-from-a-class",
+        "uses": "Calling a class runs `__init__`, and a name is looked up on the object, then in its class, and a name found on neither raises an AttributeError"
+      },
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "A question Python works out gives back one of the two Boolean values, `True` or `False`"
+      }
+    ],
+    "programming-in-python/define-your-own-objects/override-a-method": [
+      {
+        "lesson": "programming-in-python/define-your-own-objects/build-a-class-on-another",
+        "uses": "Looking a name up in the derived class and then in its base class"
+      },
+      {
+        "lesson": "programming-in-python/define-your-own-objects/give-a-class-a-method",
+        "uses": "Calling a method through its class with the object passed as the first argument"
+      },
+      {
+        "lesson": "programming-in-python/functions/return-a-result",
+        "uses": "Using the value a call returns in an expression"
+      }
+    ],
+    "programming-in-python/readable-code/write-a-comment": [
+      {
+        "lesson": "programming-in-python/quantities-and-text/keep-a-remainder",
+        "uses": "// giving the number of full groups"
+      }
+    ],
+    "programming-in-python/readable-code/choose-a-valid-name": [
+      {
+        "lesson": "programming-in-python/quantities-and-text/choose-an-arithmetic-operator",
+        "uses": "`-` takes one amount away from another"
+      }
+    ],
+    "programming-in-python/readable-code/keep-clear-of-the-keywords": [
+      {
+        "lesson": "programming-in-python/readable-code/choose-a-valid-name",
+        "uses": "The rules for a valid name, that capitals count, and the SyntaxError a bad name causes"
+      },
+      {
+        "lesson": "programming-in-python/functions/trace-a-local-name",
+        "uses": "Python looks a name up among local, then global, then built-in names"
+      },
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "True and False are the Boolean values"
+      },
+      {
+        "lesson": "programming-in-python/organize-a-small-program/import-a-standard-module",
+        "uses": "`import math` binds `math`, and you write a name from it with `math.` before it"
+      },
+      {
+        "lesson": "programming-in-python/lists-and-dictionaries/build-an-ordered-list",
+        "uses": "`len(a)` gives the number of items in a list"
+      }
+    ],
+    "programming-in-python/readable-code/name-things-the-pep-8-way": [
+      {
+        "lesson": "programming-in-python/functions/give-a-repeated-task-a-name",
+        "uses": "Defining a function with def and calling it"
+      },
+      {
+        "lesson": "programming-in-python/functions/return-a-result",
+        "uses": "A function returning a value to its caller"
+      },
+      {
+        "lesson": "programming-in-python/readable-code/choose-a-valid-name",
+        "uses": "The rules for a valid name"
+      },
+      {
+        "lesson": "programming-in-python/functions/pass-an-argument",
+        "uses": "A call's argument fills the def line's parameter"
+      },
+      {
+        "lesson": "programming-in-python/functions/trace-a-local-name",
+        "uses": "A function reading a name bound at the top level of the file"
+      }
+    ],
+    "programming-in-python/readable-code/space-a-line-for-a-reader": [
+      {
+        "lesson": "programming-in-python/functions/return-a-result",
+        "uses": "A function returning a value to its caller"
+      },
+      {
+        "lesson": "programming-in-python/functions/give-a-repeated-task-a-name",
+        "uses": "An indented body belongs to its def line"
+      },
+      {
+        "lesson": "programming-in-python/readable-code/name-things-the-pep-8-way",
+        "uses": "What PEP 8 is: the style guide most Python projects follow"
+      },
+      {
+        "lesson": "programming-in-python/quantities-and-text/group-a-calculation",
+        "uses": "Without parentheses, Python multiplies before it adds"
+      },
+      {
+        "lesson": "programming-in-python/decisions/ask-a-true-or-false-question",
+        "uses": "== compares two values and gives True or False"
+      },
+      {
+        "lesson": "programming-in-python/functions/pass-an-argument",
+        "uses": "Arguments fill the parameters in order"
+      },
+      {
+        "lesson": "programming-in-python/quantities-and-text/keep-a-remainder",
+        "uses": "// giving the number of full groups"
+      },
+      {
+        "lesson": "programming-in-python/readable-code/choose-a-valid-name",
+        "uses": "A name is letters, digits and underscores, never a space"
+      },
+      {
+        "lesson": "programming-in-python/quantities-and-text/choose-an-arithmetic-operator",
+        "uses": "An operator is a symbol such as `+` or `*` that tells Python what calculation to do"
+      }
+    ],
+    "computer-science-foundations/reason-with-true-and-false/fill-an-and-table": [
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate",
+        "uses": "Evaluating conditions as true or false for particular inputs"
+      }
+    ],
+    "computer-science-foundations/reason-with-true-and-false/fill-an-or-table": [
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate",
+        "uses": "Giving each observation a Boolean value"
+      }
+    ],
+    "computer-science-foundations/reason-with-true-and-false/negate-a-condition": [
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate",
+        "uses": "Reading a predicate's known truth value"
+      }
+    ],
+    "computer-science-foundations/reason-with-true-and-false/check-two-rules": [
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/fill-an-or-table",
+        "uses": "Applying inclusive OR to the original inputs and the flipped inputs on each row"
+      },
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/negate-a-condition",
+        "uses": "Negating the observation that a door has a parcel"
+      }
+    ],
+    "computer-science-foundations/algorithms-on-paper/trace-a-decision": [
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate",
+        "uses": "Evaluating a condition against the current inputs and choosing its outcome"
+      }
+    ],
+    "computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends": [
+      {
+        "lesson": "computer-science-foundations/algorithms-on-paper/trace-a-decision",
+        "uses": "Checking a condition again after a value changes"
+      }
+    ],
+    "computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample": [
+      {
+        "lesson": "computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs",
+        "uses": "Testing the expected result for an allowed input"
+      },
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/check-two-rules",
+        "uses": "Using a disagreeing input as a counterexample to a general claim"
+      }
+    ],
+    "computer-science-foundations/search-sort-and-cost/trace-a-sort-on-repeated-keys": [
+      {
+        "lesson": "computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends",
+        "uses": "Checking the stopping condition of successive passes"
+      }
+    ],
+    "computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles": [
+      {
+        "lesson": "computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search",
+        "uses": "Using the linear-search comparison count for each input size"
+      },
+      {
+        "lesson": "computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search",
+        "uses": "Using the interval-halving comparison count at a doubled input size"
+      }
+    ],
+    "computer-science-foundations/networks/split-a-message-into-numbered-pieces": [
+      {
+        "lesson": "computer-science-foundations/networks/agree-on-a-message-format",
+        "uses": "Fitting numbered pieces into the protocol's payload width"
+      }
+    ],
+    "computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order": [
+      {
+        "lesson": "computer-science-foundations/networks/split-a-message-into-numbered-pieces",
+        "uses": "Using sequence numbers to put the message back together"
+      }
+    ],
+    "computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol": [
+      {
+        "lesson": "computer-science-foundations/networks/agree-on-a-message-format",
+        "uses": "Validating the incoming piece before acknowledging it"
+      }
+    ],
+    "computer-science-foundations/networks/explain-a-duplicate-request": [
+      {
+        "lesson": "computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol",
+        "uses": "Following the retry when an acknowledgment does not arrive"
+      },
+      {
+        "lesson": "computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order",
+        "uses": "Recognizing a retransmission by its already-filled slot"
+      }
+    ],
+    "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/decode-an-invented-instruction",
+        "uses": "Identifying each fetched instruction's operation and, unless it is HALT, reading its address from the last four bits"
+      }
+    ],
+    "computer-science-foundations/instructions-and-running-programs/step-through-a-conditional-jump": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address",
+        "uses": "Tracing the fetch cycle and moving the PC on at each fetch"
+      },
+      {
+        "lesson": "computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends",
+        "uses": "A loop that repeats its steps until a stopping test is met"
+      }
+    ],
+    "computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address",
+        "uses": "The PC and A as the registers that hold a running program's state"
+      }
+    ],
+    "computer-science-foundations/instructions-and-running-programs/distinguish-working-memory-and-persistent-files": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address",
+        "uses": "The processor fetching its instructions from memory and executing them"
+      }
+    ],
+    "computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs": [
+      {
+        "lesson": "computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions",
+        "uses": "Translating each line into LOAD, ADD or SUB, and STORE"
+      }
+    ],
+    "computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time": [
+      {
+        "lesson": "computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions",
+        "uses": "Looking up each name's cell in the name table"
+      }
+    ],
+    "computer-science-foundations/from-source-code-to-machine-code/compare-compiled-and-interpreted-programs": [
+      {
+        "lesson": "computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs",
+        "uses": "What the compiler leaves in memory after one translation"
+      },
+      {
+        "lesson": "computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time",
+        "uses": "An interpreter that keeps no machine code between runs"
+      }
+    ],
+    "computer-science-foundations/from-source-code-to-machine-code/translate-one-line-for-two-machines": [
+      {
+        "lesson": "computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions",
+        "uses": "Translating a line into instructions with names replaced by cells"
+      },
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/decode-an-invented-instruction",
+        "uses": "The Pocket computer's operation codes and its 4-bit address field"
+      }
+    ],
+    "computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table": [
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/fill-an-and-table",
+        "uses": "AND of two true-or-false values, true only when both are true"
+      },
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/fill-an-or-table",
+        "uses": "Inclusive OR, true when at least one value is true"
+      },
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/negate-a-condition",
+        "uses": "NOT turning true into false and false into true"
+      }
+    ],
+    "computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates": [
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table",
+        "uses": "The truth tables of the AND and NOT gates"
+      },
+      {
+        "lesson": "computer-science-foundations/reason-with-true-and-false/check-two-rules",
+        "uses": "Using one input pair as a counterexample to show that two rules differ"
+      }
+    ],
+    "computer-science-foundations/logic-gates-and-an-adder/build-other-gates-from-nand": [
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates",
+        "uses": "NAND as an AND gate followed by a NOT gate, and its truth table"
+      }
+    ],
+    "computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder": [
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table",
+        "uses": "The AND gate's truth table"
+      }
+    ],
+    "computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders": [
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder",
+        "uses": "A half adder's sum bit and carry bit"
+      }
+    ],
+    "computer-science-foundations/operating-systems/say-what-an-operating-system-does": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks",
+        "uses": "Several tasks sharing one processor by taking turns"
+      }
+    ],
+    "computer-science-foundations/operating-systems/follow-a-process-through-its-states": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks",
+        "uses": "One processor running one task at a time while others wait"
+      },
+      {
+        "lesson": "computer-science-foundations/operating-systems/say-what-an-operating-system-does",
+        "uses": "The operating system giving out processor time"
+      },
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address",
+        "uses": "Instructions held in memory and carried out one after another"
+      }
+    ],
+    "computer-science-foundations/operating-systems/schedule-processes-round-robin": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks",
+        "uses": "A context switch between tasks"
+      },
+      {
+        "lesson": "computer-science-foundations/operating-systems/follow-a-process-through-its-states",
+        "uses": "A running process that blocks or finishes"
+      },
+      {
+        "lesson": "computer-science-foundations/operating-systems/say-what-an-operating-system-does",
+        "uses": "The operating system sharing processor time so that no program takes over the computer"
+      }
+    ],
+    "computer-science-foundations/operating-systems/give-each-process-its-own-memory": [
+      {
+        "lesson": "computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address",
+        "uses": "Memory addresses that name cells of memory"
+      },
+      {
+        "lesson": "computer-science-foundations/operating-systems/follow-a-process-through-its-states",
+        "uses": "A process as a program being run, each with its own memory and state"
+      },
+      {
+        "lesson": "computer-science-foundations/operating-systems/say-what-an-operating-system-does",
+        "uses": "The operating system giving each program its own space in memory"
+      }
+    ],
+    "computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch": [
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table",
+        "uses": "The OR and NOT gates and their truth tables"
+      },
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates",
+        "uses": "One gate's output used as another gate's input"
+      }
+    ],
+    "computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises": [
+      {
+        "lesson": "computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch",
+        "uses": "A latch: gates joined so they hold one bit"
+      }
+    ],
+    "computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register": [
+      {
+        "lesson": "computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises",
+        "uses": "A D flip-flop taking its D input at a rising edge"
+      }
+    ],
+    "computer-science-foundations/memory-from-gates/find-a-value-by-its-address": [
+      {
+        "lesson": "computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises",
+        "uses": "A flip-flop as a cell that stores one bit"
+      }
+    ],
+    "computer-science-foundations/hexadecimal-and-negative-numbers/read-a-hex-numbers-value": [
+      {
+        "lesson": "computer-science-foundations/hexadecimal-and-negative-numbers/write-four-bits-as-one-hex-digit",
+        "uses": "Hex digits worth 0 to 15"
+      }
+    ],
+    "computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement": [
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders",
+        "uses": "Adding binary numbers with carries, including the carry out of the leftmost place"
+      }
+    ],
+    "computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers": [
+      {
+        "lesson": "computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement",
+        "uses": "Negative numbers written in two's complement"
+      },
+      {
+        "lesson": "computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders",
+        "uses": "Adding binary numbers column by column with carries"
+      }
+    ],
+    "computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher": [
+      {
+        "lesson": "computer-science-foundations/algorithms-on-paper/write-an-unambiguous-instruction",
+        "uses": "A step that states what to do at its edge case, so it has one reading"
+      }
+    ],
+    "computer-science-foundations/encryption-and-security/break-a-weak-cipher": [
+      {
+        "lesson": "computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher",
+        "uses": "Decrypting a Caesar cipher with a given key"
+      }
+    ],
+    "computer-science-foundations/encryption-and-security/share-a-key-or-publish-one": [
+      {
+        "lesson": "computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher",
+        "uses": "A key that encrypts and decrypts a message"
+      }
+    ],
+    "computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash": [
+      {
+        "lesson": "computer-science-foundations/encryption-and-security/break-a-weak-cipher",
+        "uses": "A brute-force attack that tries every candidate"
+      },
+      {
+        "lesson": "computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher",
+        "uses": "Encryption with a key that decryption reverses"
+      }
+    ],
+    "computer-science-foundations/encryption-and-security/add-a-second-factor-and-spot-an-attack": [
+      {
+        "lesson": "computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash",
+        "uses": "Attackers finding passwords from a leaked database or by guessing common ones"
+      }
+    ],
+    "nutrition/read-a-food-label/scale-a-portion": [
+      {
+        "lesson": "nutrition/read-a-food-label/find-the-serving",
+        "uses": "Using the printed serving size as the basis for a different portion"
+      }
+    ],
+    "nutrition/read-a-food-label/total-and-added-sugars": [
+      {
+        "lesson": "nutrition/read-a-food-label/find-the-serving",
+        "uses": "Reading both sugar amounts on the same serving basis"
+      }
+    ],
+    "nutrition/read-a-food-label/compare-two-labels": [
+      {
+        "lesson": "nutrition/read-a-food-label/scale-a-portion",
+        "uses": "Scaling each label to the same food weight before comparing sodium"
+      }
+    ],
+    "nutrition/food-nutrients-and-measurements/distinguish-food-from-nutrient": [
+      {
+        "lesson": "nutrition/read-a-food-label/find-the-serving",
+        "uses": "Finding the serving size that the nutrient amounts describe"
+      }
+    ],
+    "nutrition/food-nutrients-and-measurements/sort-macro-and-micronutrients": [
+      {
+        "lesson": "nutrition/food-nutrients-and-measurements/distinguish-food-from-nutrient",
+        "uses": "Identifying nutrient names from a food's Nutrition Facts label separately from the food itself"
+      }
+    ],
+    "nutrition/food-nutrients-and-measurements/compare-entries-per-100-g": [
+      {
+        "lesson": "nutrition/food-nutrients-and-measurements/read-grams-milligrams-and-micrograms",
+        "uses": "Checking that the comparison uses a common measurement unit"
+      }
+    ],
+    "nutrition/food-nutrients-and-measurements/choose-a-matching-food-record": [
+      {
+        "lesson": "nutrition/food-nutrients-and-measurements/compare-entries-per-100-g",
+        "uses": "Checking a database record's nutrient, units and mass basis"
+      }
+    ],
+    "nutrition/calories-and-nutrient-classes/name-the-six-classes-of-nutrients": [
+      {
+        "lesson": "nutrition/food-nutrients-and-measurements/sort-macro-and-micronutrients",
+        "uses": "Using Maya’s five sorted cards to identify which nutrient class is missing."
+      }
+    ],
+    "nutrition/calories-and-nutrient-classes/read-the-calories-line": [
+      {
+        "lesson": "nutrition/read-a-food-label/find-the-serving",
+        "uses": "Finding the serving basis before reading its Calories"
+      }
+    ],
+    "nutrition/calories-and-nutrient-classes/work-out-calories-from-grams": [
+      {
+        "lesson": "nutrition/calories-and-nutrient-classes/name-the-six-classes-of-nutrients",
+        "uses": "Identifying carbohydrate, fat and protein as the calorie sources to include in the estimate."
+      }
+    ],
+    "nutrition/calories-and-nutrient-classes/sort-nutrients-to-get-less-of-and-more-of": [
+      {
+        "lesson": "nutrition/read-a-food-label/read-percent-daily-value",
+        "uses": "Reading the low and high cutoffs when sorting nutrients on a label"
+      }
+    ],
+    "nutrition/calories-and-nutrient-classes/compare-energy-in-and-energy-out": [
+      {
+        "lesson": "nutrition/calories-and-nutrient-classes/read-the-calories-line",
+        "uses": "Using calories as a measure of energy from food"
+      }
+    ],
+    "nutrition/carbohydrates-fats-and-protein/read-the-carbohydrate-lines": [
+      {
+        "lesson": "nutrition/read-a-food-label/total-and-added-sugars",
+        "uses": "Reading added sugars as part of the total"
+      }
+    ],
+    "nutrition/the-dietary-guidelines-for-americans/check-sodium-and-saturated-fat": [
+      {
+        "lesson": "nutrition/calories-and-nutrient-classes/work-out-calories-from-grams",
+        "uses": "Fat supplies 9 calories per gram"
+      }
+    ],
+    "nutrition/how-nutrition-science-works/tell-an-observation-from-a-cause": [
+      {
+        "lesson": "nutrition/how-nutrition-science-works/sort-a-study-by-its-type",
+        "uses": "Naming a study's type before reading its result"
+      }
+    ],
+    "nutrition/how-food-is-broken-down-and-absorbed/follow-food-as-muscles-push-it": [
+      {
+        "lesson": "nutrition/how-food-is-broken-down-and-absorbed/trace-the-gi-tract",
+        "uses": "The order of the organs food passes through"
+      }
+    ],
+    "nutrition/how-the-body-uses-energy-from-food/name-the-three-stages-of-breakdown": [
+      {
+        "lesson": "nutrition/how-the-body-uses-energy-from-food/follow-food-energy-into-atp",
+        "uses": "Energy released from food driving the formation of ATP"
+      }
+    ],
+    "nutrition/how-the-body-uses-energy-from-food/say-what-the-body-does-between-meals": [
+      {
+        "lesson": "nutrition/how-the-body-uses-energy-from-food/tell-breakdown-from-building",
+        "uses": "A pathway that builds a bigger molecule, as anabolism does"
+      }
+    ],
+    "nutrition/fat-soluble-and-water-soluble-vitamins/say-which-vitamins-the-body-stores": [
+      {
+        "lesson": "nutrition/fat-soluble-and-water-soluble-vitamins/sort-the-thirteen-vitamins",
+        "uses": "Sorting a vitamin as fat-soluble or water-soluble"
+      }
+    ],
+    "nutrition/fat-soluble-and-water-soluble-vitamins/find-a-food-source-of-a-vitamin": [
+      {
+        "lesson": "nutrition/fat-soluble-and-water-soluble-vitamins/sort-the-thirteen-vitamins",
+        "uses": "Sorting a vitamin to open the matching table"
+      }
+    ],
+    "nutrition/major-and-trace-minerals/read-the-adult-intake-figures": [
+      {
+        "lesson": "nutrition/food-nutrients-and-measurements/read-grams-milligrams-and-micrograms",
+        "uses": "Changing micrograms to milligrams by dividing by 1,000"
+      }
+    ],
+    "nutrition/major-and-trace-minerals/find-a-food-source-of-a-mineral": [
+      {
+        "lesson": "nutrition/major-and-trace-minerals/sort-minerals-into-major-and-trace",
+        "uses": "Sorting a mineral as major or trace to open its table"
+      }
+    ],
+    "nutrition/water-and-fluid-balance/sort-the-water-out": [
+      {
+        "lesson": "nutrition/food-nutrients-and-measurements/read-grams-milligrams-and-micrograms",
+        "uses": "Dividing by 1,000 to change a milli- amount into its base unit, as milligrams into grams"
+      }
+    ]
+  }
+}

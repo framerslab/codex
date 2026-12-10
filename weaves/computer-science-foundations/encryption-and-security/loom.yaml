@@ -1,0 +1,14 @@
+slug: encryption-and-security
+title: Encryption and security
+kind: unit
+summary: Encrypt and decrypt with a Caesar cipher, break a weak cipher by trying every key and by counting
+  letters, share a key or publish a public one, store a password as a salted hash, and sign in with two
+  kinds of evidence while spotting...
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: networks
+  type: follows
+  strength: 1.0

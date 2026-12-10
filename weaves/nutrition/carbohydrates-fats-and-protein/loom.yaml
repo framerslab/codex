@@ -1,0 +1,13 @@
+slug: carbohydrates-fats-and-protein
+title: Carbohydrates, fats and protein
+kind: unit
+summary: Sort sugars, starches and fiber, read the carbohydrate and fat lines of a label, tell the kinds
+  of lipids and fatty acids apart, and name the parts and jobs of a protein.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: how-food-is-broken-down-and-absorbed
+  type: follows
+  strength: 1.0

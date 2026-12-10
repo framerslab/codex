@@ -1,0 +1,14 @@
+slug: joining-a-club
+title: Joining a club and a first competition
+kind: unit
+summary: This unit covers how to find and join a boxing club with England Boxing, USA Boxing or Boxing
+  Canada, the rules a club teaches, the routes to a first competition, and each body's age rules for boxing
+  after 35 or 40. The first lesson holds...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: going-further-in-a-club
+  type: follows
+  strength: 1.0

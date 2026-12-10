@@ -1,0 +1,13 @@
+slug: functions
+title: Functions
+kind: unit
+summary: Give a block of lines a name, pass it values and get a result back. Trace what each name holds
+  inside and outside the function, and predict each result before you run the program.
+tags:
+- computing
+- programming-in-python
+- quarry-school
+relationships:
+- targetSlug: decisions
+  type: follows
+  strength: 1.0

@@ -1,0 +1,14 @@
+slug: looking-after-yourself
+title: Looking after hands, shoulders and head
+kind: unit
+summary: This unit covers what the injury records of a national amateur boxing squad show about boxers'
+  hands, and what boxing bodies say about hand wraps, bag gloves and the padding across the knuckle. A
+  second lesson holds two injuries that one...
+tags:
+- boxing
+- quarry-school
+- sport
+relationships:
+- targetSlug: ready-to-train
+  type: follows
+  strength: 1.0

@@ -1,0 +1,13 @@
+slug: search-sort-and-cost
+title: Search, sort and cost
+kind: unit
+summary: Search a row of cards one by one and by halves, put cards in order two ways, and count the comparisons
+  each procedure makes as the row grows.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: algorithms-on-paper
+  type: follows
+  strength: 1.0

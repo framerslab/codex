@@ -1,0 +1,14 @@
+slug: the-dietary-guidelines-for-americans
+title: The Dietary Guidelines for Americans
+kind: unit
+summary: Name who publishes the Dietary Guidelines and how often, read the daily serving goals, work out
+  a protein goal from body weight, and check a meal's added sugars and a day's sodium and saturated fat
+  against the limits.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: calories-and-nutrient-classes
+  type: follows
+  strength: 1.0

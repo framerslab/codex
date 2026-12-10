@@ -1,0 +1,14 @@
+slug: instructions-and-running-programs
+title: Instructions and running programs
+kind: unit
+summary: Decode the bits of an instruction on an invented paper computer, trace its program counter and
+  its register through fetch, decode and execute, follow a loop built from a conditional jump, share one
+  processor between two tasks, and tell...
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: algorithms-on-paper
+  type: follows
+  strength: 1.0

@@ -1,0 +1,13 @@
+slug: food-nutrients-and-measurements
+title: Food, nutrients and measurements
+kind: unit
+summary: Read nutrient amounts, express the same mass in different units and check whether food records
+  have the same basis.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: read-a-food-label
+  type: follows
+  strength: 1.0

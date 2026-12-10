@@ -1,0 +1,13 @@
+slug: nutrition-and-physical-activity
+title: Nutrition and physical activity
+kind: unit
+summary: Name the elements of fitness, read the adult activity recommendations, tell anaerobic from aerobic
+  metabolism, follow the fuel as exercise goes on, and say why water needs rise during exercise.
+tags:
+- food-and-nutrition
+- nutrition
+- quarry-school
+relationships:
+- targetSlug: water-and-fluid-balance
+  type: follows
+  strength: 1.0

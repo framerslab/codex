@@ -1,0 +1,13 @@
+slug: operating-systems
+title: Operating systems
+kind: unit
+summary: Say what an operating system does, follow a process through its states, schedule processes round
+  robin, and give each process its own memory with virtual addresses.
+tags:
+- computer-science-foundations
+- computing
+- quarry-school
+relationships:
+- targetSlug: instructions-and-running-programs
+  type: follows
+  strength: 1.0

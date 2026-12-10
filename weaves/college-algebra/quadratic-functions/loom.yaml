@@ -1,0 +1,14 @@
+slug: quadratic-functions
+title: Quadratic functions
+kind: unit
+summary: '**The big picture:** Quadratic functions connect formulas with curved graphs called parabolas.
+  The vertex is the turning point that ties together the graph, its possible outputs and its largest or
+  smallest value. You will read graphs and...'
+tags:
+- college-algebra
+- mathematics
+- quarry-school
+relationships:
+- targetSlug: complex-numbers
+  type: follows
+  strength: 1.0
