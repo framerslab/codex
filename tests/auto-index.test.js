@@ -520,7 +520,7 @@ describe('Index Directory Scope', () => {
       }
 
       const indexer = new Indexer();
-      await indexer.buildIndex(tmpDir);
+      await indexer.build(tmpDir);
 
       const indexed = JSON.parse(fs.readFileSync(path.join(tmpDir, 'codex-index.json'), 'utf8'));
       const paths = indexed.map((entry) => entry.path);
