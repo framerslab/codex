@@ -89743,10 +89743,10 @@
     ]
   },
   "performance": {
-    "timeElapsed": "0.00s",
-    "cacheHitRate": "100%",
-    "filesProcessed": 0,
-    "filesCached": 598,
-    "speedup": "100% faster"
+    "timeElapsed": "730.10s",
+    "cacheHitRate": "0%",
+    "filesProcessed": 598,
+    "filesCached": 0,
+    "speedup": "N/A (first run)"
   }
 }
