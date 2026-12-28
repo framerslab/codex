@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@framers/sql-storage-adapter':
-        specifier: ^0.9.9
-        version: 0.9.9(better-sqlite3@12.11.1)
+        specifier: ^0.9.10
+        version: 0.9.10(better-sqlite3@12.11.1)
       '@huggingface/transformers':
         specifier: ^4.3.2
         version: 4.3.2(@types/node@24.10.1)
@@ -72,8 +72,8 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@framers/sql-storage-adapter@0.9.9':
-    resolution: {integrity: sha512-FbW9wnK74Sqr1Lcf8lX0CCxXD3sndL70LrxLCneRJ9hgXh2/Y38Rl8LcZCTvH3QqEAR7S0Nr4LZl/KXCI59jUQ==}
+  '@framers/sql-storage-adapter@0.9.10':
+    resolution: {integrity: sha512-WY9TKgj/NyVDdcqvLoRHPxCK5/cqA3OfeWmoE+PQYIFb9+45XQqxoZg7yf2L2OcdKWD1pkod9XRh92NMyl1byw==}
     peerDependencies:
       '@aws-sdk/client-s3': ^3.0.0
       '@capacitor-community/sqlite': ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -1139,7 +1139,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@framers/sql-storage-adapter@0.9.9(better-sqlite3@12.11.1)':
+  '@framers/sql-storage-adapter@0.9.10(better-sqlite3@12.11.1)':
     dependencies:
       '@types/sql.js': 1.4.11
       pg: 8.23.1
