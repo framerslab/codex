@@ -26,7 +26,7 @@
     "prepare": "husky install"
   },
   "dependencies": {
-    "@framers/sql-storage-adapter": "^0.9.9",
+    "@framers/sql-storage-adapter": "^0.9.10",
     "@huggingface/transformers": "^4.3.2",
     "better-sqlite3": "^12.9.0",
     "compromise": "^14.10.0",
