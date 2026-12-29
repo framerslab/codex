@@ -88,6 +88,10 @@ Reading −x^{4} as (−x)^{4}. The power touches only x, and the minus sign in 
 
 End behavior is what a graph does far to the left and far to the right. For a power function with a positive whole-number power and k not zero, two things decide it. The sign of k sets the right arm: positive goes up forever, negative goes down. Then the power sets the left arm. An even power points it the same way as the right arm, and an odd power points it the opposite way. For negative two x to the fifth, the right arm goes down, and since five is odd, the left arm goes up.
 
+## Diagrams
+
+![The graph of y = x² for x from −4 to 4, solid, beside y = −x², dashed.](./assets/diagrams/end-behavior-of-a-power-function-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [End behavior of a power function on Quarry School](https://quarry.school/courses/college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-power-function/)

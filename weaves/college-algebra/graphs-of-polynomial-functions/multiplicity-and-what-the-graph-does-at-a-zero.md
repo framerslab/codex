@@ -91,6 +91,10 @@ Crossing at every zero. The graph crosses only at odd multiplicity; at even mult
 
 A graph can cross the x-axis like a bird diving through water, or touch it and turn back, like a stone skipping off it. The multiplicity of a zero tells you which. It counts how many times that zero's factor appears. An odd count makes the graph cross. An even count makes it touch and turn back. Larger counts flatten the curve near the zero. For x, times the square of x minus three, times the cube of x plus two, the factor for zero appears once, so the graph crosses there. The factor for three appears twice: it touches and turns. The factor for negative two appears three times, so the graph flattens, then crosses.
 
+## Diagrams
+
+![The graph of y = (x − 2)² for x from 0 to 4, solid, beside y = (x − 2)³, dashed.](./assets/diagrams/multiplicity-and-what-the-graph-does-at-a-zero-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Multiplicity and what the graph does at a zero on Quarry School](https://quarry.school/courses/college-algebra/graphs-of-polynomial-functions/multiplicity-and-what-the-graph-does-at-a-zero/)

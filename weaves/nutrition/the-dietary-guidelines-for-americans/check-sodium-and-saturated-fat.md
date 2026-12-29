@@ -57,6 +57,10 @@ For a made-up day, compare its sodium with the edition’s limit for the age giv
 
 The saturated fat limit is a percent of calories, not a fixed number of grams. At 1,800 calories a day it is 180 calories, or 20 grams.
 
+## Diagrams
+
+![A table in two columns, age and sodium limit, with four rows.](./assets/diagrams/check-sodium-and-saturated-fat-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Check sodium and saturated fat on Quarry School](https://quarry.school/courses/nutrition/the-dietary-guidelines-for-americans/check-sodium-and-saturated-fat/)

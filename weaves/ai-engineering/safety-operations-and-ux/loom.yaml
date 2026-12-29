@@ -1,0 +1,14 @@
+slug: safety-operations-and-ux
+title: Safety, operations, and AI UX
+kind: unit
+summary: 'Harden AI applications for real traffic: defend against direct and indirect prompt injection
+  under OWASP LLM risks, layer guardrails using the NIST AI RMF lifecycle, optimize TTFT, caching, routing,
+  and traces, and build streaming...'
+tags:
+- ai-engineering
+- computing
+- quarry-school
+relationships:
+- targetSlug: evaluation-and-adaptation
+  type: follows
+  strength: 1.0

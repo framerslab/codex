@@ -66,6 +66,10 @@ sin²t + cos²t = 1 for every angle t.
 
 Keeping only the positive square root. A Pythagorean identity gives the size of the missing value, not its sign. With sin t = [[3|5]] and t in quadrant II, cos²t = 1 − [[9|25]] = [[16|25]], so cos t is [[4|5]] or −[[4|5]]; in quadrant II the point sits left of the y-axis, so cos t = −[[4|5]]. After every square root, write both signs and let the quadrant choose.
 
+## Diagrams
+
+![The unit circle with the point P at 30° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-pythagorean-identities-from-the-unit-circle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The Pythagorean identities from the unit circle on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-identities/the-pythagorean-identities-from-the-unit-circle/)

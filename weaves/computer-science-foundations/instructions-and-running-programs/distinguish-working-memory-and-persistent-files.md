@@ -25,8 +25,7 @@ relationships:
   - computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks
   - computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -58,10 +57,13 @@ Seeing a document on the screen does not mean it is in a file: until it is saved
 
 Some memory chips keep their contents without power, such as the read-only memory that holds a computer's start-up program. The main memory a program works in is the kind that loses them.
 
+## Diagrams
+
+![A table of two places a computer holds data. RAM is fast, and a hard disk is slower. What RAM holds is lost when the power goes; a hard disk keeps it. The hard disk row is marked.](./assets/diagrams/distinguish-working-memory-and-persistent-files-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Distinguish working memory and persistent files on Quarry School](https://quarry.school/courses/computer-science-foundations/instructions-and-running-programs/distinguish-working-memory-and-persistent-files/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/instructions-and-running-programs/distinguish-working-memory-and-persistent-files.md)
 - **Previous in unit:** [Interleave two ready tasks](./interleave-two-ready-tasks.md)
 - **Builds on:** [Trace registers and a memory address](../../computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address.md) — The processor fetching its instructions from memory and executing them
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

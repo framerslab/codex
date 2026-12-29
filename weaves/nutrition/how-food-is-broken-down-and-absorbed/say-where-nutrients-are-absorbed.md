@@ -53,6 +53,10 @@ Most nutrients are absorbed in the small intestine. Sugars and amino acids trave
 
 The stomach is not where most nutrients are absorbed. The NIDDK names the small intestine.
 
+## Diagrams
+
+![A table in two columns, what is absorbed and where, with three rows.](./assets/diagrams/say-where-nutrients-are-absorbed-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Say where nutrients are absorbed on Quarry School](https://quarry.school/courses/nutrition/how-food-is-broken-down-and-absorbed/say-where-nutrients-are-absorbed/)

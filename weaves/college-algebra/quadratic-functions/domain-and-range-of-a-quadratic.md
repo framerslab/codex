@@ -62,6 +62,10 @@ If a < 0 (the parabola opens down): the range is (−∞, k], and k is the **max
 
 Wrong: start the range at h. Right: use the vertex height k and include it.
 
+## Diagrams
+
+![The graph of y = (x − 2)² − 3 for x from −3 to 7, with the vertex, the domain and the range marked.](./assets/diagrams/domain-and-range-of-a-quadratic-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Domain and range of a quadratic on Quarry School](https://quarry.school/courses/college-algebra/quadratic-functions/domain-and-range-of-a-quadratic/)

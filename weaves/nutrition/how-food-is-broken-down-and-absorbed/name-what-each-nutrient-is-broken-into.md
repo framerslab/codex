@@ -56,6 +56,10 @@ Proteins go to amino acids, fats to fatty acids and glycerol, and digestible car
 
 A fat breaks into two kinds of part, not one: fatty acids and glycerol.
 
+## Diagrams
+
+![A table in two columns, nutrient and what it is broken into, with four rows.](./assets/diagrams/name-what-each-nutrient-is-broken-into-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name what each nutrient is broken into on Quarry School](https://quarry.school/courses/nutrition/how-food-is-broken-down-and-absorbed/name-what-each-nutrient-is-broken-into/)

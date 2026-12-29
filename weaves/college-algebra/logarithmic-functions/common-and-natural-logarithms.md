@@ -29,6 +29,7 @@ relationships:
   - college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph
   - college-algebra/properties-of-logarithms/change-of-base
   - college-algebra/exponential-and-logarithmic-models/an-exponential-model-in-base-e
+  - calculus-1/derivatives-and-differentiation-rules/derivatives-of-trig-exponential-and-log-functions
 publishing:
   status: published
   license: CC-BY-4.0
@@ -58,6 +59,10 @@ log x = log_{10} x and ln x = log_{e} x, each for x > 0. For every real x, log 1
 
 Reading log x as base e, or ln x as base 10. In this unit log with no base is base 10 and ln is base e: log 100 = 2, but ln 100 ≈ 4.605.
 
+## Diagrams
+
+![A table of the inputs x and the outputs log x: 0.01 gives −2, 0.1 gives −1, 1 gives 0, 10 gives 1 and 100 gives 2.](./assets/diagrams/common-and-natural-logarithms-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Common and natural logarithms on Quarry School](https://quarry.school/courses/college-algebra/logarithmic-functions/common-and-natural-logarithms/)
@@ -68,3 +73,4 @@ Reading log x as base e, or ln x as base 10. In this unit log with no base is ba
 - **Builds on:** [Values you can find without a calculator](../../college-algebra/logarithmic-functions/values-you-can-find-without-a-calculator.md) — Applying the exact-value facts with base 10 or e
 - **Comes back in:** [Change of base](../../college-algebra/properties-of-logarithms/change-of-base.md) — Using the base-10 and base-e keys
 - **Comes back in:** [An exponential model in base e](../../college-algebra/exponential-and-logarithmic-models/an-exponential-model-in-base-e.md) — Using e raised to ln b to give back b
+- **Comes back in:** [Trig, exponential, and log derivatives](../../calculus-1/derivatives-and-differentiation-rules/derivatives-of-trig-exponential-and-log-functions.md) — Differentiating natural logarithm ln x as 1/x.

@@ -55,6 +55,10 @@ Match the method to what it uses: a caliper for the skin-fold test, weight in wa
 
 A skin-fold result is read against standards. The textbook says that, like BMI, the skin-fold test is compared to standards of mostly young to middle-aged adults.
 
+## Diagrams
+
+![A table in two columns, method and uses, with four rows.](./assets/diagrams/name-the-ways-body-fat-is-measured-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the ways body fat is measured on Quarry School](https://quarry.school/courses/nutrition/body-weight-and-its-measures/name-the-ways-body-fat-is-measured/)

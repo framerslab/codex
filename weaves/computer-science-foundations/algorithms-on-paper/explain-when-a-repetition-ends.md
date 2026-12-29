@@ -24,8 +24,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/algorithms-on-paper/trace-a-decision
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample
   - computer-science-foundations/search-sort-and-cost/trace-a-sort-on-repeated-keys
@@ -62,6 +61,10 @@ A loop can look finished on paper because the tracer stops when the answer seems
 
 The serious slip is a stopping condition that the passes cannot reach. Take a procedure invented for this paragraph. It writes `1`, then repeats two steps: add `2` to the number, and stop if the number is `10`. The number goes `3`, `5`, `7`, `9`, `11` and on, and never equals `10`. The ending condition never becomes true, so the loop does not end. Compare the wording of the stopping condition with what each pass changes.
 
+## Diagrams
+
+![A table of row sizes and the number of comparisons the largest-card procedure makes in step 3. A row of 1 card needs 0 comparisons. A row of 2 cards needs 1. A row of 3 cards needs 2. A row of 10 cards needs 9. The last row is marked.](./assets/diagrams/explain-when-a-repetition-ends-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Explain when a repetition ends on Quarry School](https://quarry.school/courses/computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends/)
@@ -71,4 +74,3 @@ The serious slip is a stopping condition that the passes cannot reach. Take a pr
 - **Builds on:** [Trace a decision](../../computer-science-foundations/algorithms-on-paper/trace-a-decision.md) — Checking a condition again after a value changes
 - **Comes back in:** [Trace a sort on repeated keys](../../computer-science-foundations/search-sort-and-cost/trace-a-sort-on-repeated-keys.md) — Checking the stopping condition of successive passes
 - **Comes back in:** [Step through a conditional jump](../../computer-science-foundations/instructions-and-running-programs/step-through-a-conditional-jump.md) — A loop that repeats its steps until a stopping test is met
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

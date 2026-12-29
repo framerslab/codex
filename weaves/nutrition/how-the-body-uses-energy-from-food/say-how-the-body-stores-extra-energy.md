@@ -55,6 +55,10 @@ Follow the order of storage the textbook gives: glucose goes to glycogen in musc
 
 Stored fat does not come only from fat. The textbook says that when the body is in positive-energy balance, excess carbohydrates, lipids and protein can all be metabolized to fat.
 
+## Diagrams
+
+![A table in three columns, store, where and built by, with two rows.](./assets/diagrams/say-how-the-body-stores-extra-energy-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Say how the body stores extra energy on Quarry School](https://quarry.school/courses/nutrition/how-the-body-uses-energy-from-food/say-how-the-body-stores-extra-energy/)

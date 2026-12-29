@@ -24,8 +24,7 @@ relationships:
   - computer-science-foundations/reason-with-true-and-false/fill-an-and-table
   - computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/reason-with-true-and-false/negate-a-condition
   - computer-science-foundations/reason-with-true-and-false/check-two-rules
@@ -33,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-26'
+  lastUpdated: '2026-12-29'
 ---
 
 # Fill an OR table
@@ -61,6 +60,10 @@ Assume both input values are known and refer to the same light. The paper model 
 
 Suppose the resident phones and then emails. Does the email cancel the phone report? The phone report still counts after the email, so keep Reported true in the marked last row, where both inputs are true.
 
+## Diagrams
+
+![The Phoned and Emailed columns show false/false, false/true, true/false and true/true. The Reported column is blank. The last row, with both inputs true, is marked.](./assets/diagrams/fill-an-or-table-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Fill an OR table on Quarry School](https://quarry.school/courses/computer-science-foundations/reason-with-true-and-false/fill-an-or-table/)
@@ -70,4 +73,3 @@ Suppose the resident phones and then emails. Does the email cancel the phone rep
 - **Builds on:** [Read a two-state predicate](../../computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate.md) — Giving each observation a Boolean value
 - **Comes back in:** [Check two rules against every input pair](../../computer-science-foundations/reason-with-true-and-false/check-two-rules.md) — Applying inclusive OR to the original inputs and the flipped inputs on each row
 - **Comes back in:** [Read a gate's truth table](../../computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table.md) — Inclusive OR, true when at least one value is true
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

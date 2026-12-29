@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # The push kick
@@ -38,7 +38,7 @@ publishing:
 
 ## Overview
 
-The US Army's combatives manual says kicks do not use the hands and have more range than punches. Its push kick, also called the teep, is a pushing-type kick thrown with either leg, and is often followed by a jab and a cross in a combination. The fighter lifts the knee of the kicking leg straight up while keeping the back straight, thrusts the hips forward at the same time, straightens the leg at the knee, and lands with the bottom of the foot. In this course the push kick is thrown slowly in the air, low, after a check of the space: clear room in front of you, nothing behind or beside you, and a floor that does not slip. The manual's own training areas are free of obstructions. The U.S. Department of Health and Human Services' activity guidelines name choosing a safe environment among the ways people protect themselves when active.
+The US Army's combatives manual says kicks do not use the hands and have more range than punches. Its push kick, also called the teep, is a pushing-type kick thrown with either leg, and is often followed by a jab and a cross in a combination. The fighter lifts the knee of the kicking leg straight up while keeping the back straight, thrusts the hips forward at the same time, straightens the leg at the knee, and lands with the bottom of the foot. In this course the push kick is thrown slowly in the air, low, after a check of the space: clear room in front of you, nothing behind or beside you, and a floor that does not slip. The manual's own training areas are free of obstructions. The U.S. Department of Health and Human Services' activity guidelines ask people to make sensible choices about where, when and how to be active.
 
 ## Core Rule
 

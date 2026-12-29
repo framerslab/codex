@@ -24,15 +24,14 @@ relationships:
   - programming-in-python/repeated-work/read-a-for-loop
   - programming-in-python/lists-and-dictionaries/build-an-ordered-list
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/records-in-a-collection/keep-an-index-with-enumerate
   - programming-in-python/records-in-a-collection/sort-numbers-and-strings
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read a list of records
@@ -59,6 +58,10 @@ The two indexes go list first, then tuple: `seeds[0][1]` is the first record's c
 
 A loop with one name, `for seed in seeds:`, gives the whole tuple each pass; unpack it, or index it, to reach a field.
 
+## Diagrams
+
+![A table of three expressions on the list seeds of kale 3, pea 12 and leek 5. seeds index 1 is the tuple pea, 12. seeds index 1, index 0 is the string pea. seeds index 1, index 1 is 12. The second row is marked.](./assets/diagrams/read-a-list-of-records-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a list of records on Quarry School](https://quarry.school/courses/programming-in-python/records-in-a-collection/read-a-list-of-records/)
@@ -69,4 +72,3 @@ A loop with one name, `for seed in seeds:`, gives the whole tuple each pass; unp
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — A for loop that takes the items of a sequence one at a time, in order
 - **Builds on:** [Build an ordered list](../../programming-in-python/lists-and-dictionaries/build-an-ordered-list.md) — Reading a list item by its index, counted from 0
 - **Comes back in:** [Sort numbers and strings](../../programming-in-python/records-in-a-collection/sort-numbers-and-strings.md) — A list of records, one tuple per record
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

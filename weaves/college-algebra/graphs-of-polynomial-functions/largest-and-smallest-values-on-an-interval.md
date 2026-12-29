@@ -85,6 +85,10 @@ Choosing the highest hilltop and ignoring the ends. Compare every hilltop and va
 
 A hilltop is the highest point nearby, and a valley is the lowest point nearby. The hilltop's height is a local maximum, and the valley's height a local minimum. A global maximum or minimum is the highest or lowest output on the whole allowed interval. On a closed interval, a polynomial always has both. On a closed interval, each one is at a hilltop, a valley, or an end, so compare those heights; a flat graph's one height is both. For x cubed minus twelve x, from negative three to five, the hilltop is sixteen and the valley is negative sixteen, but the right end reaches sixty-five. So the global maximum is sixty-five, at x equals five.
 
+## Diagrams
+
+![The graph of y = 16 for x from −4 to 4.](./assets/diagrams/largest-and-smallest-values-on-an-interval-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Largest and smallest values on an interval on Quarry School](https://quarry.school/courses/college-algebra/graphs-of-polynomial-functions/largest-and-smallest-values-on-an-interval/)

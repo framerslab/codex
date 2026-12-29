@@ -58,6 +58,10 @@ A quadratic f(x) = a(x − h)² + k, with a ≠ 0, has its vertex at (h, k). On 
 
 Cutting at x = 0 out of habit. That works only when the vertex sits on the y-axis, as in x² or x² + 5. For (x − 4)², the inputs 3 and 5 are both positive and both give 1, so x >= 0 fixes nothing. Find the vertex first, every time, and cut at its x value h.
 
+## Diagrams
+
+![The graph of y = x² for x from −4 to 4, with the vertex marked.](./assets/diagrams/why-a-quadratic-needs-its-domain-cut-to-have-an-inverse-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Why a quadratic needs its domain cut to have an inverse on Quarry School](https://quarry.school/courses/college-algebra/inverses-and-radical-functions/why-a-quadratic-needs-its-domain-cut-to-have-an-inverse/)

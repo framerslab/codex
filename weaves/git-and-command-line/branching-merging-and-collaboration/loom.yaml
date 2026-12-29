@@ -1,0 +1,13 @@
+slug: branching-merging-and-collaboration
+title: Branching, merging, and collaboration
+kind: unit
+summary: Create and switch branches, tag releases, resolve merge conflicts, synchronize work through remotes,
+  forks, and pull requests, and replay local commits with rebase and cherry-pick.
+tags:
+- computing
+- git-and-command-line
+- quarry-school
+relationships:
+- targetSlug: git-snapshots-and-history
+  type: follows
+  strength: 1.0

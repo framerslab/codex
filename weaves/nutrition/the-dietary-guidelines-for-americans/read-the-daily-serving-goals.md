@@ -53,6 +53,10 @@ Read a food group’s goal at the calorie level, then count servings with the ta
 
 A serving is not always 1 cup. Two cups of leafy greens make one serving of vegetables, and ½ cup of dried fruit makes one serving of fruit.
 
+## Diagrams
+
+![A table in two columns, food group and servings a day, with four rows.](./assets/diagrams/read-the-daily-serving-goals-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the daily serving goals on Quarry School](https://quarry.school/courses/nutrition/the-dietary-guidelines-for-americans/read-the-daily-serving-goals/)

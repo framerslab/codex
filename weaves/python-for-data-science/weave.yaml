@@ -1,0 +1,10 @@
+slug: python-for-data-science
+title: Python for Data Science
+kind: course
+description: Clean, reshape, visualize, and model tabular datasets with NumPy, pandas, Matplotlib, Seaborn,
+  and scikit-learn using reproducible scripts and statistical checks.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

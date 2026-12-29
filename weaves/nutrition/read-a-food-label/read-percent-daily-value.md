@@ -57,6 +57,10 @@ When you see 22% DV on the sodium row, ask what 100% stands for. Here the whole 
 
 A percent by food weight would use the weight of the food as its whole. In these fictional panels that serving weight is 30 g.
 
+## Diagrams
+
+![Two sodium rows share a 30 g serving size. A shows 90 mg and 4% DV with a short fill. B shows 510 mg and 22% DV with a fill just under a quarter of the same track.](./assets/diagrams/read-percent-daily-value-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read percent Daily Value on Quarry School](https://quarry.school/courses/nutrition/read-a-food-label/read-percent-daily-value/)

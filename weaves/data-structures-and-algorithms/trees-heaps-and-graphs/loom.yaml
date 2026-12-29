@@ -1,0 +1,14 @@
+slug: trees-heaps-and-graphs
+title: Trees, heaps and graphs
+kind: unit
+summary: Traverse hierarchical trees, maintain ordered keys in BSTs, extract priorities in O(log n) with
+  binary heaps, index prefixes with tries, and solve reachability, ordering, shortest paths, and spanning
+  trees on graphs.
+tags:
+- computing
+- data-structures-and-algorithms
+- quarry-school
+relationships:
+- targetSlug: hashing-and-sorting
+  type: follows
+  strength: 1.0

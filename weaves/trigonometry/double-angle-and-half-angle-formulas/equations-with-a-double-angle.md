@@ -61,6 +61,10 @@ The pattern: sin 2t = sin t becomes 2 sin t cos t − sin t = 0, then sin t (2 c
 
 Dividing both sides by sin t (or cos t) to make the equation shorter. It looks harmless, but wherever sin t = 0 that is a division by 0, and those angles are answers: dividing sin 2t = sin t by sin t loses t = 0 and t = π. Subtract instead, factor sin t out, and give sin t = 0 its own small equation.
 
+## Diagrams
+
+![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./assets/diagrams/equations-with-a-double-angle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Equations with a double angle on Quarry School](https://quarry.school/courses/trigonometry/double-angle-and-half-angle-formulas/equations-with-a-double-angle/)

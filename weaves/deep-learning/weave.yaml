@@ -1,0 +1,11 @@
+slug: deep-learning
+title: Deep Learning
+kind: course
+description: 'Derive and implement deep neural networks in Python and NumPy: backpropagation, adaptive
+  optimization, normalization, CNNs, residual backbones, attention, transformers, generative models, and
+  scaled training.'
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

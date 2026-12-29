@@ -57,6 +57,10 @@ cos(−t) = cos t and sin(−t) = −sin t for every angle t, and so tan(−t) =
 
 The most common slip is pulling the minus out of cosine: writing cos(−t) = −cos t. Only the odd functions (sine, cosecant, tangent, cotangent) carry the minus out in front. Cosine and secant are even and drop it, because the mirror across the x-axis never moves the x. Say **cos keeps, sin flips** before you write the next line.
 
+## Diagrams
+
+![The unit circle with the point (cos t, −sin t) at 320° and its two legs to the axes.](./assets/diagrams/even-and-odd-what-a-negative-angle-does-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Even and odd: what a negative angle does on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-identities/even-and-odd-what-a-negative-angle-does/)

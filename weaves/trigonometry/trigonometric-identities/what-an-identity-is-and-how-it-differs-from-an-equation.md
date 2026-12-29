@@ -57,6 +57,10 @@ An identity is an equation whose two sides are equal at every angle t where both
 
 Testing one angle, seeing the two sides agree, and calling the claim an identity. Agreement proves nothing: sin t + cos t = 1 agrees at 0° and at 90° and is still false, since at 30° the left side is [[1 + √{3}|2]] ≈ 1.366, not 1. Use test angles only to disprove; to prove, give a reason that covers every allowed angle.
 
+## Diagrams
+
+![The graph of y = 1.4142 sin(x + π/4) for x from 0 to 2π.](./assets/diagrams/what-an-identity-is-and-how-it-differs-from-an-equation-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [What an identity is and how it differs from an equation on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-identities/what-an-identity-is-and-how-it-differs-from-an-equation/)

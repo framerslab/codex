@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Sort minerals into major and trace
@@ -54,6 +54,10 @@ Sort a mineral by the textbook’s lists: calcium, magnesium, potassium, sodium 
 ## Watch Out
 
 Trace does not mean unimportant. The group names how much the body needs, and the textbook lists jobs for both groups.
+
+## Diagrams
+
+![A table in two columns, mineral and group, with four rows.](./assets/diagrams/sort-minerals-into-major-and-trace-picture-1.svg)
 
 ## Connections
 

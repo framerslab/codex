@@ -24,8 +24,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/errors-and-tests/classify-a-failure
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/errors-and-tests/catch-a-specific-exception
   - programming-in-python/errors-and-tests/keep-a-regression-case
@@ -61,6 +60,10 @@ Changing several things at once loses track of the cause. Remove one input or on
 
 A smaller program that fails with a different type, or at a different line, may not be showing the same failure. For a runtime error, the traceback shows the line where the run stopped. A SyntaxError shows its line in the syntax message. Keep the version that stops at the same operation as the original, here the division in `share`.
 
+## Diagrams
+
+![A table of the calls the loop makes. share(12, 4) gives 3. share(12, 2) gives 6. share(12, 0) stops the program with a ZeroDivisionError, a division by zero. share(12, 3) never runs. The row for share(12, 0) is marked.](./assets/diagrams/reduce-it-to-one-input-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Reduce it to one input on Quarry School](https://quarry.school/courses/programming-in-python/errors-and-tests/reduce-it-to-one-input/)
@@ -69,4 +72,3 @@ A smaller program that fails with a different type, or at a different line, may 
 - **Next in unit:** [Catch a specific exception](./catch-a-specific-exception.md)
 - **Builds on:** [Classify a failure](../../programming-in-python/errors-and-tests/classify-a-failure.md) — Telling a runtime error and a wrong answer from a syntax error
 - **Comes back in:** [Keep a regression case](../../programming-in-python/errors-and-tests/keep-a-regression-case.md) — Keeping the small failing input the reduction found
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

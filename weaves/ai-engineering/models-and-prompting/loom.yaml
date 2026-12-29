@@ -1,0 +1,10 @@
+slug: models-and-prompting
+title: Foundation models and prompting
+kind: unit
+summary: Understand how autoregressive language models split text into subword tokens, attend within a
+  fixed context window, sample next tokens, follow structured system instructions and few-shot examples,
+  and validate model outputs against a JSON...
+tags:
+- ai-engineering
+- computing
+- quarry-school

@@ -23,13 +23,12 @@ relationships:
   - computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register
   - computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Find a value by its address
@@ -57,10 +56,13 @@ An address is not the value stored there: address 10 is the binary number 2, and
 
 Reading does not remove a value: after address 10 is read it still holds 7, and only a write changes it.
 
+## Diagrams
+
+![A table of a memory of four locations, each with a 2-bit address. Address 00 holds 5, address 01 holds 0, address 10 holds 7, and address 11 holds 2. The third row, address 10, is marked.](./assets/diagrams/find-a-value-by-its-address-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Find a value by its address on Quarry School](https://quarry.school/courses/computer-science-foundations/memory-from-gates/find-a-value-by-its-address/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/memory-from-gates/find-a-value-by-its-address.md)
 - **Previous in unit:** [Group flip-flops into a register](./group-flip-flops-into-a-register.md)
 - **Builds on:** [Store a bit when the clock rises](../../computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises.md) — A flip-flop as a cell that stores one bit
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -23,8 +23,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/algorithms-on-paper/trace-a-decision
   - computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher
@@ -60,6 +59,10 @@ The usual gap is a case nobody wrote down. Suppose step 2 said only this: take t
 
 A second question sits in the word larger. If step 3 acted for a card that is larger than or equal to the noted number, the row `5 5 3` would still give `5`, and the reader would rewrite the slip one more time on the way. Each wording has one reading. The step must say which of the two it means.
 
+## Diagrams
+
+![A table of two instructions and the card each of two readers picks from the row 4 9 2. Told to pick a big card, the first reader picks 9 and the second picks 4. Told to pick the largest card, both pick 9. The row for the largest card is marked.](./assets/diagrams/write-an-unambiguous-instruction-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Write an unambiguous instruction on Quarry School](https://quarry.school/courses/computer-science-foundations/algorithms-on-paper/write-an-unambiguous-instruction/)
@@ -67,4 +70,3 @@ A second question sits in the word larger. If step 3 acted for a card that is la
 - **Previous in unit:** [State inputs and outputs](./state-inputs-and-outputs.md)
 - **Next in unit:** [Trace a decision](./trace-a-decision.md)
 - **Comes back in:** [Encrypt with a Caesar cipher](../../computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher.md) — A step that states what to do at its edge case, so it has one reading
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

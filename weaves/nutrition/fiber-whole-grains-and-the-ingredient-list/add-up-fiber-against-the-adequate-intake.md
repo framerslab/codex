@@ -54,6 +54,10 @@ Add the grams of fiber across the day's servings, then compare the total with th
 
 The fiber figures are not RDAs. The textbook's table marks them with an asterisk that denotes Adequate Intake.
 
+## Diagrams
+
+![A table in two columns, food and grams of fiber, with four rows.](./assets/diagrams/add-up-fiber-against-the-adequate-intake-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Add up fiber against the Adequate Intake on Quarry School](https://quarry.school/courses/nutrition/fiber-whole-grains-and-the-ingredient-list/add-up-fiber-against-the-adequate-intake/)

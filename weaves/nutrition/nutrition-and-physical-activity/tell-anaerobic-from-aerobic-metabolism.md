@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Tell anaerobic from aerobic metabolism
@@ -54,6 +54,10 @@ Tell them apart by oxygen and fuel: without oxygen, in the cytosol and from gluc
 ## Watch Out
 
 Faster does not mean more. The textbook says anaerobic metabolism produces ATP at a rapid pace, but aerobic metabolism produces the majority of the ATP.
+
+## Diagrams
+
+![A table in three columns, feature, anaerobic and aerobic, with four rows.](./assets/diagrams/tell-anaerobic-from-aerobic-metabolism-picture-1.svg)
 
 ## Connections
 

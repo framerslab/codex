@@ -90,6 +90,10 @@ Using the percent itself as the factor. 3% growth multiplies by 1.03, not 0.03 o
 
 A savings account pays three percent a year, so each year the balance becomes one hundred three percent of itself: one point zero three times it. A car that loses fifteen percent a year keeps eighty-five percent: zero point eight five times. So a percent change at every step is a multiply at every step. For a town of twelve thousand growing three percent a year, the model is twelve thousand times one point zero three to the t. After ten years that is about sixteen thousand one hundred twenty-seven people.
 
+## Diagrams
+
+![A table of the inputs year and the outputs balance ($): 0 gives 100, 1 gives 110, 2 gives 121 and 3 gives 133.10.](./assets/diagrams/growth-and-decay-by-a-percent-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Growth and decay by a percent on Quarry School](https://quarry.school/courses/college-algebra/exponential-functions/growth-and-decay-by-a-percent/)

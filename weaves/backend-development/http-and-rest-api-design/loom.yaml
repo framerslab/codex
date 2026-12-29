@@ -1,0 +1,9 @@
+slug: http-and-rest-api-design
+title: HTTP semantics and REST API design
+kind: unit
+summary: Cover the HTTP wire protocol, safe and idempotent methods, status families, noun-based REST contracts,
+  cursor pagination, composable middleware validation pipelines, CORS, and token-bucket rate limiting.
+tags:
+- backend-development
+- computing
+- quarry-school

@@ -1,0 +1,14 @@
+slug: algorithm-design-paradigms
+title: Algorithm design paradigms
+kind: unit
+summary: Decide when a local greedy choice is provably optimal, explore constrained search spaces with
+  backtracking, collapse exponential recursion into dynamic programming tables bounded by distinct subproblem
+  states, and recognize intractable...
+tags:
+- computing
+- data-structures-and-algorithms
+- quarry-school
+relationships:
+- targetSlug: trees-heaps-and-graphs
+  type: follows
+  strength: 1.0

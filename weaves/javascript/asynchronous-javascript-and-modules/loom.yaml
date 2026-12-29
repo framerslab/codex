@@ -1,0 +1,14 @@
+slug: asynchronous-javascript-and-modules
+title: Asynchronous JavaScript and modules
+kind: unit
+summary: Trace the event loop, microtask queue, and Promise states, coordinate concurrent work with async/await
+  and Promise.all, fetch APIs with CORS and AbortController, organize ES modules with unit tests, and
+  add static types with TypeScript.
+tags:
+- computing
+- javascript
+- quarry-school
+relationships:
+- targetSlug: dom-and-browser-events
+  type: follows
+  strength: 1.0

@@ -24,8 +24,7 @@ relationships:
   - programming-in-python/text-work-in-small-steps/strip-surrounding-spaces
   - programming-in-python/quantities-and-text/index-and-slice-a-label
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/text-work-in-small-steps/normalize-a-typed-category
 publishing:
@@ -58,6 +57,10 @@ find gives 0 for a fragment at the very start, and 0 is a real index; only -1 me
 
 `note.replace("bed", "row")` on a line of its own changes nothing: assign the copy it returns.
 
+## Diagrams
+
+![A table of three questions about the string bed 3, bed 4. Whether bed is in it: True. Where bed first appears: index 0. Where pot appears: -1, because it does not. The pot row is marked.](./assets/diagrams/search-and-replace-a-fragment-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Search and replace a fragment on Quarry School](https://quarry.school/courses/programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment/)
@@ -66,4 +69,3 @@ find gives 0 for a fragment at the very start, and 0 is a real index; only -1 me
 - **Next in unit:** [Normalize a typed category](./normalize-a-typed-category.md)
 - **Builds on:** [Strip surrounding spaces](../../programming-in-python/text-work-in-small-steps/strip-surrounding-spaces.md) — Assigning the returned copy to keep the changed text
 - **Builds on:** [Index and slice a label](../../programming-in-python/quantities-and-text/index-and-slice-a-label.md) — Reading an index as a position in a string
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/decisions/handle-a-boundary-value
   - programming-in-python/decisions/ask-a-true-or-false-question
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/decisions/trace-a-ticket-rule
 publishing:
@@ -63,6 +62,10 @@ The slip that raises no error is `reply == "y" or "yes"`. Python reads it as `(r
 
 When `and` and `or` share a line, `and` groups more tightly. `member or total > 50 and coupon` means `member or (total > 50 and coupon)`. If you mean the other grouping, write the parentheses.
 
+## Diagrams
+
+![A truth table with one row for each pair of values of A and B. When A and B are both True, A and B is True and A or B is True. When A is True and B is False, A and B is False and A or B is True. When A is False and B is True, A and B is False and A or B is True. When both are False, A and B is False and A or B is False. The first and last rows are marked: A and B is True only in the first, and A or B is False only in the last.](./assets/diagrams/combine-two-conditions-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Combine two conditions on Quarry School](https://quarry.school/courses/programming-in-python/decisions/combine-two-conditions/)
@@ -70,4 +73,3 @@ When `and` and `or` share a line, `and` groups more tightly. `member or total > 
 - **Previous in unit:** [Handle a boundary value](./handle-a-boundary-value.md)
 - **Next in unit:** [Trace a ticket rule](./trace-a-ticket-rule.md)
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — Writing `age > 12` and `age < 18` as complete comparisons
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

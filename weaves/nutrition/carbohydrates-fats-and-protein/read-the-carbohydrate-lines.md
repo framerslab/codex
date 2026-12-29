@@ -55,6 +55,10 @@ Read Total Carbohydrate first, then the lines beneath it: Dietary Fiber, Total S
 
 Added Sugars is not a second helping of sugar. The word includes means the added grams are already counted in Total Sugars. Adding them to Total Sugars counts the same grams twice.
 
+## Diagrams
+
+![A table in three columns, label line, grams and where the grams are included, with one row for each of three label lines.](./assets/diagrams/read-the-carbohydrate-lines-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the carbohydrate lines on Quarry School](https://quarry.school/courses/nutrition/carbohydrates-fats-and-protein/read-the-carbohydrate-lines/)

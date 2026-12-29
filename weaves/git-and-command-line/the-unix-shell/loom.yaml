@@ -1,0 +1,9 @@
+slug: the-unix-shell
+title: The Unix shell
+kind: unit
+summary: Move through directories, set file permissions, control quoting and exit codes, connect commands
+  with pipes and redirection, and turn repeated filter pipelines into small shell scripts.
+tags:
+- computing
+- git-and-command-line
+- quarry-school

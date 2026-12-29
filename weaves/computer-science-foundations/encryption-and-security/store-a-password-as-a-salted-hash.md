@@ -25,14 +25,13 @@ relationships:
   - computer-science-foundations/encryption-and-security/break-a-weak-cipher
   - computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/encryption-and-security/add-a-second-factor-and-spot-an-attack
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-09'
+  lastUpdated: '2026-12-29'
 ---
 
 # Store a password as a salted hash
@@ -58,7 +57,11 @@ At sign-up a site picks a random salt and stores the salt with the hash of the p
 
 A hash is not encryption with a key: there is no key that turns a hash back into the password, and the site checks a sign-in by hashing again, not by decrypting.
 
-A password made by changing a common word, such as P@$$w0rd, follows the usual rules for length and mixed characters but is still among the first guesses, because attackers try such changes of dictionary words.
+A password made by changing a common word, such as P@$$w0rd, follows the usual rules for length and mixed characters but is still guessed quickly, because attackers try such changes of dictionary words.
+
+## Diagrams
+
+![A table of what a site stores for two users who both chose the password sunflower. Ana's salt is k3 and her stored SHA-256 hash begins a9bd1427. Ben's salt is 9w and his stored hash begins ae62d392. The hashes differ because the salts differ, and the password itself is not stored. The second row is marked.](./assets/diagrams/store-a-password-as-a-salted-hash-picture-1.svg)
 
 ## Connections
 
@@ -69,4 +72,3 @@ A password made by changing a common word, such as P@$$w0rd, follows the usual r
 - **Builds on:** [Break a weak cipher](../../computer-science-foundations/encryption-and-security/break-a-weak-cipher.md) — A brute-force attack that tries every candidate
 - **Builds on:** [Encrypt with a Caesar cipher](../../computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher.md) — Encryption with a key that decryption reverses
 - **Comes back in:** [Add a second factor and spot an attack](../../computer-science-foundations/encryption-and-security/add-a-second-factor-and-spot-an-attack.md) — Attackers finding passwords from a leaked database or by guessing common ones
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

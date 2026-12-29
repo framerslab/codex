@@ -23,14 +23,13 @@ relationships:
   - programming-in-python/organize-a-small-program/draw-repeatable-random-numbers
   - programming-in-python/functions/give-a-repeated-task-a-name
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/organize-a-small-program/trace-the-programs-entry-point
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Document a function with a docstring
@@ -58,6 +57,10 @@ A comment that starts with `#` is not a docstring, and Python skips it: a functi
 
 A summary that only repeats the function's name and parameters, such as "area(width, length)", does not say what the function is for; the tutorial asks the first line to summarize its purpose without restating the name.
 
+## Diagrams
+
+![A table of the parts of a longer docstring. The first line holds the summary. The second line is blank. The lines after it hold more detail, such as how to call the function. The first row is marked.](./assets/diagrams/document-a-function-with-a-docstring-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Document a function with a docstring on Quarry School](https://quarry.school/courses/programming-in-python/organize-a-small-program/document-a-function-with-a-docstring/)
@@ -65,4 +68,3 @@ A summary that only repeats the function's name and parameters, such as "area(wi
 - **Previous in unit:** [Draw repeatable random numbers](./draw-repeatable-random-numbers.md)
 - **Next in unit:** [Trace the program's entry point](./trace-the-programs-entry-point.md)
 - **Builds on:** [Give a repeated task a name](../../programming-in-python/functions/give-a-repeated-task-a-name.md) — Defining a function with a def line and an indented body
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

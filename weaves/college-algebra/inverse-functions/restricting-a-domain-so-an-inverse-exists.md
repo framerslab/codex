@@ -93,6 +93,10 @@ Restricting the domain and then forgetting it. Once you keep x ≥ 0 for x², th
 
 Picture a sign that says five miles from town, but not which side. You cannot work back to one spot. Now agree to use only the town and the road east of it. On that half, five miles names exactly one spot. Restricting a domain works the same way. When two inputs share an output, keep only a piece where every output comes from one input. For x squared, negative five and five both give twenty-five. Keep x at zero or more, and f inverse of twenty-five is five only. Write the restriction beside the formula every time.
 
+## Diagrams
+
+![The graph of y = x² for x from 0 to 3, with the domain and the range marked.](./assets/diagrams/restricting-a-domain-so-an-inverse-exists-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Restricting a domain so an inverse exists on Quarry School](https://quarry.school/courses/college-algebra/inverse-functions/restricting-a-domain-so-an-inverse-exists/)

@@ -25,8 +25,7 @@ relationships:
   - programming-in-python/errors-and-tests/classify-a-failure
   - programming-in-python/files-and-tables/convert-a-column-deliberately
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/errors-and-tests/write-an-expected-result-check
 publishing:
@@ -61,6 +60,10 @@ An except clause that names `Exception` catches almost every exception, includin
 
 An exception of the named type raised in any line of the try clause, or in a function those lines call, reaches the handler unless something inside has already handled it, so with many lines under `try:`, a handler like the one here, whose message says the reply is not a whole number, prints that message whichever line raised the ValueError, including a line you did not expect to fail. Keep the try clause short: the line that can fail and the few lines that need its result.
 
+## Diagrams
+
+![A table of two replies. For 21, int(reply) gives 21, and the program prints 42, then Done. For ten, int(reply) raises a ValueError, and the program prints the message Not a whole number: ten, then Done once the except clause finishes normally. The row for ten is marked.](./assets/diagrams/catch-a-specific-exception-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Catch a specific exception on Quarry School](https://quarry.school/courses/programming-in-python/errors-and-tests/catch-a-specific-exception/)
@@ -69,4 +72,3 @@ An exception of the named type raised in any line of the try clause, or in a fun
 - **Next in unit:** [Write an expected-result check](./write-an-expected-result-check.md)
 - **Builds on:** [Classify a failure](../../programming-in-python/errors-and-tests/classify-a-failure.md) — Naming the type of a runtime error from its message
 - **Builds on:** [Convert a column deliberately](../../programming-in-python/files-and-tables/convert-a-column-deliberately.md) — int() raising a ValueError on text that is not a whole number
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

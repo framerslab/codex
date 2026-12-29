@@ -1,0 +1,10 @@
+slug: linear-algebra
+title: Linear Algebra
+kind: course
+description: Vectors, linear systems, matrices, vector spaces, orthogonality, least squares, eigenvalues,
+  and singular value decomposition, built step by step.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- mathematics
+- quarry-school

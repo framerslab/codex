@@ -28,7 +28,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Sort the thirteen vitamins
@@ -53,6 +53,10 @@ A, D, E and K are the fat-soluble vitamins. Every other vitamin, vitamin C and t
 ## Watch Out
 
 Folate and biotin carry no letter in their everyday names, yet both are B vitamins: folate is B9 and biotin is B7. Both are water-soluble.
+
+## Diagrams
+
+![A table in three columns, group, vitamins and count, with one row for each of the two groups.](./assets/diagrams/sort-the-thirteen-vitamins-picture-1.svg)
 
 ## Connections
 

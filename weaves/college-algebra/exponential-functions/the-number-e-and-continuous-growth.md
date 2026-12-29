@@ -30,6 +30,8 @@ relationships:
   - college-algebra/exponential-and-logarithmic-equations/doubling-time-and-growth-equations
   - college-algebra/exponential-and-logarithmic-models/newton-s-law-of-cooling
   - college-algebra/exponential-and-logarithmic-models/logistic-growth
+  - calculus-1/derivatives-and-differentiation-rules/derivatives-of-trig-exponential-and-log-functions
+  - statistics/probability-and-random-variables/random-variables-binomial-and-poisson
 publishing:
   status: published
   license: CC-BY-4.0
@@ -89,6 +91,10 @@ Typing e as 2.7 or 2.72. 2,500 · 2.72^{0.4} ≈ 3,730.50, 94 cents too much: us
 
 Take one dollar at one hundred percent interest for a year. Paid once, you end with two dollars. Paid twice, two dollars twenty-five. Paid every day, about two seventy-one. Paying more often adds less and less, and the total closes in on one number, about two point seven one eight, called e. When interest is paid all the time, the balance is P times e to the r t. For two thousand five hundred dollars at five percent compounded continuously for eight years, that is about three thousand seven hundred twenty-nine dollars and fifty-six cents.
 
+## Diagrams
+
+![The graph of y = e^x for x from −3 to 3.](./assets/diagrams/the-number-e-and-continuous-growth-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The number e and continuous growth on Quarry School](https://quarry.school/courses/college-algebra/exponential-functions/the-number-e-and-continuous-growth/)
@@ -99,3 +105,5 @@ Take one dollar at one hundred percent interest for a year. Paid once, you end w
 - **Comes back in:** [Doubling time and growth equations](../../college-algebra/exponential-and-logarithmic-equations/doubling-time-and-growth-equations.md) — Using the continuous growth model with base e
 - **Comes back in:** [Newton's Law of Cooling](../../college-algebra/exponential-and-logarithmic-models/newton-s-law-of-cooling.md) — Modeling a quantity whose rate of change is proportional to itself with base e
 - **Comes back in:** [Logistic growth](../../college-algebra/exponential-and-logarithmic-models/logistic-growth.md) — Recognizing early logistic growth as exponential growth in base e
+- **Comes back in:** [Trig, exponential, and log derivatives](../../calculus-1/derivatives-and-differentiation-rules/derivatives-of-trig-exponential-and-log-functions.md) — Using base e so the exponential function's height and slope match identically.
+- **Comes back in:** [Random variables, binomial and Poisson](../../statistics/probability-and-random-variables/random-variables-binomial-and-poisson.md) — Using the natural base e in the Poisson probability distribution.

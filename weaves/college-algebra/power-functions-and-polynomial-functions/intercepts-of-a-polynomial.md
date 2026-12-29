@@ -91,6 +91,10 @@ Reading the number in a bracket with its sign unchanged. The factor x + 3 gives 
 
 Every point on the y-axis has input zero, so the y-intercept comes from putting in zero. For a polynomial written term by term, that is just the constant term. Every point on the x-axis has height zero, so the x-intercepts come from setting the output to zero and solving. Factor the polynomial if you can, and use the zero product property: if a product is zero, at least one of its factors is zero, so set each factor to zero and solve. If factoring fails, solve another way. Only real solutions give points on the x-axis. For two x squared minus four x minus thirty, the factors give x equals negative three and five.
 
+## Diagrams
+
+![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./assets/diagrams/intercepts-of-a-polynomial-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Intercepts of a polynomial on Quarry School](https://quarry.school/courses/college-algebra/power-functions-and-polynomial-functions/intercepts-of-a-polynomial/)

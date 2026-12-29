@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/quantities-and-text/index-and-slice-a-label
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -56,9 +55,12 @@ In these examples, `print(...)` displays the finished text and then adds a newli
 
 If you see braces in the printed line, check for the `f` before the opening quote. In this example, leaving it out makes Python print the text inside the quotes as written, braces and all. With the prefix in place, the format instruction controls the number’s appearance on the card. `length` still holds `3.5` after the program prints `3.50`.
 
+## Diagrams
+
+![In the f-string, the name field connects to Oak, the text colon and space stays where it is, and the length field with .2f connects to 3.50. A space and m finish the printed line Oak: 3.50 m.](./assets/diagrams/format-a-line-of-output-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Format a line of output on Quarry School](https://quarry.school/courses/programming-in-python/quantities-and-text/format-a-line-of-output/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/programming-in-python/quantities-and-text/format-a-line-of-output.md)
 - **Previous in unit:** [Index and slice a label](./index-and-slice-a-label.md)
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

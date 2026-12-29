@@ -13,6 +13,9 @@ subjects:
 - id: food-and-nutrition
   title: Food and nutrition
   broader: []
+- id: science
+  title: Science
+  broader: []
 entries:
 - slug: college-algebra
   home: mathematics
@@ -45,8 +48,140 @@ entries:
   subjects:
   - computing
   requires: []
+- slug: html-and-css
+  home: computing
+  subjects:
+  - computing
+  requires: []
+- slug: git-and-command-line
+  home: computing
+  subjects:
+  - computing
+  requires: []
+- slug: linux
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - git-and-command-line
 - slug: nutrition
   home: food-and-nutrition
   subjects:
   - food-and-nutrition
   requires: []
+- slug: biology
+  home: science
+  subjects:
+  - science
+  requires: []
+- slug: calculus-1
+  home: mathematics
+  subjects:
+  - mathematics
+  requires:
+  - college-algebra
+  - trigonometry
+- slug: statistics
+  home: mathematics
+  subjects:
+  - mathematics
+  requires:
+  - college-algebra
+- slug: javascript
+  home: computing
+  subjects:
+  - computing
+  requires: []
+- slug: sql
+  home: computing
+  subjects:
+  - computing
+  requires: []
+- slug: linear-algebra
+  home: mathematics
+  subjects:
+  - mathematics
+  requires:
+  - college-algebra
+  - trigonometry
+- slug: data-structures-and-algorithms
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - programming-in-python
+- slug: discrete-mathematics
+  home: mathematics
+  subjects:
+  - mathematics
+  requires:
+  - college-algebra
+  - computer-science-foundations
+- slug: cloud-and-devops
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - computer-science-foundations
+- slug: ai-engineering
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - programming-in-python
+- slug: python-for-data-science
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - programming-in-python
+- slug: computer-networking
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - computer-science-foundations
+- slug: backend-development
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - sql
+  - javascript
+  - linux
+- slug: react
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - javascript
+  - html-and-css
+- slug: machine-learning
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - statistics
+  - linear-algebra
+  - programming-in-python
+- slug: transformers-and-llms
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - machine-learning
+  - linear-algebra
+- slug: typescript
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - javascript
+- slug: deep-learning
+  home: computing
+  subjects:
+  - computing
+  requires:
+  - machine-learning
+  - linear-algebra
+  - calculus-1

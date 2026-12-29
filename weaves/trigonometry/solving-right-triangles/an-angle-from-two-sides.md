@@ -56,6 +56,10 @@ In a right triangle with acute angle θ: θ = sin^{−1}([[opposite|hypotenuse]]
 
 Pressing sin when you mean sin^{−1}. sin 0.55° ≈ 0.0096 is the sine of an angle of 0.55°; sin^{−1}(0.55) is the angle whose sine is 0.55, about 33.4°.
 
+## Diagrams
+
+![A right triangle with the angle θ, its opposite side 5, its adjacent side 12 and its hypotenuse 13, with the opposite side and hypotenuse highlighted.](./assets/diagrams/an-angle-from-two-sides-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [An angle from two sides on Quarry School](https://quarry.school/courses/trigonometry/solving-right-triangles/an-angle-from-two-sides/)

@@ -24,15 +24,14 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register
   - computer-science-foundations/memory-from-gates/find-a-value-by-its-address
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Store a bit when the clock rises
@@ -59,6 +58,10 @@ A D flip-flop does not follow D while the clock is high: in the fourth row of th
 
 Some flip-flops change on the falling edge, from high to low, instead; this unit's flip-flops change on the rising edge.
 
+## Diagrams
+
+![A table of four moments of a D flip-flop, starting with Q = 0. The clock rises with D = 1, and Q becomes 1. The clock is high and D changes to 0, and Q stays 1. The clock falls with D = 0, and Q stays 1. The clock rises with D = 0, and Q becomes 0. The fourth row is marked.](./assets/diagrams/store-a-bit-when-the-clock-rises-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Store a bit when the clock rises on Quarry School](https://quarry.school/courses/computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises/)
@@ -68,4 +71,3 @@ Some flip-flops change on the falling edge, from high to low, instead; this unit
 - **Builds on:** [Hold a bit with a latch](../../computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch.md) — A latch: gates joined so they hold one bit
 - **Comes back in:** [Group flip-flops into a register](../../computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register.md) — A D flip-flop taking its D input at a rising edge
 - **Comes back in:** [Find a value by its address](../../computer-science-foundations/memory-from-gates/find-a-value-by-its-address.md) — A flip-flop as a cell that stores one bit
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

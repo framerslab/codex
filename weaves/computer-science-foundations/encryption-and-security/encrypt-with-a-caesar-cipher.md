@@ -24,8 +24,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/algorithms-on-paper/write-an-unambiguous-instruction
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/encryption-and-security/break-a-weak-cipher
   - computer-science-foundations/encryption-and-security/share-a-key-or-publish-one
@@ -33,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-09'
+  lastUpdated: '2026-12-29'
 ---
 
 # Encrypt with a Caesar cipher
@@ -59,7 +58,11 @@ With key k, a Caesar cipher encrypts each letter as the letter k places later in
 
 Decrypting counts back, not forward: with key 3, the ciphertext letter D decrypts to A, while counting 3 on would give G.
 
-A key of 26 counts all the way round the alphabet and leaves every letter as it was, so it hides nothing. Key 13 is the one key that is its own reverse: counting 13 on twice is 26, so the same step encrypts and decrypts, as ROT13 does.
+A key of 26 counts all the way round the alphabet and leaves every letter as it was, so it hides nothing. Key 13 is its own reverse: counting 13 on twice is 26, so the same step encrypts and decrypts, as ROT13 does.
+
+## Diagrams
+
+![A table of four plaintext letters and their ciphertext letters with key 3. C becomes F, A becomes D, T becomes W, and Y becomes B, because counting 3 on from Y runs past Z and goes back to A. The fourth row is marked.](./assets/diagrams/encrypt-with-a-caesar-cipher-picture-1.svg)
 
 ## Connections
 
@@ -70,4 +73,3 @@ A key of 26 counts all the way round the alphabet and leaves every letter as it 
 - **Comes back in:** [Break a weak cipher](../../computer-science-foundations/encryption-and-security/break-a-weak-cipher.md) — Decrypting a Caesar cipher with a given key
 - **Comes back in:** [Share a key or publish one](../../computer-science-foundations/encryption-and-security/share-a-key-or-publish-one.md) — A key that encrypts and decrypts a message
 - **Comes back in:** [Store a password as a salted hash](../../computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash.md) — Encryption with a key that decryption reverses
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/decisions/choose-a-branch
   - programming-in-python/decisions/combine-two-conditions
@@ -68,6 +67,10 @@ A quieter slip is comparing text with a number. `"6" == 6` is `False`, and Pytho
 
 The two-character operators have one spelling each. Write `>=`, `<=` and `!=` with the `=` second. `=>` and `=<` are not Python operators. A file that holds one stops with a SyntaxError before its first line runs.
 
+## Diagrams
+
+![A table of four comparisons and their answers. 7 > 5 gives True. 7 < 5 gives False. 7 == 7 gives True. 7 != 7 gives False. The two rows that give True are marked.](./assets/diagrams/ask-a-true-or-false-question-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Ask a true-or-false question on Quarry School](https://quarry.school/courses/programming-in-python/decisions/ask-a-true-or-false-question/)
@@ -81,4 +84,3 @@ The two-character operators have one spelling each. Write `>=`, `<=` and `!=` wi
 - **Comes back in:** [Build a class on another](../../programming-in-python/define-your-own-objects/build-a-class-on-another.md) — A question Python works out gives back one of the two Boolean values, `True` or `False`
 - **Comes back in:** [Keep clear of the keywords](../../programming-in-python/readable-code/keep-clear-of-the-keywords.md) — True and False are the Boolean values
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — == compares two values and gives True or False
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

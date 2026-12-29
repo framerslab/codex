@@ -56,6 +56,10 @@ The reciprocal function is f(x) = [[1|x]]. Its domain and its range are both (�
 
 The most common mistake is running the two behaviors together: thinking a small input gives a small output, or writing "as x → 0, f(x) → 0". It is the reverse. Inputs near 0 give outputs far from 0, and inputs far from 0 give outputs near 0. Before you write any arrow statement, plug in one test number, such as 0.01 or 1000, and look at both the size and the sign of the answer.
 
+## Diagrams
+
+![The graph of y = 1/x for x from −5 to 5, with the asymptotes marked.](./assets/diagrams/the-reciprocal-function-and-arrow-notation-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The reciprocal function and arrow notation on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/the-reciprocal-function-and-arrow-notation/)

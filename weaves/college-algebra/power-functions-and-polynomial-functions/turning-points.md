@@ -86,6 +86,10 @@ Reading 'at most' as 'exactly'. A degree 3 polynomial need not have 2 turning po
 
 A turning point is where a graph changes direction: from rising to falling at a peak, or from falling to rising at a valley. Read the whole graph from left to right and count the changes; turns outside the picture are easy to miss. A nonconstant polynomial of degree n can turn at most n minus one times. So a graph with three turns needs a degree of at least four. From the bound alone, never say exactly, only at most or at least, except that a straight line of degree one has exactly zero turns.
 
+## Diagrams
+
+![The graph of y = x² for x from −3 to 3.](./assets/diagrams/turning-points-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Turning points on Quarry School](https://quarry.school/courses/college-algebra/power-functions-and-polynomial-functions/turning-points/)

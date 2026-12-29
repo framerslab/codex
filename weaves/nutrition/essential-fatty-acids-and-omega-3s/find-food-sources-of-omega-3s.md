@@ -56,6 +56,10 @@ Place a food in one of the office's four kinds: seafood, nuts and seeds, plant o
 
 The office's list is not only fish. It names nuts and seeds, plant oils and fortified foods beside fish and other seafood.
 
+## Diagrams
+
+![A table in two columns, kind of food and examples, with four rows.](./assets/diagrams/find-food-sources-of-omega-3s-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Find food sources of omega-3s on Quarry School](https://quarry.school/courses/nutrition/essential-fatty-acids-and-omega-3s/find-food-sources-of-omega-3s/)

@@ -1,0 +1,10 @@
+slug: proof-techniques-and-induction
+title: Proof techniques and induction
+kind: unit
+summary: 'Checking ten examples can spot a pattern, yet only a proof establishes truth for infinitely
+  many cases. This unit builds the core proof toolkit of discrete mathematics: direct proofs, case analysis,
+  counterexamples, contrapositive and...'
+tags:
+- discrete-mathematics
+- mathematics
+- quarry-school

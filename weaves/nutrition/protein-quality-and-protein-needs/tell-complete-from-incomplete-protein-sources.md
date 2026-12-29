@@ -55,6 +55,10 @@ Ask whether the food holds all nine essential amino acids: if it does, it is a c
 
 Not every plant food is incomplete, and not every animal food is complete. The textbook names soy and quinoa as complete plant sources and gelatin as an incomplete animal one.
 
+## Diagrams
+
+![A table in two columns, food and kind of source, with four rows.](./assets/diagrams/tell-complete-from-incomplete-protein-sources-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell complete from incomplete protein sources on Quarry School](https://quarry.school/courses/nutrition/protein-quality-and-protein-needs/tell-complete-from-incomplete-protein-sources/)

@@ -61,6 +61,10 @@ An argument that instead starts from the claim and does the same thing to both o
 
 The most common mistake is treating the claim like an equation to solve by moving a term across its equals sign, as in turning sec²t − tan²t = 1 into sec²t = 1 + tan²t. That starts from the claim before it is proved, so it shows only where the claim leads, and it is a proof only if every step can be run backwards. Copy one side alone, write = and the next form of that same side, and keep going until it reads exactly as the other side.
 
+## Diagrams
+
+![A function machine: (csc t − sin t)·tan t goes in, the rule is only identities you already know and fraction rules, one step at a time, and cos t comes out.](./assets/diagrams/proving-an-identity-by-working-on-one-side-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Proving an identity by working on one side on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-identities/proving-an-identity-by-working-on-one-side/)

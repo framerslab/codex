@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plot graph-layout pw-460" viewBox="0 16 460 244" role="img" aria-label="The graph of y = 3·2^x for x from −3 to 4."><style>:root { --bg: #FFFFFF; --panel: #F5F6F3; --ink: #141512; --dim: #474842; --accent: #164B35; --wash: #DCEFE0; --line: #DCE0DA; --edge: #646962; --grid: #E3E6E0; --ui: "Quarry Signs", "Hanken Grotesk", sans-serif; --rulebg: var(--panel); --curve: var(--accent); --gold: var(--dim); --mid: var(--ink); }
+svg { background: var(--panel); }
+svg .c2 {
+  stroke-dasharray: 7 4;
+}
+svg .dom {
+  stroke: var(--accent);
+  stroke-width: 8;
+  stroke-opacity: 0.35;
+  stroke-linecap: round;
+}
+svg .rng {
+  stroke: var(--gold);
+  stroke-width: 8;
+  stroke-opacity: 0.5;
+  stroke-linecap: round;
+}
+svg .lbdom {
+  font: 600 11.5px var(--ui);
+  fill: var(--accent);
+}
+svg .lbrng {
+  font: 600 11.5px var(--ui);
+  fill: var(--gold);
+}
+svg .ax {
+  stroke: var(--dim);
+  stroke-width: 1.3;
+}
+svg .grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+}
+svg .asym {
+  stroke: var(--mid);
+  stroke-width: 1.2;
+  stroke-dasharray: 5 4;
+}
+svg .c1 {
+  stroke: var(--curve);
+  stroke-width: 2.4;
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+svg .c2 {
+  stroke: var(--mid);
+  stroke-width: 2.2;
+  fill: none;
+}
+svg .c3 {
+  stroke: var(--dim);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-dasharray: 4 4;
+}
+svg .hl {
+  stroke: var(--gold);
+  stroke-width: 1.4;
+  stroke-dasharray: 6 4;
+}
+svg .tk {
+  font: 11px var(--ui);
+  fill: var(--dim);
+}
+svg .lb {
+  font: 600 12px var(--ui);
+  fill: var(--ink);
+}
+svg .lbd {
+  font: 12px var(--ui);
+  fill: var(--dim);
+}
+svg .lba {
+  font: 600 12.5px var(--ui);
+  fill: var(--accent);
+}
+svg .lbw {
+  font: 600 12.5px var(--ui);
+  fill: var(--mid);
+}
+svg .pt {
+  fill: var(--mid);
+}
+svg .dotc {
+  fill: var(--curve);
+  stroke: var(--curve);
+  stroke-width: 2;
+}
+svg .doto {
+  fill: var(--panel);
+  stroke: var(--curve);
+  stroke-width: 2;
+}
+svg .arc {
+  stroke: var(--gold);
+  stroke-width: 2;
+  fill: none;
+}
+svg .ah {
+  fill: var(--gold);
+}
+svg .wd {
+  fill: var(--rulebg);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+svg .wdo {
+  fill: var(--accent);
+  fill-opacity: 0.28;
+  stroke: var(--accent);
+  stroke-width: 1.2;
+}
+svg .wdx {
+  fill: var(--mid);
+  fill-opacity: 0.3;
+  stroke: var(--mid);
+  stroke-width: 1.2;
+}
+svg .dim {
+  stroke: var(--dim);
+  stroke-width: 1.2;
+  fill: none;
+  stroke-dasharray: 3 3;
+}
+svg .vx {
+  fill: var(--ink);
+}
+svg .lbs {
+  font: 600 10.5px var(--ui);
+  fill: var(--ink);
+}
+svg .lbsa {
+  font: 600 10.5px var(--ui);
+  fill: var(--accent);
+}
+svg .lbsw {
+  font: 600 10.5px var(--ui);
+  fill: var(--mid);
+}
+svg .lbsd {
+  font: 10.5px var(--ui);
+  fill: var(--dim);
+}
+svg .lbsg {
+  font: 600 10.5px var(--ui);
+  fill: var(--gold);
+}
+svg .sh {
+  fill: var(--rulebg);
+  stroke: var(--accent);
+  stroke-width: 1.6;
+}
+svg .ln {
+  stroke: var(--ink);
+  stroke-width: 1.8;
+  fill: none;
+}
+svg .lna {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+  fill: none;
+}
+svg .lna.on {
+  stroke-width: 3.2;
+}
+svg .lnw {
+  stroke: var(--mid);
+  stroke-width: 2.2;
+  fill: none;
+}
+svg .ftc {
+  fill: var(--panel);
+  stroke: var(--line);
+  stroke-width: 1.2;
+}
+svg .fte, svg .fts {
+  fill: var(--wash);
+  stroke: none;
+}
+svg .ftb {
+  stroke: var(--edge);
+  stroke-width: 1;
+}
+svg .fta {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+}
+svg .ftah {
+  fill: var(--accent);
+}
+svg .ftw {
+  stroke: var(--gold);
+  stroke-width: 2.2;
+}
+svg .ftwh {
+  fill: var(--gold);
+}
+svg .ftdot {
+  fill: var(--accent);
+}
+svg .ftdotw {
+  fill: var(--gold);
+}
+svg .mir {
+  stroke: var(--dim);
+  stroke-dasharray: 4 4;
+  stroke-width: 1.2;
+}
+svg .nlseg {
+  stroke: var(--accent);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+svg .nlhead {
+  fill: var(--accent);
+}
+svg .nlc {
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+svg .nlo {
+  fill: var(--bg);
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+svg .nst0 {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+svg .nst1, svg .nst2, svg .nst3, svg .nst4 {
+  fill: color-mix(in srgb, var(--accent) 7%, transparent);
+  stroke: var(--accent);
+  stroke-width: 1.3;
+}
+svg .nsti {
+  fill: color-mix(in srgb, var(--gold) 12%, transparent);
+  stroke: var(--gold);
+  stroke-width: 1.3;
+}
+svg .tk, svg .lbdom, svg .lbrng {
+  font-size: 12px;
+}</style><line class="grid" x1="48.0" y1="48" x2="48.0" y2="212"/><line class="grid" x1="100.0" y1="48" x2="100.0" y2="212"/><line class="grid" x1="152.0" y1="48" x2="152.0" y2="212"/><line class="grid" x1="256.0" y1="48" x2="256.0" y2="212"/><line class="grid" x1="308.0" y1="48" x2="308.0" y2="212"/><line class="grid" x1="360.0" y1="48" x2="360.0" y2="212"/><line class="grid" x1="412.0" y1="48" x2="412.0" y2="212"/><line class="grid" x1="48" y1="187.7" x2="412" y2="187.7"/><line class="grid" x1="48" y1="151.3" x2="412" y2="151.3"/><line class="grid" x1="48" y1="114.8" x2="412" y2="114.8"/><line class="grid" x1="48" y1="78.4" x2="412" y2="78.4"/><line class="hl" x1="48" y1="205.9" x2="412" y2="205.9"/><line class="ax" x1="48" y1="205.9" x2="412" y2="205.9"/><line class="ax" x1="204.0" y1="48" x2="204.0" y2="212"/><path class="c1" d="M48.0,203.6 L48.6,203.6 L49.2,203.6 L49.8,203.6 L50.4,203.6 L51.0,203.6 L51.6,203.5 L52.2,203.5 L52.9,203.5 L53.5,203.5 L54.1,203.5 L54.7,203.4 L55.3,203.4 L55.9,203.4 L56.5,203.4 L57.1,203.4 L57.7,203.3 L58.3,203.3 L58.9,203.3 L59.5,203.3 L60.1,203.2 L60.7,203.2 L61.3,203.2 L62.0,203.2 L62.6,203.2 L63.2,203.1 L63.8,203.1 L64.4,203.1 L65.0,203.1 L65.6,203.0 L66.2,203.0 L66.8,203.0 L67.4,203.0 L68.0,203.0 L68.6,202.9 L69.2,202.9 L69.8,202.9 L70.4,202.9 L71.1,202.8 L71.7,202.8 L72.3,202.8 L72.9,202.8 L73.5,202.7 L74.1,202.7 L74.7,202.7 L75.3,202.6 L75.9,202.6 L76.5,202.6 L77.1,202.6 L77.7,202.5 L78.3,202.5 L78.9,202.5 L79.5,202.5 L80.2,202.4 L80.8,202.4 L81.4,202.4 L82.0,202.3 L82.6,202.3 L83.2,202.3 L83.8,202.3 L84.4,202.2 L85.0,202.2 L85.6,202.2 L86.2,202.1 L86.8,202.1 L87.4,202.1 L88.0,202.0 L88.6,202.0 L89.3,202.0 L89.9,201.9 L90.5,201.9 L91.1,201.9 L91.7,201.8 L92.3,201.8 L92.9,201.8 L93.5,201.7 L94.1,201.7 L94.7,201.7 L95.3,201.6 L95.9,201.6 L96.5,201.6 L97.1,201.5 L97.7,201.5 L98.4,201.5 L99.0,201.4 L99.6,201.4 L100.2,201.4 L100.8,201.3 L101.4,201.3 L102.0,201.2 L102.6,201.2 L103.2,201.2 L103.8,201.1 L104.4,201.1 L105.0,201.1 L105.6,201.0 L106.2,201.0 L106.8,200.9 L107.5,200.9 L108.1,200.9 L108.7,200.8 L109.3,200.8 L109.9,200.7 L110.5,200.7 L111.1,200.6 L111.7,200.6 L112.3,200.6 L112.9,200.5 L113.5,200.5 L114.1,200.4 L114.7,200.4 L115.3,200.3 L115.9,200.3 L116.6,200.2 L117.2,200.2 L117.8,200.2 L118.4,200.1 L119.0,200.1 L119.6,200.0 L120.2,200.0 L120.8,199.9 L121.4,199.9 L122.0,199.8 L122.6,199.8 L123.2,199.7 L123.8,199.7 L124.4,199.6 L125.0,199.6 L125.7,199.5 L126.3,199.5 L126.9,199.4 L127.5,199.4 L128.1,199.3 L128.7,199.2 L129.3,199.2 L129.9,199.1 L130.5,199.1 L131.1,199.0 L131.7,199.0 L132.3,198.9 L132.9,198.9 L133.5,198.8 L134.1,198.7 L134.8,198.7 L135.4,198.6 L136.0,198.6 L136.6,198.5 L137.2,198.4 L137.8,198.4 L138.4,198.3 L139.0,198.3 L139.6,198.2 L140.2,198.1 L140.8,198.1 L141.4,198.0 L142.0,197.9 L142.6,197.9 L143.2,197.8 L143.9,197.8 L144.5,197.7 L145.1,197.6 L145.7,197.6 L146.3,197.5 L146.9,197.4 L147.5,197.3 L148.1,197.3 L148.7,197.2 L149.3,197.1 L149.9,197.1 L150.5,197.0 L151.1,196.9 L151.7,196.8 L152.3,196.8 L153.0,196.7 L153.6,196.6 L154.2,196.5 L154.8,196.5 L155.4,196.4 L156.0,196.3 L156.6,196.2 L157.2,196.2 L157.8,196.1 L158.4,196.0 L159.0,195.9 L159.6,195.8 L160.2,195.8 L160.8,195.7 L161.4,195.6 L162.1,195.5 L162.7,195.4 L163.3,195.3 L163.9,195.3 L164.5,195.2 L165.1,195.1 L165.7,195.0 L166.3,194.9 L166.9,194.8 L167.5,194.7 L168.1,194.6 L168.7,194.5 L169.3,194.4 L169.9,194.4 L170.5,194.3 L171.2,194.2 L171.8,194.1 L172.4,194.0 L173.0,193.9 L173.6,193.8 L174.2,193.7 L174.8,193.6 L175.4,193.5 L176.0,193.4 L176.6,193.3 L177.2,193.2 L177.8,193.1 L178.4,193.0 L179.0,192.9 L179.6,192.8 L180.3,192.6 L180.9,192.5 L181.5,192.4 L182.1,192.3 L182.7,192.2 L183.3,192.1 L183.9,192.0 L184.5,191.9 L185.1,191.8 L185.7,191.6 L186.3,191.5 L186.9,191.4 L187.5,191.3 L188.1,191.2 L188.7,191.1 L189.4,190.9 L190.0,190.8 L190.6,190.7 L191.2,190.6 L191.8,190.4 L192.4,190.3 L193.0,190.2 L193.6,190.1 L194.2,189.9 L194.8,189.8 L195.4,189.7 L196.0,189.5 L196.6,189.4 L197.2,189.3 L197.8,189.1 L198.5,189.0 L199.1,188.9 L199.7,188.7 L200.3,188.6 L200.9,188.4 L201.5,188.3 L202.1,188.2 L202.7,188.0 L203.3,187.9 L203.9,187.7 L204.5,187.6 L205.1,187.4 L205.7,187.3 L206.3,187.1 L206.9,187.0 L207.6,186.8 L208.2,186.7 L208.8,186.5 L209.4,186.4 L210.0,186.2 L210.6,186.0 L211.2,185.9 L211.8,185.7 L212.4,185.5 L213.0,185.4 L213.6,185.2 L214.2,185.0 L214.8,184.9 L215.4,184.7 L216.0,184.5 L216.7,184.4 L217.3,184.2 L217.9,184.0 L218.5,183.8 L219.1,183.6 L219.7,183.5 L220.3,183.3 L220.9,183.1 L221.5,182.9 L222.1,182.7 L222.7,182.5 L223.3,182.3 L223.9,182.2 L224.5,182.0 L225.1,181.8 L225.8,181.6 L226.4,181.4 L227.0,181.2 L227.6,181.0 L228.2,180.8 L228.8,180.6 L229.4,180.4 L230.0,180.2 L230.6,179.9 L231.2,179.7 L231.8,179.5 L232.4,179.3 L233.0,179.1 L233.6,178.9 L234.2,178.7 L234.9,178.4 L235.5,178.2 L236.1,178.0 L236.7,177.8 L237.3,177.5 L237.9,177.3 L238.5,177.1 L239.1,176.8 L239.7,176.6 L240.3,176.4 L240.9,176.1 L241.5,175.9 L242.1,175.6 L242.7,175.4 L243.3,175.1 L244.0,174.9 L244.6,174.6 L245.2,174.4 L245.8,174.1 L246.4,173.9 L247.0,173.6 L247.6,173.3 L248.2,173.1 L248.8,172.8 L249.4,172.5 L250.0,172.3 L250.6,172.0 L251.2,171.7 L251.8,171.4 L252.4,171.2 L253.1,170.9 L253.7,170.6 L254.3,170.3 L254.9,170.0 L255.5,169.7 L256.1,169.4 L256.7,169.1 L257.3,168.8 L257.9,168.5 L258.5,168.2 L259.1,167.9 L259.7,167.6 L260.3,167.3 L260.9,167.0 L261.5,166.7 L262.2,166.4 L262.8,166.0 L263.4,165.7 L264.0,165.4 L264.6,165.1 L265.2,164.7 L265.8,164.4 L266.4,164.1 L267.0,163.7 L267.6,163.4 L268.2,163.0 L268.8,162.7 L269.4,162.3 L270.0,162.0 L270.6,161.6 L271.3,161.3 L271.9,160.9 L272.5,160.5 L273.1,160.2 L273.7,159.8 L274.3,159.4 L274.9,159.0 L275.5,158.7 L276.1,158.3 L276.7,157.9 L277.3,157.5 L277.9,157.1 L278.5,156.7 L279.1,156.3 L279.7,155.9 L280.4,155.5 L281.0,155.1 L281.6,154.7 L282.2,154.3 L282.8,153.8 L283.4,153.4 L284.0,153.0 L284.6,152.6 L285.2,152.1 L285.8,151.7 L286.4,151.3 L287.0,150.8 L287.6,150.4 L288.2,149.9 L288.8,149.5 L289.5,149.0 L290.1,148.5 L290.7,148.1 L291.3,147.6 L291.9,147.1 L292.5,146.7 L293.1,146.2 L293.7,145.7 L294.3,145.2 L294.9,144.7 L295.5,144.2 L296.1,143.7 L296.7,143.2 L297.3,142.7 L297.9,142.2 L298.6,141.7 L299.2,141.1 L299.8,140.6 L300.4,140.1 L301.0,139.5 L301.6,139.0 L302.2,138.5 L302.8,137.9 L303.4,137.4 L304.0,136.8 L304.6,136.2 L305.2,135.7 L305.8,135.1 L306.4,134.5 L307.0,134.0 L307.7,133.4 L308.3,132.8 L308.9,132.2 L309.5,131.6 L310.1,131.0 L310.7,130.4 L311.3,129.8 L311.9,129.1 L312.5,128.5 L313.1,127.9 L313.7,127.3 L314.3,126.6 L314.9,126.0 L315.5,125.3 L316.1,124.7 L316.8,124.0 L317.4,123.4 L318.0,122.7 L318.6,122.0 L319.2,121.3 L319.8,120.6 L320.4,119.9 L321.0,119.2 L321.6,118.5 L322.2,117.8 L322.8,117.1 L323.4,116.4 L324.0,115.7 L324.6,114.9 L325.2,114.2 L325.9,113.5 L326.5,112.7 L327.1,111.9 L327.7,111.2 L328.3,110.4 L328.9,109.6 L329.5,108.9 L330.1,108.1 L330.7,107.3 L331.3,106.5 L331.9,105.7 L332.5,104.9 L333.1,104.0 L333.7,103.2 L334.3,102.4 L335.0,101.5 L335.6,100.7 L336.2,99.8 L336.8,99.0 L337.4,98.1 L338.0,97.2 L338.6,96.3 L339.2,95.4 L339.8,94.5 L340.4,93.6 L341.0,92.7 L341.6,91.8 L342.2,90.9 L342.8,90.0 L343.4,89.0 L344.1,88.1 L344.7,87.1 L345.3,86.1 L345.9,85.2 L346.5,84.2 L347.1,83.2 L347.7,82.2 L348.3,81.2 L348.9,80.2 L349.5,79.2 L350.1,78.1 L350.7,77.1 L351.3,76.1 L351.9,75.0 L352.5,73.9 L353.2,72.9 L353.8,71.8 L354.4,70.7 L355.0,69.6 L355.6,68.5 L356.2,67.4 L356.8,66.2 L357.4,65.1 L358.0,64.0 L358.6,62.8 L359.2,61.7 L359.8,60.5 L360.4,59.3 L361.0,58.1 L361.6,56.9 L362.3,55.7 L362.9,54.5 L363.5,53.3 L364.1,52.0 L364.7,50.8 L365.3,49.5 L365.9,48.2"/><circle class="pt" cx="204.0" cy="187.7" r="3.6"/><text class="lb" x="190.0" y="172.7" text-anchor="end">(0, 3)</text><circle class="pt" cx="256.0" cy="169.5" r="3.6"/><text class="lb" x="270.0" y="195.5">(1, 6)</text><circle class="pt" cx="308.0" cy="133.0" r="3.6"/><text class="lb" x="294.0" y="118.0" text-anchor="end">(2, 12)</text><circle class="pt" cx="360.0" cy="60.1" r="3.6"/><text class="lb" x="374.0" y="45.1">(3, 24)</text><text class="tk" x="48.0" y="237.0" text-anchor="middle">−3</text><text class="tk" x="100.0" y="237.0" text-anchor="middle">−2</text><text class="tk" x="152.0" y="237.0" text-anchor="middle">−1</text><text class="tk" x="256.0" y="237.0" text-anchor="middle">1</text><text class="tk" x="308.0" y="237.0" text-anchor="middle">2</text><text class="tk" x="360.0" y="237.0" text-anchor="middle">3</text><text class="tk" x="412.0" y="237.0" text-anchor="middle">4</text><text class="tk" x="38.0" y="192.7" text-anchor="end">3</text><text class="tk" x="38.0" y="156.3" text-anchor="end">9</text><text class="tk" x="38.0" y="119.8" text-anchor="end">15</text><text class="tk" x="38.0" y="83.4" text-anchor="end">21</text></svg>

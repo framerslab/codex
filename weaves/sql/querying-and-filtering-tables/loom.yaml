@@ -1,0 +1,10 @@
+slug: querying-and-filtering-tables
+title: Querying and filtering tables
+kind: unit
+summary: Read rows from relational tables with SELECT and WHERE, evaluate three-valued NULL logic, follow
+  SQL's logical clause evaluation order, and transform values with string, date, casting, and NULL-handling
+  functions.
+tags:
+- computing
+- quarry-school
+- sql

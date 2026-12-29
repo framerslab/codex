@@ -1,0 +1,14 @@
+slug: state-events-and-forms
+title: State, events, and forms
+kind: unit
+summary: Handle synthetic browser events, trace useState snapshots across render and commit, update objects
+  and arrays immutably with updater functions, validate controlled and uncontrolled forms, and lift shared
+  state up.
+tags:
+- computing
+- quarry-school
+- react
+relationships:
+- targetSlug: components-jsx-and-rendering
+  type: follows
+  strength: 1.0

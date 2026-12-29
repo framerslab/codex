@@ -25,8 +25,7 @@ relationships:
   - programming-in-python/repeated-work/choose-the-bounds-of-range
   - programming-in-python/decisions/ask-a-true-or-false-question
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/repeated-work/keep-a-running-total
 publishing:
@@ -61,6 +60,10 @@ Leave out the line that changes the name, and the condition never becomes false.
 
 The other slip is the edge of the condition. `seconds > 0` stops before 0 is displayed, and `seconds >= 0` displays 0 as well. Trace the last two tests to see which values get a pass.
 
+## Diagrams
+
+![A table of the four tests of a countdown loop. When seconds is 3, 2 and 1 the condition seconds > 0 is True, and the body runs. When seconds is 0 the condition is False, and the loop ends. These are the tests of the countdown worked example. The last row is marked.](./assets/diagrams/trace-a-while-loop-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a while loop on Quarry School](https://quarry.school/courses/programming-in-python/repeated-work/trace-a-while-loop/)
@@ -68,4 +71,3 @@ The other slip is the edge of the condition. `seconds > 0` stops before 0 is dis
 - **Previous in unit:** [Choose the bounds of range](./choose-the-bounds-of-range.md)
 - **Next in unit:** [Keep a running total](./keep-a-running-total.md)
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — Testing a true-or-false condition before each pass
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

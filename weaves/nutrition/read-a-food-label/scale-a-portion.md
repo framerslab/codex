@@ -56,6 +56,10 @@ In these fictional examples, multiply the nutrient amount for one serving by tha
 
 Dividing 60 g of food by 120 mg of sodium mixes the food amount with the nutrient amount. Use the two food amounts, 60 g and 40 g, to find the multiplier. Bring in the 120 mg of sodium when you multiply.
 
+## Diagrams
+
+![A wrapper lists 120 mg sodium for one 40 g piece. A plate holds one whole bar and half a bar. A brace groups them as 60 g of food and 180 mg sodium.](./assets/diagrams/scale-a-portion-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Scale a label amount to a portion on Quarry School](https://quarry.school/courses/nutrition/read-a-food-label/scale-a-portion/)

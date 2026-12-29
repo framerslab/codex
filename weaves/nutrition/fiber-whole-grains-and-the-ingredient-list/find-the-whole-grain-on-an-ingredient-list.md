@@ -55,6 +55,10 @@ Look at the first ingredient, or the second after water: the Guidelines say the 
 
 Wheat flour is not whole wheat. The textbook's bread test asks for whole wheat as the first ingredient, not wheat flour.
 
+## Diagrams
+
+![A table in two columns, kind of food and grams of whole grains, with two rows.](./assets/diagrams/find-the-whole-grain-on-an-ingredient-list-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Find the whole grain on an ingredient list on Quarry School](https://quarry.school/courses/nutrition/fiber-whole-grains-and-the-ingredient-list/find-the-whole-grain-on-an-ingredient-list/)

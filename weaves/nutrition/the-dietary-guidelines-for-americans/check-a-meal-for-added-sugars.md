@@ -55,6 +55,10 @@ For a made-up meal, add the grams of added sugars in its foods and compare the t
 
 A name without the word sugar can still be an added sugar. Honey, molasses and fruit juice concentrate are on the edition’s list.
 
+## Diagrams
+
+![A table in two columns, item and whether it counts as added sugar, with four rows.](./assets/diagrams/check-a-meal-for-added-sugars-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Check a meal for added sugars on Quarry School](https://quarry.school/courses/nutrition/the-dietary-guidelines-for-americans/check-a-meal-for-added-sugars/)

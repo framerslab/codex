@@ -57,6 +57,10 @@ Use long division for a quadratic divisor. Stop when all terms are down and the 
 
 Wrong: subtract only two terms of a three-term product. Right: change all three signs, then add.
 
+## Diagrams
+
+![The linear remainder 2x + 10 completes the dividend.](./assets/diagrams/dividing-by-a-divisor-of-degree-two-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Dividing by a divisor of degree two on Quarry School](https://quarry.school/courses/college-algebra/dividing-polynomials/dividing-by-a-divisor-of-degree-two/)

@@ -25,14 +25,15 @@ relationships:
   - programming-in-python/organize-a-small-program/import-a-standard-module
   - programming-in-python/repeated-work/choose-the-bounds-of-range
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/organize-a-small-program/document-a-function-with-a-docstring
+  - ai-engineering/models-and-prompting/how-llms-tokenize-and-generate
+  - machine-learning/ml-workflow-and-linear-models/problem-framing-and-data-splits
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Draw repeatable random numbers
@@ -60,6 +61,10 @@ A shuffled deck deals the same hand twice when it is stacked the same way before
 
 Setting the same seed at the start of every pass of a loop makes every pass start the sequence over, so with seed 5 each pass draws the same first number. Seed once, before the draws.
 
+## Diagrams
+
+![A table of three calls from the random module. randint of 1 and 6 can give any whole number from 1 to 6, both ends included. randint of 0 and 1 gives 0 or 1. choice of a list of crops gives one of its items. The first row is marked.](./assets/diagrams/draw-repeatable-random-numbers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Draw repeatable random numbers on Quarry School](https://quarry.school/courses/programming-in-python/organize-a-small-program/draw-repeatable-random-numbers/)
@@ -68,4 +73,5 @@ Setting the same seed at the start of every pass of a loop makes every pass star
 - **Next in unit:** [Document a function with a docstring](./document-a-function-with-a-docstring.md)
 - **Builds on:** [Import a standard module](../../programming-in-python/organize-a-small-program/import-a-standard-module.md) — Importing a standard module and calling its functions by the module's name
 - **Builds on:** [Choose the bounds of range](../../programming-in-python/repeated-work/choose-the-bounds-of-range.md) — range() stopping before its end value
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Tokenization, context, and sampling](../../ai-engineering/models-and-prompting/how-llms-tokenize-and-generate.md) — Passing a random seed makes sampled tokens more stable from run to run, as seeding a random generator makes its draws repeat.
+- **Comes back in:** [Framing tasks and data splits](../../machine-learning/ml-workflow-and-linear-models/problem-framing-and-data-splits.md) — Setting a fixed random seed makes train, validation, and test splits reproducible across runs.

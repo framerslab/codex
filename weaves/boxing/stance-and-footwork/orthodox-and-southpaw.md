@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-29'
 ---
 
 # Orthodox and southpaw
@@ -48,14 +48,24 @@ England Boxing's handbook gives the orthodox stance a left lead hand and the sou
 ## Key Steps
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Name the lead hand of each stance: the left for orthodox, the right for southpaw.
-3. For a right-handed boxer, name the left hand as the lead and the right hand as the rear, as Boxing Canada's manual does.
-4. Name the southpaw's front foot: the right foot.
-5. Name the southpaw's punching hands: the right hand for the jab, the left hand, the rear hand, for power punches.
+2. Stand at a mirror in the orthodox stance, with the left foot forward, the left hand leading and the right hand as the rear hand.
+3. Change to the southpaw stance, with the right foot forward, the right hand leading and the left hand as the rear hand.
+4. In the southpaw stance, throw a slow jab into the air with the right hand, then a slow straight punch with the left, the rear hand.
+5. Take short steps to the left and check in the mirror that your feet do not come together, the error England Boxing's handbook names for a southpaw moving left.
 
 ## Watch Out
 
 A common slip is to swap the hands for a southpaw but keep the orthodox footwork directions, while England Boxing's handbook names its footwork errors for the two stances in mirror image. To put it right, turn each direction around, so the error an orthodox boxer makes when moving right becomes the error a southpaw makes when moving left. A second slip is to call the southpaw's left hand the lead hand, while Boxing Canada's manual makes the left the southpaw's rear hand, the hand for power punches.
+
+## Diagrams
+
+![A boxer seen from the side in the orthodox stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./assets/diagrams/orthodox-and-southpaw-picture-1.svg)
+
+![A boxer seen from the side in the southpaw stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./assets/diagrams/orthodox-and-southpaw-picture-2.svg)
+
+![Orthodox stance seen from above, with the opponent at the top.](./assets/diagrams/orthodox-and-southpaw-picture-3.svg)
+
+![Southpaw stance seen from above, with the opponent at the top.](./assets/diagrams/orthodox-and-southpaw-picture-4.svg)
 
 ## Connections
 

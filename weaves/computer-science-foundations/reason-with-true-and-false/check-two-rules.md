@@ -24,15 +24,14 @@ relationships:
   - computer-science-foundations/reason-with-true-and-false/fill-an-or-table
   - computer-science-foundations/reason-with-true-and-false/negate-a-condition
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample
   - computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-26'
+  lastUpdated: '2026-12-29'
 ---
 
 # Check two rules against every input pair
@@ -49,7 +48,7 @@ Compare the two final rule answers on the same row. If every row matches, the ru
 
 ## Key Steps
 
-1. Write the four input pairs in order. Leave the result and comparison cells blank.
+1. Write the four input pairs in order: `false/false`, `false/true`, `true/false`, `true/true`. The slash separates the two values. Leave the result and comparison cells blank.
 2. In the first row, find `A OR B`. Flip that result and record it under `NOT (A OR B)`.
 3. In the same row, flip `A` to get `NOT A` and flip `B` to get `NOT B`. Use `OR` on those two values to fill `(NOT A) OR (NOT B)`.
 4. Compare the answers under `NOT (A OR B)` and `(NOT A) OR (NOT B)`. Mark the row `match` or `mismatch`.
@@ -58,6 +57,10 @@ Compare the two final rule answers on the same row. If every row matches, the ru
 ## Watch Out
 
 Two matches can look like proof that the rules are equivalent. If you check only `false/false` and `true/true`, you miss the mixed rows, where one input is `true` and the other is `false`. Each mixed row makes the rules disagree.
+
+## Diagrams
+
+![For false/false, both rules give true. For false/true and true/false, Rule 1 gives false and Rule 2 gives true. Those two rows are marked. For true/true, both rules give false.](./assets/diagrams/check-two-rules-picture-1.svg)
 
 ## Connections
 
@@ -68,4 +71,3 @@ Two matches can look like proof that the rules are equivalent. If you check only
 - **Builds on:** [Negate a condition](../../computer-science-foundations/reason-with-true-and-false/negate-a-condition.md) — Negating the observation that a door has a parcel
 - **Comes back in:** [Check a procedure against a counterexample](../../computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample.md) — Using a disagreeing input as a counterexample to a general claim
 - **Comes back in:** [Trace a circuit of two gates](../../computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates.md) — Using one input pair as a counterexample to show that two rules differ
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-29'
 ---
 
 # The side step off the front foot, and the pivots
@@ -50,7 +50,7 @@ Boxing Canada's 2016 club coach manual side-steps by bringing the front foot qui
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand in your stance facing a mirror, on a clear, dry floor with room on your rear-foot side, and move slowly.
-3. Draw your front foot quickly back toward your rear foot.
+3. Draw your front foot back toward your rear foot.
 4. Step off toward your rear-foot side, letting your weight move onto that foot.
 5. Pivot back into your normal stance, now outside the line of the pictured opponent's jab.
 

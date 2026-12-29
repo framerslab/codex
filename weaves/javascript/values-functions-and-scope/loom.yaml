@@ -1,0 +1,9 @@
+slug: values-functions-and-scope
+title: Values, functions, and scope
+kind: unit
+summary: Bind primitive values with const and let, trace control flow and text formatting, pass callbacks
+  to higher-order functions, and follow lexical scope, closures, and recursion.
+tags:
+- computing
+- javascript
+- quarry-school

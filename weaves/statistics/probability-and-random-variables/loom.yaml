@@ -1,0 +1,14 @@
+slug: probability-and-random-variables
+title: Probability and random variables
+kind: unit
+summary: Probability is the mathematics of long-run chance. This unit starts with sample spaces, the Law
+  of Large Numbers, addition rules, and independence so you can combine events without double-counting.
+  Next you narrow the sample space using...
+tags:
+- mathematics
+- quarry-school
+- statistics
+relationships:
+- targetSlug: exploring-data-and-study-design
+  type: follows
+  strength: 1.0

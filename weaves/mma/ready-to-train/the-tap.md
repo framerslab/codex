@@ -27,6 +27,7 @@ relationships:
   references: []
   seeAlso:
   - mma/first-class/saying-no-and-stopping
+  - mma/the-ground/submissions
 publishing:
   status: published
   license: CC-BY-4.0
@@ -63,3 +64,4 @@ The trap is for the one holding to wait for a second tap, or for a tap after a s
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/mma/ready-to-train/the-tap.md)
 - **Previous in unit:** [Kit, space and mats](./kit-space-and-mats.md)
 - **Comes back in:** [Saying no, setting the pace, and stopping](../../mma/first-class/saying-no-and-stopping.md) — Using a tap to communicate that a partner should stop
+- **Comes back in:** [Chokes, joint locks and the tap](../../mma/the-ground/submissions.md) — Releasing immediately at any physical, spoken, or strained tap

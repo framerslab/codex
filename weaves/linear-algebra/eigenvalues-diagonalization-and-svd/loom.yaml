@@ -1,0 +1,10 @@
+slug: eigenvalues-diagonalization-and-svd
+title: Eigenvalues, diagonalization, and SVD
+kind: unit
+summary: When a matrix acts on vectors, many transformations rotate or shear directions while special
+  nonzero vectors called eigenvectors stay on their own line, stretching, shrinking, reversing, or collapsing
+  to zero by a scalar eigenvalue. This...
+tags:
+- linear-algebra
+- mathematics
+- quarry-school

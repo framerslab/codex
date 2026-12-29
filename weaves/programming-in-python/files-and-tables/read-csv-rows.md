@@ -26,15 +26,14 @@ relationships:
   - programming-in-python/text-work-in-small-steps/split-a-short-line
   - programming-in-python/repeated-work/read-a-for-loop
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/files-and-tables/convert-a-column-deliberately
   - programming-in-python/files-and-tables/write-a-summary-csv
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-02'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read CSV rows
@@ -63,6 +62,10 @@ Forgetting to take the header makes the loop treat `variety` and `packets` as da
 
 Cutting a line at every comma by hand breaks a quoted field such as `"basil, sweet"` in two. Let the reader split it.
 
+## Diagrams
+
+![A table of three lines of a CSV file and the two fields of the row csv.reader gives for each. The header line variety,packets gives the strings variety and packets. The line kale,3 gives the strings kale and 3. The line basil,12 gives the strings basil and 12. The kale row is marked.](./assets/diagrams/read-csv-rows-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read CSV rows on Quarry School](https://quarry.school/courses/programming-in-python/files-and-tables/read-csv-rows/)
@@ -74,4 +77,3 @@ Cutting a line at every comma by hand breaks a quoted field such as `"basil, swe
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — Looping over the rows one at a time
 - **Comes back in:** [Convert a column deliberately](../../programming-in-python/files-and-tables/convert-a-column-deliberately.md) — Every field a CSV reader gives is a string
 - **Comes back in:** [Write a summary CSV](../../programming-in-python/files-and-tables/write-a-summary-csv.md) — Reading the written rows back with csv.reader
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

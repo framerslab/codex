@@ -3,11 +3,9 @@ id: 57313181-79eb-534f-908f-6f451965ec24
 slug: name-what-changes-in-childhood-and-adolescence
 title: Name what changes in childhood and adolescence
 summary: The Dietary Guidelines for Americans, 2025–2030 call **adolescence**, ages 11 to 18, a rapid
-  growth period with increased needs for energy, protein, calcium and iron, especially for girls due to
-  menstruation.
+  growth period, with a need for more energy, protein, calcium and iron.
 extractiveSummary: The Dietary Guidelines for Americans, 2025–2030 call **adolescence**, ages 11 to 18,
-  a rapid growth period with increased needs for energy, protein, calcium and iron, especially for girls
-  due to menstruation.
+  a rapid growth period, with a need for more energy, protein, calcium and iron.
 version: 1.0.0
 contentType: lesson
 taxonomy:
@@ -32,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name what changes in childhood and adolescence
@@ -41,7 +39,7 @@ publishing:
 
 ## Overview
 
-The Dietary Guidelines for Americans, 2025–2030 call **adolescence**, ages 11 to 18, a rapid growth period with increased needs for energy, protein, calcium and iron, especially for girls due to menstruation. For middle childhood, ages 5 to 10, they say no amount of added sugars is recommended.
+The Dietary Guidelines for Americans, 2025–2030 call **adolescence**, ages 11 to 18, a rapid growth period, with a need for more energy, protein, calcium and iron. Straight after iron they add “especially for girls due to menstruation,” in the Guidelines’ words. For middle childhood, ages 5 to 10, they say no amount of added sugars is recommended.
 
 ## Core Rule
 
@@ -55,7 +53,11 @@ Name the stage, then what the 2025–2030 Guidelines say for it: no added sugars
 
 ## Watch Out
 
-The rise in adolescence is not the same for everyone. The 2025–2030 Guidelines say the increased needs apply especially to girls, and give menstruation as the reason.
+A common slip is to take the Guidelines’ words on girls as said of protein or calcium. They stand straight after iron, the last of the four needs on the list. For energy, the 2020–2025 edition gives adolescent females, ages 14 through 18, a need of about 1,800 to 2,400 calories a day, and males about 2,000 to 3,200.
+
+## Diagrams
+
+![A table in two columns, stage and need, with four rows.](./assets/diagrams/name-what-changes-in-childhood-and-adolescence-picture-1.svg)
 
 ## Connections
 

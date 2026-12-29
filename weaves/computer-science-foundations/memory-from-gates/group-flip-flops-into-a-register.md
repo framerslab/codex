@@ -22,14 +22,13 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/memory-from-gates/find-a-value-by-its-address
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Group flip-flops into a register
@@ -57,6 +56,10 @@ A register does not take a new value bit by bit as its inputs change: between ed
 
 A register is not the computer's main memory: a processor has only a small amount of register storage, and data comes into registers from the larger main memory.
 
+## Diagrams
+
+![A table of the four flip-flops of a 4-bit register at a rising edge of the clock. Bit 3 takes 1, bit 2 takes 0, bit 1 takes 1, and bit 0 takes 1, so the register holds 1011, which is 11. All four rows are marked.](./assets/diagrams/group-flip-flops-into-a-register-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Group flip-flops into a register on Quarry School](https://quarry.school/courses/computer-science-foundations/memory-from-gates/group-flip-flops-into-a-register/)
@@ -64,4 +67,3 @@ A register is not the computer's main memory: a processor has only a small amoun
 - **Previous in unit:** [Store a bit when the clock rises](./store-a-bit-when-the-clock-rises.md)
 - **Next in unit:** [Find a value by its address](./find-a-value-by-its-address.md)
 - **Builds on:** [Store a bit when the clock rises](../../computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises.md) — A D flip-flop taking its D input at a rising edge
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

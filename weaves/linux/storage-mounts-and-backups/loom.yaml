@@ -1,0 +1,14 @@
+slug: storage-mounts-and-backups
+title: Storage, mounts, and backups
+kind: unit
+summary: Inspect block devices, partitions, filesystems, and LVM layers, attach storage with mount and
+  /etc/fstab, diagnose full blocks and exhausted inodes with df and du, and archive or synchronize files
+  with tar and rsync.
+tags:
+- computing
+- linux
+- quarry-school
+relationships:
+- targetSlug: users-permissions-and-access
+  type: follows
+  strength: 1.0

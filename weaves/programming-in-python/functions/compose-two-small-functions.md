@@ -24,8 +24,7 @@ relationships:
   - programming-in-python/functions/return-a-result
   - programming-in-python/quantities-and-text/choose-an-arithmetic-operator
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -59,6 +58,10 @@ A function that prints where it should return breaks the chain. If `subtotal` di
 
 The other slip is one long function that does every job. Split it where one value is finished and the next job begins, so that each job can be called and tested by its own name.
 
+## Diagrams
+
+![A table of three calls and what each gives back. subtotal(4, 3) gives back 12. with_fee(12) gives back 15. receipt(4, 3) gives back the text Total: 15 coins. The row for receipt is marked.](./assets/diagrams/compose-two-small-functions-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compose two small functions on Quarry School](https://quarry.school/courses/programming-in-python/functions/compose-two-small-functions/)
@@ -66,4 +69,3 @@ The other slip is one long function that does every job. Split it where one valu
 - **Previous in unit:** [Trace a local name](./trace-a-local-name.md)
 - **Builds on:** [Return a result](../../programming-in-python/functions/return-a-result.md) — Taking one function's returned value as another call's argument
 - **Builds on:** [Choose an arithmetic operator](../../programming-in-python/quantities-and-text/choose-an-arithmetic-operator.md) — Multiplying unit price by quantity
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

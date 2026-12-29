@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs
   - computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time
@@ -30,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Translate one line into instructions
@@ -58,6 +57,10 @@ The cell numbers come from the name table, not from the order of the names: in `
 
 STORE goes to the name on the left of `=`, which is written first but stored last: the line is carried out right side first.
 
+## Diagrams
+
+![A table of the three parts of the line c = a + b and the instruction each becomes. Take a becomes LOAD 14. Add b becomes ADD 15. Put the result in c becomes STORE 13. The second row is marked.](./assets/diagrams/translate-one-line-into-instructions-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Translate one line into instructions on Quarry School](https://quarry.school/courses/computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions/)
@@ -66,4 +69,3 @@ STORE goes to the name on the left of `=`, which is written first but stored las
 - **Comes back in:** [Compile a program before it runs](../../computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs.md) — Translating each line into LOAD, ADD or SUB, and STORE
 - **Comes back in:** [Interpret a program one line at a time](../../computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time.md) — Looking up each name's cell in the name table
 - **Comes back in:** [Translate one line for two machines](../../computer-science-foundations/from-source-code-to-machine-code/translate-one-line-for-two-machines.md) — Translating a line into instructions with names replaced by cells
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

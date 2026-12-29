@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/functions/pass-an-argument
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/functions/trace-a-local-name
   - programming-in-python/functions/compose-two-small-functions
@@ -64,6 +63,10 @@ Printing inside a function is not returning. A function whose body prints its re
 
 The opposite slip is to return a value and drop it. A line that holds only `total_price(4, 3)` runs the function, and in a file that is run it displays nothing. Python writes out the value of such a line only when the line is typed in the Shell and the value is not `None`.
 
+## Diagrams
+
+![A table of two calls. The call show_double(5) displays 10 and gives back None. The call give_double(5) displays nothing and gives back 10. The row for give_double is marked.](./assets/diagrams/return-a-result-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Return a result on Quarry School](https://quarry.school/courses/programming-in-python/functions/return-a-result/)
@@ -77,4 +80,3 @@ The opposite slip is to return a value and drop it. A line that holds only `tota
 - **Comes back in:** [Override a method](../../programming-in-python/define-your-own-objects/override-a-method.md) — Using the value a call returns in an expression
 - **Comes back in:** [Name things the PEP 8 way](../../programming-in-python/readable-code/name-things-the-pep-8-way.md) — A function returning a value to its caller
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — A function returning a value to its caller
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

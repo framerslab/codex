@@ -36,7 +36,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # Stance and guard
@@ -62,6 +62,28 @@ Stand with your feet about as far apart as your shoulders or a few inches more, 
 ## Watch Out
 
 A common fault is a stance that is too wide: the balance gets worse and moving gets harder. The usual weight mistake is a lead foot that carries too much. Share the weight about evenly instead, or give the rear leg the larger share in a 55 to 45 split. Lowering the chin a little does not mean pushing it hard into your chest. Do not lock the chin into a stiff hold that brings on neck pain or a headache.
+
+## Diagrams
+
+![Orthodox stance seen from above, with the opponent at the top.](./assets/diagrams/stance-and-guard-picture-1.svg)
+
+![Southpaw stance seen from above, with the opponent at the top.](./assets/diagrams/stance-and-guard-picture-2.svg)
+
+![Orthodox stance seen from the side: the left foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./assets/diagrams/stance-and-guard-picture-3.svg)
+
+![Southpaw stance seen from the side: the right foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./assets/diagrams/stance-and-guard-picture-4.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./assets/diagrams/stance-and-guard-picture-5.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./assets/diagrams/stance-and-guard-picture-6.svg)
+
+![A boxer seen from the side in the orthodox stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./assets/diagrams/stance-and-guard-picture-7.svg)
+
+![A boxer seen from the side in the southpaw stance, with four labels: the lead hand and the lead foot in front, the rear hand and the rear foot behind.](./assets/diagrams/stance-and-guard-picture-8.svg)
+
+![The palm side of a fist, with a cross: the fingers are closed over the thumb, whose end is hidden under them.](./assets/diagrams/stance-and-guard-picture-9.svg)
+
+![A fist seen from the front with two knuckles marked, the two nearest the thumb: these two land.](./assets/diagrams/stance-and-guard-picture-10.svg)
 
 ## Connections
 

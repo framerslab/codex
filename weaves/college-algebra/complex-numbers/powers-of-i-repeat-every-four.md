@@ -87,6 +87,10 @@ Use the remainder, not the quotient; and remainder 0 gives 1, never 0.
 
 The powers of i repeat every four. i to the first is i. i squared is negative one. i cubed is negative i. i to the fourth is one. Then the list starts over. So for a whole-number power of i, divide the exponent by four and keep only the remainder. For i to the forty-seventh, forty-seven divided by four is eleven, remainder three. Ignore the eleven. The answer is i cubed, which is negative i. Remainder one gives i, two gives negative one, three gives negative i, and zero gives one. A remainder of zero means the answer is one, never zero.
 
+## Diagrams
+
+![A table of the inputs n and the outputs iⁿ: 1 gives i, 2 gives −1, 3 gives −i, 4 gives 1, 5 gives i, 6 gives −1, 7 gives −i and 8 gives 1.](./assets/diagrams/powers-of-i-repeat-every-four-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Powers of i repeat every four on Quarry School](https://quarry.school/courses/college-algebra/complex-numbers/powers-of-i-repeat-every-four/)

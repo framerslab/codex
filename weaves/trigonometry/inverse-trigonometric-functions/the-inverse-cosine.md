@@ -62,6 +62,10 @@ Domain of arccos: [−1, 1]. Range of arccos: [0, π].
 
 Answering a negative input with a negative angle, the way the inverse sine does: arccos(−[[1|2]]) = −[[π|3]] is wrong. The inverse cosine never answers below 0. A negative input puts the point left of the vertical axis on the top half, so the answer is past [[π|2]], up to π: here [[2π|3]]. Catch the slip by taking the cosine of what you wrote: cos(−[[π|3]]) = +[[1|2]], the wrong sign.
 
+## Diagrams
+
+![An angle of 180°, turned counterclockwise from the positive x axis.](./assets/diagrams/the-inverse-cosine-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The inverse cosine on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/the-inverse-cosine/)

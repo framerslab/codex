@@ -1,0 +1,10 @@
+slug: matrices-inverses-and-determinants
+title: Matrices, inverses, and determinants
+kind: unit
+summary: 'Matrices do far more than store coefficients of equations: they multiply to compose linear operations,
+  factor into triangular pieces as PA = LU (or A = LU when no row swaps are needed) for fast repeated
+  solves, and for square matrices...'
+tags:
+- linear-algebra
+- mathematics
+- quarry-school

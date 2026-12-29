@@ -54,6 +54,10 @@ Match the household's reports to a range: none means high, one or two indication
 
 Marginal is not insecure. A household with marginal food security had problems or anxiety at times, but USDA still counts it as food secure.
 
+## Diagrams
+
+![A table in two columns, range and group, with four rows.](./assets/diagrams/name-the-four-ranges-of-food-security-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the four ranges of food security on Quarry School](https://quarry.school/courses/nutrition/food-security-and-food-assistance/name-the-four-ranges-of-food-security/)

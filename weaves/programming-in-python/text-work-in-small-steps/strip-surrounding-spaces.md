@@ -22,8 +22,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/text-work-in-small-steps/split-a-short-line
   - programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment
@@ -58,6 +57,10 @@ In a program file, calling `name.strip()` on a line of its own changes nothing: 
 
 `strip()` leaves the spaces between words: `' red kale '.strip()` is `'red kale'`, with both inner spaces.
 
+## Diagrams
+
+![A table of three typed values. Two spaces, kale, two spaces becomes kale. A space, red kale, a space becomes red kale, with the space between the words kept. kale with no spaces stays kale. The first row is marked.](./assets/diagrams/strip-surrounding-spaces-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Strip surrounding spaces on Quarry School](https://quarry.school/courses/programming-in-python/text-work-in-small-steps/strip-surrounding-spaces/)
@@ -66,4 +69,3 @@ In a program file, calling `name.strip()` on a line of its own changes nothing: 
 - **Comes back in:** [Split a short line](../../programming-in-python/text-work-in-small-steps/split-a-short-line.md) — Stripping the spaces left around a piece
 - **Comes back in:** [Search and replace a fragment](../../programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment.md) — Assigning the returned copy to keep the changed text
 - **Comes back in:** [Normalize a typed category](../../programming-in-python/text-work-in-small-steps/normalize-a-typed-category.md) — Stripping the spaces at both ends of typed text
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

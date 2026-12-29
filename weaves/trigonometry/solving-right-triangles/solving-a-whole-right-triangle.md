@@ -57,6 +57,10 @@ In a right triangle with acute angles A and B and hypotenuse c: A + B = 90°, a�
 
 Using a rounded angle to find a side. Finding A ≈ 32.0° and then using 32.0° in a ratio adds rounding error; use the unrounded value, or use the given sides directly.
 
+## Diagrams
+
+![A right triangle with the angle θ, its opposite side 9.39, its adjacent side 17.66 and its hypotenuse 20, with the opposite side, adjacent side and hypotenuse highlighted.](./assets/diagrams/solving-a-whole-right-triangle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Solving a whole right triangle on Quarry School](https://quarry.school/courses/trigonometry/solving-right-triangles/solving-a-whole-right-triangle/)

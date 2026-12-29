@@ -55,6 +55,10 @@ A sequence with a_{1} ≠ 0 is geometric when a_{n} = r · a_{n−1} at every po
 
 Testing for a geometric sequence by subtracting. For 3, 6, 12, 24 the differences are 3, 6 and 12, which are not constant, yet the list is geometric because each ratio is 2. When no term is 0, dividing consecutive terms is the test for a common ratio; subtracting them is the test for a common difference.
 
+## Diagrams
+
+![A table of the inputs n and the outputs a_(n): 1 gives 3, 2 gives 6, 3 gives 12, 4 gives 24 and 5 gives 48.](./assets/diagrams/geometric-sequences-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Geometric sequences on Quarry School](https://quarry.school/courses/college-algebra/sequences/geometric-sequences/)

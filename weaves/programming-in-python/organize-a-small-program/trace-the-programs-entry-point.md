@@ -25,13 +25,12 @@ relationships:
   - programming-in-python/decisions/choose-a-branch
   - programming-in-python/organize-a-small-program/import-a-standard-module
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Trace the program's entry point
@@ -59,6 +58,10 @@ Removing the test together with its call means main's body never runs, though th
 
 The test compares with the string `"__main__"`, two underscores on each side: in the file you run, `__name__ == "main"` is False.
 
+## Diagrams
+
+![A table of two places. In the file you run, __name__ is the string __main__. In the imported math module, __name__ is math. The first row is marked.](./assets/diagrams/trace-the-programs-entry-point-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace the program's entry point on Quarry School](https://quarry.school/courses/programming-in-python/organize-a-small-program/trace-the-programs-entry-point/)
@@ -67,4 +70,3 @@ The test compares with the string `"__main__"`, two underscores on each side: in
 - **Builds on:** [Give a repeated task a name](../../programming-in-python/functions/give-a-repeated-task-a-name.md) — A def line defines a function without running its body; a call runs it
 - **Builds on:** [Choose a branch](../../programming-in-python/decisions/choose-a-branch.md) — An if test that runs its block only when the condition is true
 - **Builds on:** [Import a standard module](../../programming-in-python/organize-a-small-program/import-a-standard-module.md) — Writing the import lines at the top of a file
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

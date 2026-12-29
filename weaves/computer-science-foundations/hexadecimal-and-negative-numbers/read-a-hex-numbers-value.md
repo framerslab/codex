@@ -22,14 +22,13 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/hexadecimal-and-negative-numbers/write-four-bits-as-one-hex-digit
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read a hex number's value
@@ -57,6 +56,10 @@ Hex 10 is not ten: it is one 16 and no 1s, so 16.
 
 A letter digit is worth its own value times its place, not its place in the alphabet: the E in 1EB is worth 14 times 16, not 5.
 
+## Diagrams
+
+![A table of the places of the hex number 2F. In the 16s place the digit 2 is worth 32. In the 1s place the digit F is worth 15. The total, 32 plus 15, is 47. The last row is marked.](./assets/diagrams/read-a-hex-numbers-value-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a hex number's value on Quarry School](https://quarry.school/courses/computer-science-foundations/hexadecimal-and-negative-numbers/read-a-hex-numbers-value/)
@@ -64,4 +67,3 @@ A letter digit is worth its own value times its place, not its place in the alph
 - **Previous in unit:** [Write four bits as one hex digit](./write-four-bits-as-one-hex-digit.md)
 - **Next in unit:** [Write a negative number in two's complement](./write-a-negative-number-in-twos-complement.md)
 - **Builds on:** [Write four bits as one hex digit](../../computer-science-foundations/hexadecimal-and-negative-numbers/write-four-bits-as-one-hex-digit.md) — Hex digits worth 0 to 15
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

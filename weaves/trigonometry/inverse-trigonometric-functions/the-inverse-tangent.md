@@ -59,6 +59,12 @@ Domain: all real numbers, (−∞, ∞). Range: (−[[π|2]], [[π|2]]), with bo
 
 Answering with an angle outside the range. Tangent repeats every half turn, so −1 is the tangent of [[3π|4]], of [[7π|4]] and of −[[π|4]], and it is tempting to write the first one that comes to mind. Only the principal value, −[[π|4]], lies strictly between −[[π|2]] and [[π|2]], so arctan(−1) = −[[π|4]]. Before you write any inverse tangent, check that it is between −90° and 90°, with neither end allowed.
 
+## Diagrams
+
+![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-inverse-tangent-picture-1.svg)
+
+![The unit circle with the point π/4 at 45° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-inverse-tangent-picture-2.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The inverse tangent on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/the-inverse-tangent/)

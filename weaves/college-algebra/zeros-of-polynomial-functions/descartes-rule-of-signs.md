@@ -58,6 +58,10 @@ publishing:
 
 Wrong: call the sign-change count exact. Right: list that count, then 2 less, then 4 less, stopping at 0 or 1.
 
+## Diagrams
+
+![A number line with the intervals (−∞, 0) and (0, ∞) marked, and a tick at −1, 2 and 3.](./assets/diagrams/descartes-rule-of-signs-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Descartes' Rule of Signs on Quarry School](https://quarry.school/courses/college-algebra/zeros-of-polynomial-functions/descartes-rule-of-signs/)

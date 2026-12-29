@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read a food record
@@ -55,6 +55,10 @@ Read a food record as the primer describes it: every food and drink, recorded as
 ## Watch Out
 
 Keeping a record can change what a person eats. The primer calls this reactivity: people change their behavior because they know it is being measured, for example by eating single foods rather than combination foods to make recording simpler.
+
+## Diagrams
+
+![A table in two columns, detail and entry, with four rows.](./assets/diagrams/read-a-food-record-picture-1.svg)
 
 ## Connections
 

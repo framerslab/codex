@@ -58,6 +58,12 @@ Two functions f and g are inverses of each other exactly when g(f(x)) = x for ev
 
 Checking one order only, or dropping the domain. With f(x) = x² on all real numbers and g(x) = √{x}, the order f(g(x)) = (√{x})² = x works, yet g(f(−3)) = √{9} = 3, not −3. Always work both orders, write √{x²} as |x|, and write the domain beside each result.
 
+## Diagrams
+
+![The graph of y = x² + 3 for x from 0 to 8, solid, beside y = √(x − 3), dashed.](./assets/diagrams/a-function-and-its-inverse-undo-each-other-picture-1.svg)
+
+![The graph of y = x² + 3 for x from 0 to 8, solid, beside y = √(x − 3), dashed.](./assets/diagrams/a-function-and-its-inverse-undo-each-other-picture-2.svg)
+
 ## Connections
 
 - **Interactive lesson:** [A function and its inverse undo each other on Quarry School](https://quarry.school/courses/college-algebra/inverses-and-radical-functions/a-function-and-its-inverse-undo-each-other/)

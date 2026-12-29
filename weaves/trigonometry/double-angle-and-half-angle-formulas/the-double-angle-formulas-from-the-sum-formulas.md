@@ -61,6 +61,10 @@ For every angle t whose tangent exists, with tan t ≠ 1 and tan t ≠ −1: tan
 
 Reading sin 2t as 2 sin t. The 2 sits inside the sine, on the angle, so it doubles the turn, not the answer, and doubling the turn does not double the height: sin 30° = [[1|2]], but sin 60° = [[√{3}|2]] ≈ 0.87 (rounded), not 1. To avoid it, say "sine of two t" out loud and reach for 2 sin t cos t, which needs the cosine too. The same goes for cos 2t and tan 2t.
 
+## Diagrams
+
+![An angle of 90° split into 45° and 45°.](./assets/diagrams/the-double-angle-formulas-from-the-sum-formulas-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The double-angle formulas from the sum formulas on Quarry School](https://quarry.school/courses/trigonometry/double-angle-and-half-angle-formulas/the-double-angle-formulas-from-the-sum-formulas/)

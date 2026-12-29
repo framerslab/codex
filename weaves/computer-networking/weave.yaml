@@ -1,0 +1,10 @@
+slug: computer-networking
+title: Computer Networking
+kind: course
+description: Follow data from HTTP and DNS down through TCP, IP routing, Ethernet, Wi-Fi, and TLS, working
+  through CIDR math, congestion curves, and packet traces.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

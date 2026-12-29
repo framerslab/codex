@@ -1,0 +1,13 @@
+slug: schema-design-and-data-modification
+title: Schema design and data modification
+kind: unit
+summary: Define tables with keys and integrity constraints, normalize flat spreadsheets into 1NF through
+  3NF schemas modeled with ERDs, and insert, update, upsert, and delete rows with preview checks and RETURNING.
+tags:
+- computing
+- quarry-school
+- sql
+relationships:
+- targetSlug: aggregation-and-joins
+  type: follows
+  strength: 1.0

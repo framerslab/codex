@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # Blocking straight punches

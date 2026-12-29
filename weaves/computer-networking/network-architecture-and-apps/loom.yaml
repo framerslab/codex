@@ -1,0 +1,9 @@
+slug: network-architecture-and-apps
+title: Network architecture and applications
+kind: unit
+summary: Trace how packet switching shares links through layered encapsulation, compute end-to-end delay
+  and bandwidth-delay product, and follow HTTP requests, DNS lookups, and sockets between hosts.
+tags:
+- computer-networking
+- computing
+- quarry-school

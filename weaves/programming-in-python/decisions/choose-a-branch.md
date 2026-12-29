@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/decisions/ask-a-true-or-false-question
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/decisions/handle-a-boundary-value
   - programming-in-python/organize-a-small-program/trace-the-programs-entry-point
@@ -63,6 +62,10 @@ A missing colon is caught before the program starts. `if weight > 23` with no co
 
 Keep to four spaces for each level, and do not mix tabs with spaces. Start every statement of one block at the same depth. The blocks of statements nested inside it are indented further. A line whose depth fits no block stops the program with an IndentationError.
 
+## Diagrams
+
+![A table for the bag program with a column for the run where weight is 30 and a column for the run where weight is 18. On the if line the condition is True when weight is 30 and False when weight is 18. The if block runs in the first run and is skipped in the second. The else block is skipped in the first run and runs in the second. The last line runs in both.](./assets/diagrams/choose-a-branch-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Choose a branch on Quarry School](https://quarry.school/courses/programming-in-python/decisions/choose-a-branch/)
@@ -72,4 +75,3 @@ Keep to four spaces for each level, and do not mix tabs with spaces. Start every
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — Evaluating `weight > 23` as `True` or `False`
 - **Comes back in:** [Handle a boundary value](../../programming-in-python/decisions/handle-a-boundary-value.md) — Using `else` for the price when the earlier conditions are false
 - **Comes back in:** [Trace the program's entry point](../../programming-in-python/organize-a-small-program/trace-the-programs-entry-point.md) — An if test that runs its block only when the condition is true
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

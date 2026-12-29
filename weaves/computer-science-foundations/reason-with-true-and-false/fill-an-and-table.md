@@ -22,15 +22,15 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/reason-with-true-and-false/fill-an-or-table
   - computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table
+  - discrete-mathematics/propositional-and-predicate-logic/propositional-logic-and-truth-tables
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-26'
+  lastUpdated: '2026-12-29'
 ---
 
 # Fill an AND table
@@ -56,6 +56,10 @@ A AND B gives `true` only when A and B are both `true`. If either input is `fals
 
 Suppose a visitor has a receipt and gives a name that differs from the tag. Only A gets a tick. That row gives `false`, so the piece stays at the desk.
 
+## Diagrams
+
+![Receipt and Name list the pairs false/false, false/true, true/false and true/true. AND gives false, false, false and true, in that order. The last row is marked.](./assets/diagrams/fill-an-and-table-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Fill an AND table on Quarry School](https://quarry.school/courses/computer-science-foundations/reason-with-true-and-false/fill-an-and-table/)
@@ -64,4 +68,4 @@ Suppose a visitor has a receipt and gives a name that differs from the tag. Only
 - **Next in unit:** [Fill an OR table](./fill-an-or-table.md)
 - **Builds on:** [Read a two-state predicate](../../computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate.md) — Evaluating conditions as true or false for particular inputs
 - **Comes back in:** [Read a gate's truth table](../../computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table.md) — AND of two true-or-false values, true only when both are true
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Propositional logic and truth tables](../../discrete-mathematics/propositional-and-predicate-logic/propositional-logic-and-truth-tables.md) — Building truth tables systematically for compound conjunctions, disjunctions, and implications

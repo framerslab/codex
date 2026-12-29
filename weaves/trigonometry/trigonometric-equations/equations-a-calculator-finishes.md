@@ -61,6 +61,10 @@ To find each solution on one turn [0, 2π) of sin t = c, cos t = c or tan t = c 
 
 Stopping at the calculator's answer. The inverse key shows one angle, but sin t = 0.4 has two on one turn. After every key press, ask which other quadrant shares the sign, and find the second angle with π − α, 2π − α or α + π.
 
+## Diagrams
+
+![The graph of y = sin x for x from 0 to 2π.](./assets/diagrams/equations-a-calculator-finishes-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Equations a calculator finishes on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/equations-a-calculator-finishes/)

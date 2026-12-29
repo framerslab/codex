@@ -1,0 +1,10 @@
+slug: data-structures-and-algorithms
+title: Data Structures and Algorithms
+kind: course
+description: Analyze time and space growth, implement linear structures, hash tables, trees, heaps and
+  graphs in Python, and solve problems with sorting, greedy search and dynamic programming.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

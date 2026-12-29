@@ -58,6 +58,10 @@ To place a nutrient from a label, find its class. Fat on a label belongs to the 
 
 A class that supplies no calories is still a class of nutrients. Water has no calories, and the textbook counts it as a nutrient the body requires in large amounts. Count six classes, with three that supply calories.
 
+## Diagrams
+
+![A table of the six classes of nutrients in two columns. Under Supply calories: carbohydrates, lipids (fats) and proteins. Under No calories: water, vitamins and minerals.](./assets/diagrams/name-the-six-classes-of-nutrients-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the six classes of nutrients on Quarry School](https://quarry.school/courses/nutrition/calories-and-nutrient-classes/name-the-six-classes-of-nutrients/)

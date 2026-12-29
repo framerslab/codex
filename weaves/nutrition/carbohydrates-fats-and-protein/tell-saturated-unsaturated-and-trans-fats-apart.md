@@ -57,6 +57,10 @@ Count the double bonds in the chain. A chain with none is saturated. A chain wit
 
 Solid or liquid is only a tendency: the textbook names palm oil, a tropical oil, as highly saturated. Count the double bonds, not the look of the oil.
 
+## Diagrams
+
+![A table in two columns, fatty acid and double bonds, with one row for each of three kinds of fatty acid.](./assets/diagrams/tell-saturated-unsaturated-and-trans-fats-apart-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell saturated, unsaturated and trans fats apart on Quarry School](https://quarry.school/courses/nutrition/carbohydrates-fats-and-protein/tell-saturated-unsaturated-and-trans-fats-apart/)

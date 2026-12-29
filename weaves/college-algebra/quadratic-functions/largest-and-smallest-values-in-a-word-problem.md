@@ -56,6 +56,10 @@ For f(x) = ax² + bx + c, the vertex is at x = [[−b|2a]]. If a < 0, the parabo
 
 Wrong: report only the vertex input. Right: give the requested dimensions or price and the largest or smallest amount, with units.
 
+## Diagrams
+
+![The graph of y = −2(x − 12)² + 288 for x from 0 to 24, with the vertex marked.](./assets/diagrams/largest-and-smallest-values-in-a-word-problem-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Largest and smallest values in a word problem on Quarry School](https://quarry.school/courses/college-algebra/quadratic-functions/largest-and-smallest-values-in-a-word-problem/)

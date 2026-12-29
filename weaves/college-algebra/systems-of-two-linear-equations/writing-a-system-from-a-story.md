@@ -59,6 +59,10 @@ To solve a story problem with two unknowns: name the unknowns with their units, 
 
 Mixing units. In the coin problem, 0.10d + 0.25q = 7 counts dollars; writing 10d + 25q = 7 mixes cents with dollars. Write both sides in the same unit: 10d + 25q = 700 cents works too.
 
+## Diagrams
+
+![The graph of y = 15x + 1200 for x from 0 to 100, solid, beside y = 35x, dashed.](./assets/diagrams/writing-a-system-from-a-story-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Writing a system from a story on Quarry School](https://quarry.school/courses/college-algebra/systems-of-two-linear-equations/writing-a-system-from-a-story/)

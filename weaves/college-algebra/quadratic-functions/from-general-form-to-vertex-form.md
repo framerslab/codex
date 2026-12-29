@@ -56,6 +56,10 @@ General form: f(x) = ax² + bx + c, with a ≠ 0. Completing the square turns it
 
 Wrong: move the subtracted square outside unchanged. Right: multiply it by a as it leaves the bracket.
 
+## Diagrams
+
+![The graph of y = 2(x − 3)² − 5 for x from −1 to 7, with the vertex marked.](./assets/diagrams/from-general-form-to-vertex-form-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [From general form to vertex form on Quarry School](https://quarry.school/courses/college-algebra/quadratic-functions/from-general-form-to-vertex-form/)

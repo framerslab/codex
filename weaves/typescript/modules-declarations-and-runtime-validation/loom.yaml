@@ -1,0 +1,14 @@
+slug: modules-declarations-and-runtime-validation
+title: Modules, declarations, and runtime validation
+kind: unit
+summary: Configure strict tsconfig.json flags and modern module resolution, author and augment .d.ts declaration
+  files for untyped libraries, and validate untrusted data at runtime boundaries after compile-time type
+  erasure.
+tags:
+- computing
+- quarry-school
+- typescript
+relationships:
+- targetSlug: mapped-conditional-and-utility-types
+  type: follows
+  strength: 1.0

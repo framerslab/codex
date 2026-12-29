@@ -55,6 +55,10 @@ For a > 0, a ≠ 1, b > 0, b ≠ 1 and x > 0: log_{b} x = [[log_{a} x|log_{a} b]
 
 Turning the quotient of logarithms into the logarithm of a quotient. [[log x|log b]] is log_{b} x, which in general is not log ([[x|b]]).
 
+## Diagrams
+
+![A table of the inputs b and the outputs log_b 50: 2 gives 5.6439, 3 gives 3.5609, 5 gives 2.4307, 6 gives 2.1833 and 10 gives 1.699.](./assets/diagrams/change-of-base-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Change of base on Quarry School](https://quarry.school/courses/college-algebra/properties-of-logarithms/change-of-base/)

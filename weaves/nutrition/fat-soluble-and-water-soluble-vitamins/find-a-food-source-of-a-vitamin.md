@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Find a food source of a vitamin
@@ -54,6 +54,10 @@ Read the vitamin’s row in the textbook’s summary table and name a food from 
 ## Watch Out
 
 One food can appear in more than one row. Orange juice is listed for vitamin C and for folate, and fortified orange juice for vitamin D.
+
+## Diagrams
+
+![A table in two columns, vitamin and a food source, with one row for each of four vitamins.](./assets/diagrams/find-a-food-source-of-a-vitamin-picture-1.svg)
 
 ## Connections
 

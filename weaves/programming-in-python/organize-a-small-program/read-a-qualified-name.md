@@ -22,14 +22,13 @@ relationships:
   prerequisites: &id001
   - programming-in-python/organize-a-small-program/import-a-standard-module
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/organize-a-small-program/draw-repeatable-random-numbers
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read a qualified name
@@ -54,7 +53,11 @@ A letter reaches the right Sam because the address names the house as well as th
 
 In a file where nothing binds the name `math`, `from math import sqrt` lets `sqrt(16)` work, while `math.sqrt(16)` raises a NameError.
 
-`from math import *` brings in every public name of the module at once; the tutorial calls it frowned upon, because the names it adds are unknown and can hide names you have defined.
+`from math import *` brings in every public name of the module at once; the tutorial calls it frowned upon, because it often makes code hard to read, and warns that the names it adds are unknown and can hide names you have defined.
+
+## Diagrams
+
+![A table of three forms of import. import math binds math, and you write math.sqrt of 16. from math import sqrt binds sqrt, and you write sqrt of 16 with no module name. import math as m binds m, and you write m.sqrt of 16. The second row is marked.](./assets/diagrams/read-a-qualified-name-picture-1.svg)
 
 ## Connections
 
@@ -63,4 +66,3 @@ In a file where nothing binds the name `math`, `from math import sqrt` lets `sqr
 - **Previous in unit:** [Import a standard module](./import-a-standard-module.md)
 - **Next in unit:** [Draw repeatable random numbers](./draw-repeatable-random-numbers.md)
 - **Builds on:** [Import a standard module](../../programming-in-python/organize-a-small-program/import-a-standard-module.md) — Importing a module and writing its names after the module's name and a dot
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

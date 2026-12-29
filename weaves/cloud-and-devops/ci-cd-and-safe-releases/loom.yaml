@@ -1,0 +1,14 @@
+slug: ci-cd-and-safe-releases
+title: CI/CD pipelines and controlled releases
+kind: unit
+summary: Build automated delivery pipelines that run commit checks, promote immutable artifacts across
+  environments, shift traffic progressively across releases, test capacity limits, and evolve shared database
+  schemas in staged steps.
+tags:
+- cloud-and-devops
+- computing
+- quarry-school
+relationships:
+- targetSlug: containers-and-local-stacks
+  type: follows
+  strength: 1.0

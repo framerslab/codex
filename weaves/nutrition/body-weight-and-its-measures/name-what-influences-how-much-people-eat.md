@@ -54,6 +54,10 @@ Sort an influence on food intake into the textbook’s four kinds: physiological
 
 One or a few genes are unlikely to explain overweight and obesity across millions of people. The textbook says overweight and obesity in millions of people are not likely to be attributed to one or even a few genes, but to the interactions of hundreds of genes with the environment.
 
+## Diagrams
+
+![A table in two columns, influence and example, with four rows.](./assets/diagrams/name-what-influences-how-much-people-eat-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name what influences how much people eat on Quarry School](https://quarry.school/courses/nutrition/body-weight-and-its-measures/name-what-influences-how-much-people-eat/)

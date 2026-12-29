@@ -2,10 +2,10 @@
 id: 1ae06294-9369-5a3e-8b23-8006d812b1cf
 slug: the-inside-slip
 title: The inside slip, later
-summary: The inside slip moves the head to the inside of a straight punch, toward the opponent's lead
-  shoulder, where the outside slip moves it to the outside.
-extractiveSummary: The inside slip moves the head to the inside of a straight punch, toward the opponent's
-  lead shoulder, where the outside slip moves it to the outside.
+summary: The inside slip moves the head to the inside of a straight punch, where the outside slip moves
+  it to the outside.
+extractiveSummary: The inside slip moves the head to the inside of a straight punch, where the outside
+  slip moves it to the outside.
 version: 1.0.0
 contentType: lesson
 taxonomy:
@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # The inside slip, later
@@ -39,7 +39,7 @@ publishing:
 
 ## Overview
 
-The inside slip moves the head to the inside of a straight punch, toward the opponent's lead shoulder, where the outside slip moves it to the outside. England Boxing's handbook calls it a more advanced move than the outside slip and not for beginners: it takes the defender inside the attacker's range and in reach of the opponent's free hand, so it has to be linked to a counter. The handbook has the outside slip learned first. This lesson gives the inside slip's shape alone, slowly and in the air at a mirror, after the outside slip of the lesson before it. Any work on it against a thrown punch, on pads or in sparring is done only in a club, with a qualified coach present.
+The inside slip moves the head to the inside of a straight punch, where the outside slip moves it to the outside. England Boxing's handbook calls it a more advanced move than the outside slip and not for beginners. This lesson gives the inside slip's shape alone, slowly and in the air at a mirror, after the outside slip of the lesson before it. Any work on it against a thrown punch, on pads or in sparring is done only in a club, with a qualified coach present.
 
 ## Core Rule
 

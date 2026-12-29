@@ -30,13 +30,12 @@ relationships:
   - programming-in-python/readable-code/choose-a-valid-name
   - programming-in-python/quantities-and-text/choose-an-arithmetic-operator
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Space a line for a reader
@@ -63,6 +62,10 @@ The spaces between the numbers and operators of a sum change nothing, but a spac
 
 Spacing does not change the order of operations: `3+4 * 2` is still 11, and spacing that suggests otherwise only misleads the reader.
 
+## Diagrams
+
+![A table of the same sum written two ways. Written as a=3+4*2 with no spaces, it gives 11. Written as b = 3 + 4*2, with spaces around the equals sign and the plus sign, it also gives 11. The second row is marked.](./assets/diagrams/space-a-line-for-a-reader-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Space a line for a reader on Quarry School](https://quarry.school/courses/programming-in-python/readable-code/space-a-line-for-a-reader/)
@@ -76,4 +79,3 @@ Spacing does not change the order of operations: `3+4 * 2` is still 11, and spac
 - **Builds on:** [Pass an argument](../../programming-in-python/functions/pass-an-argument.md) — Arguments fill the parameters in order
 - **Builds on:** [Keep a remainder](../../programming-in-python/quantities-and-text/keep-a-remainder.md) — // giving the number of full groups
 - **Builds on:** [Choose a valid name](../../programming-in-python/readable-code/choose-a-valid-name.md) — A name is letters, digits and underscores, never a space
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

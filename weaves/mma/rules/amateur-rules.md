@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-28'
 ---
 
 # The ABC's amateur rules
@@ -38,11 +38,11 @@ publishing:
 
 ## Overview
 
-The ABC in this lesson's title is the Association of Boxing Commissions. The Association's undated amateur MMA rules allow an amateur bout three rounds at most, each three minutes long, with one minute of rest between rounds. The same undated rules have three judges score every bout on a 10-point system approved by the commission. The Association's undated amateur rules apply novice division rules to a fighter with fewer than three bouts, and advanced division rules to fighters with more than three verifiable bouts regulated by a recognized commission, subject to its matchmaking approval. The same undated rules give one difference between the two divisions: a strike to the head of a grounded fighter is a foul in a novice bout and legal in an advanced bout. This lesson names that rule and nothing more. This course teaches no strike at a person, no choke, no lock and no throw. The amateur rules this lesson gives are an undated document of the Association, read on its website on 27 November 2026.
+The ABC in this lesson's title is the Association of Boxing Commissions. The Association's undated amateur MMA rules, as read in November 2026, allow an amateur bout three rounds at most, each three minutes long, with one minute of rest between rounds. The same undated rules have three judges score every bout on a 10-point system approved by the commission. The Association's undated amateur rules apply novice division rules to a fighter with fewer than three bouts, and advanced division rules to fighters with more than three verifiable bouts regulated by a recognized commission or a state-approved sanctioning body, subject to the commission's matchmaking approval. Those rules also say that a bout between fighters with three fights or fewer may not be contested under advanced division rules. Another page of the same document allows advanced division rules after three verifiable amateur fights regulated by a recognized athletic commission, with the commission's matchmaking approval. What the two sets of rules bar and allow is in the lesson What a novice may not do. This course teaches no strike at a person, no choke, no lock and no throw. The amateur rules this lesson gives are an undated document of the Association, read on its website on 27 November 2026.
 
 ## Core Rule
 
-The Association of Boxing Commissions' undated amateur MMA rules limit an amateur bout to three rounds of three minutes each, with one minute of rest between rounds. The same undated rules require a mouthpiece, approved shin guards with instep pads, and gloves of at least six ounces.
+The Association of Boxing Commissions' undated amateur MMA rules, as read in November 2026, limit an amateur bout to three rounds of three minutes each, with one minute of rest between rounds. The same undated rules, as read in November 2026, require a mouthpiece, approved shin guards with instep pads, and gloves of at least six ounces.
 
 ## Key Steps
 
@@ -54,7 +54,7 @@ The Association of Boxing Commissions' undated amateur MMA rules limit an amateu
 
 ## Watch Out
 
-The trap is using the professional round length for an amateur bout. The Association's unified rules for professional MMA, as amended in August 2026, set each round at five minutes. The Association of Boxing Commissions' undated amateur MMA rules allow an amateur bout three rounds at most, each three minutes long. To put it right, name the document first and the round length second.
+The trap is using the professional round length for an amateur bout. The Association's unified rules for professional MMA, as amended in August 2026, set each round at five minutes. The Association of Boxing Commissions' undated amateur MMA rules, as read in November 2026, allow an amateur bout three rounds at most, each three minutes long. To put it right, name the document first and the round length second.
 
 ## Connections
 

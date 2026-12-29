@@ -55,6 +55,10 @@ Pathways that use the food to nourish people sit at the top of the scale, and pa
 
 The scale does not weigh cost or social effects. The EPA says it does not consider economic and social factors, and its rankings apply only to wasted food.
 
+## Diagrams
+
+![A table in two columns, pathway and place on the scale, with four rows.](./assets/diagrams/rank-the-ways-to-manage-wasted-food-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Rank the ways to manage wasted food on Quarry School](https://quarry.school/courses/nutrition/wasted-food-and-sustainable-food-systems/rank-the-ways-to-manage-wasted-food/)

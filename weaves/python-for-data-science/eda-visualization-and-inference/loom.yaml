@@ -1,0 +1,14 @@
+slug: eda-visualization-and-inference
+title: EDA, visualization, and resampling
+kind: unit
+summary: Explore single-variable and two-variable distributions with Matplotlib and Seaborn, diagnose
+  skew, overplotting, and multiplicative scales, and run repeatable Monte Carlo simulations, bootstrap
+  confidence intervals, and A/B permutation...
+tags:
+- computing
+- python-for-data-science
+- quarry-school
+relationships:
+- targetSlug: aggregation-and-time-series
+  type: follows
+  strength: 1.0

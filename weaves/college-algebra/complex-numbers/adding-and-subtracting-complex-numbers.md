@@ -88,6 +88,10 @@ A minus in front flips both signs: −(2 − 7i) is −2 + 7i.
 
 Adding complex numbers is like combining like terms. Add the plain numbers together, and add the i terms together. They never mix. To subtract, first flip both signs of the second number, then add. For example, eight minus three i, take away two minus seven i. The second number becomes negative two plus seven i. Eight minus two is six. Negative three i plus seven i is four i. The answer is six plus four i. The usual mistake is flipping only the first sign. The minus in front reaches both terms inside the brackets.
 
+## Diagrams
+
+![The graph of y = 0.8x − 0.4 for x from −1 to 10.](./assets/diagrams/adding-and-subtracting-complex-numbers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Adding and subtracting complex numbers on Quarry School](https://quarry.school/courses/college-algebra/complex-numbers/adding-and-subtracting-complex-numbers/)

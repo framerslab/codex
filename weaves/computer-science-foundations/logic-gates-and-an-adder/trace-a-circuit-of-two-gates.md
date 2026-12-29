@@ -24,15 +24,14 @@ relationships:
   - computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table
   - computer-science-foundations/reason-with-true-and-false/check-two-rules
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/logic-gates-and-an-adder/build-other-gates-from-nand
   - computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Trace a circuit of two gates
@@ -60,6 +59,10 @@ The NOT acts on the AND gate's output, not on each input. NOT (A AND B) differs 
 
 A gate in the middle of a circuit still follows its own truth table: the NOT gate does not know that its input came from another gate.
 
+## Diagrams
+
+![A table of the four input pairs of A and B with the output of the AND gate and the output of the NOT gate after it. For 0 and 0, AND gives 0 and NOT gives 1. For 0 and 1, AND gives 0 and NOT gives 1. For 1 and 0, AND gives 0 and NOT gives 1. For 1 and 1, AND gives 1 and NOT gives 0. The fourth row is marked.](./assets/diagrams/trace-a-circuit-of-two-gates-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a circuit of two gates on Quarry School](https://quarry.school/courses/computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates/)
@@ -70,4 +73,3 @@ A gate in the middle of a circuit still follows its own truth table: the NOT gat
 - **Builds on:** [Check two rules against every input pair](../../computer-science-foundations/reason-with-true-and-false/check-two-rules.md) — Using one input pair as a counterexample to show that two rules differ
 - **Comes back in:** [Build other gates from NAND](../../computer-science-foundations/logic-gates-and-an-adder/build-other-gates-from-nand.md) — NAND as an AND gate followed by a NOT gate, and its truth table
 - **Comes back in:** [Hold a bit with a latch](../../computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch.md) — One gate's output used as another gate's input
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -56,6 +56,10 @@ Find the row for the prepregnancy BMI in Table 5-3, then read that row's total w
 
 A higher prepregnancy BMI has a lower range, not a higher one. In Table 5-3 the range for a BMI of 30 or more is 11 to 20 pounds, below the 25 to 35 pounds for a BMI of 18.5 to 24.9.
 
+## Diagrams
+
+![A table in three columns, prepregnancy BMI, category and total gain in pounds, with four rows.](./assets/diagrams/read-the-weight-gain-ranges-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the weight gain ranges on Quarry School](https://quarry.school/courses/nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-the-weight-gain-ranges/)

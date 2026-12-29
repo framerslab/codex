@@ -1,0 +1,13 @@
+slug: users-permissions-and-access
+title: Users, permissions, and access
+kind: unit
+summary: Manage Linux user and group databases, compute file and directory permissions with chmod, chown,
+  umask, and POSIX ACLs, and configure SUID, SGID, sticky bits, PAM stacks, and scoped sudo rules.
+tags:
+- computing
+- linux
+- quarry-school
+relationships:
+- targetSlug: architecture-files-and-streams
+  type: follows
+  strength: 1.0

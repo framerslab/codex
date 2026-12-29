@@ -56,6 +56,10 @@ A study that only observes can find whether two things go together, but it does 
 
 A headline about one observational study is not proof of a cause. The textbook says one study neither proves nor disproves anything.
 
+## Diagrams
+
+![A table in two columns, type of study and whether it shows cause and effect, with three rows.](./assets/diagrams/tell-an-observation-from-a-cause-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell an observation from a cause on Quarry School](https://quarry.school/courses/nutrition/how-nutrition-science-works/tell-an-observation-from-a-cause/)

@@ -59,6 +59,10 @@ A cubic of the form f(x) = a(x − h)³ + k, with a ≠ 0, is a one-to-one funct
 
 The most common mistake is carrying square root habits into cube roots: writing ± in front of the cube root, or cutting the domain as if the cubic were a parabola. A cube root has one value. ∛8 is 2 only, because (−2)³ is −8 and not 8. Before writing ±, ask whether the power being undone is even or odd. Only an even power loses the sign.
 
+## Diagrams
+
+![The graph of y = x³ for x from −2.5 to 2.5.](./assets/diagrams/inverses-of-other-polynomials-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Inverses of other polynomials on Quarry School](https://quarry.school/courses/college-algebra/inverses-and-radical-functions/inverses-of-other-polynomials/)

@@ -1,0 +1,14 @@
+slug: reducers-context-and-effects
+title: Reducers, context, and effects
+kind: unit
+summary: Consolidate multi-action transitions into pure useReducer functions, share state across deep
+  subtrees with Context, hold DOM handles in useRef, and synchronize external systems with useEffect setup
+  and cleanup.
+tags:
+- computing
+- quarry-school
+- react
+relationships:
+- targetSlug: state-events-and-forms
+  type: follows
+  strength: 1.0

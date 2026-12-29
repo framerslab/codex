@@ -55,6 +55,10 @@ Check what was added to the group 1 food: salt, oil, sugar or another group 2 su
 
 Industrial making alone does not make a bread ultra-processed. The report calls an industrial bread of only wheat flour, water, salt and yeast a processed food.
 
+## Diagrams
+
+![A table in two columns, version of oats and its NOVA group, with three rows.](./assets/diagrams/tell-a-processed-food-from-an-ultra-processed-one-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell a processed food from an ultra-processed one on Quarry School](https://quarry.school/courses/nutrition/highly-processed-foods-and-the-nova-groups/tell-a-processed-food-from-an-ultra-processed-one/)

@@ -28,7 +28,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read the water in foods
@@ -52,6 +52,10 @@ Read a food’s water from its band in the table: the higher the band, the large
 ## Watch Out
 
 Water in comes from food too. The textbook’s Adequate Intake figures count water from foods as well as drinks, so they are not amounts of plain water.
+
+## Diagrams
+
+![A table in two columns, food and percent water, with four rows.](./assets/diagrams/read-the-water-in-foods-picture-1.svg)
 
 ## Connections
 

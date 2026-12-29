@@ -55,6 +55,10 @@ Read the energy state first: when energy levels are high the body stores extra e
 
 Gluconeogenesis runs when energy is low, but it builds a molecule, so the textbook’s Table 8.1 lists it among the anabolic pathways.
 
+## Diagrams
+
+![A table in three columns, state, energy balance and what it does, with two rows.](./assets/diagrams/say-what-the-body-does-between-meals-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Say what the body does between meals on Quarry School](https://quarry.school/courses/nutrition/how-the-body-uses-energy-from-food/say-what-the-body-does-between-meals/)

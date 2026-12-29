@@ -61,6 +61,10 @@ For b > 0, b ≠ 1 and c > 0: b^{x} = c exactly when x = [[log c|log b]] = [[ln 
 
 Treating 3 · 2^{x} as 6^{x}. In 3 · 2^{x} = 60, ln(3 · 2^{x}) is not x · ln 6; dividing by 3 first leaves a single power, which a logarithm brings down cleanly.
 
+## Diagrams
+
+![A table of the inputs x and the outputs 2^x: 4 gives 16, 5 gives 32, 6 gives 64 and 7 gives 128.](./assets/diagrams/take-a-logarithm-of-both-sides-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Take a logarithm of both sides on Quarry School](https://quarry.school/courses/college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides/)

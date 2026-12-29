@@ -54,6 +54,10 @@ For a woman with a healthy prepregnancy weight, find the stage in Table 5-2 and 
 
 The first trimester adds nothing. Table 5-2 gives a change of 0 calories for the first trimester; the increases start in the second.
 
+## Diagrams
+
+![A table in three columns, stage, period and change in calories a day, with four rows.](./assets/diagrams/read-the-calorie-changes-by-stage-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the calorie changes by stage on Quarry School](https://quarry.school/courses/nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-the-calorie-changes-by-stage/)

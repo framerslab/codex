@@ -1,0 +1,14 @@
+slug: recovery-and-workflows
+title: Recovery and workflows
+kind: unit
+summary: Choose the right undo command for uncommitted edits, local commits, and shared history, shelve
+  half-finished changes with stash, rescue lost commits from the reflog, and isolate regressions with
+  git bisect.
+tags:
+- computing
+- git-and-command-line
+- quarry-school
+relationships:
+- targetSlug: branching-merging-and-collaboration
+  type: follows
+  strength: 1.0

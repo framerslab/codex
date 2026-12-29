@@ -32,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Tell the EAR from the RDA
@@ -56,6 +56,10 @@ Read the EAR as meeting the requirements of half a group and the RDA as meeting 
 ## Watch Out
 
 An RDA is a recommendation, not one person's requirement. The textbook says RDAs are not the same thing as individual nutritional requirements, and that meeting the RDA means it is very likely that a person is meeting their actual requirement.
+
+## Diagrams
+
+![A table in two columns, value and needs met out of 100, with two rows.](./assets/diagrams/tell-the-ear-from-the-rda-picture-1.svg)
 
 ## Connections
 

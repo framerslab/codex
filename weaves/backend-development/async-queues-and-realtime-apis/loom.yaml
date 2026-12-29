@@ -1,0 +1,14 @@
+slug: async-queues-and-realtime-apis
+title: Async queues and real-time APIs
+kind: unit
+summary: Decouple slow work with at-least-once job queues, exponential backoff, and dead-letter queues;
+  deduplicate POST retries with idempotency keys and verify incoming webhooks with HMAC signatures; and
+  compare long polling, SSE, WebSockets...
+tags:
+- backend-development
+- computing
+- quarry-school
+relationships:
+- targetSlug: databases-transactions-and-caching
+  type: follows
+  strength: 1.0

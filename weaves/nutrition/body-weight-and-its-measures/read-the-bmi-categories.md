@@ -55,6 +55,10 @@ Find the row of Table 2.3 whose range holds the BMI: under 18.5, 18.5 to 24.9, 2
 
 A BMI is not a measure of body fat. The textbook gives the case of a muscular athlete, who may be placed in a heavier category than a less active person of the same height, though it calls this an infrequent problem.
 
+## Diagrams
+
+![A table in two columns, category and BMI, with four rows.](./assets/diagrams/read-the-bmi-categories-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the BMI categories on Quarry School](https://quarry.school/courses/nutrition/body-weight-and-its-measures/read-the-bmi-categories/)

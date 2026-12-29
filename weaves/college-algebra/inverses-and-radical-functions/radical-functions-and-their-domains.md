@@ -57,6 +57,12 @@ Cube root (and every odd root): g(x) = ∛(ax + b) gives a real number for every
 
 Writing x ≥ 0 out of habit. The condition belongs to the whole inside, not to x alone. For f(x) = √{2x + 6}, the answer x ≥ 0 throws away every input from −3 up to, but not including, 0, and those inputs work: x = −1 gives √{4} = 2. To avoid it, copy everything under the root sign first, write ≥ 0 after it, and only then solve.
 
+## Diagrams
+
+![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./assets/diagrams/radical-functions-and-their-domains-picture-1.svg)
+
+![The graph of y = √(2(x + 3)) for x from −6 to 8, with the domain and the range marked.](./assets/diagrams/radical-functions-and-their-domains-picture-2.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Radical functions and their domains on Quarry School](https://quarry.school/courses/college-algebra/inverses-and-radical-functions/radical-functions-and-their-domains/)

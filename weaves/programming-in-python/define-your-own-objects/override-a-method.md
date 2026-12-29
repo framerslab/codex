@@ -24,8 +24,7 @@ relationships:
   - programming-in-python/define-your-own-objects/give-a-class-a-method
   - programming-in-python/functions/return-a-result
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -57,6 +56,10 @@ Overriding replaces the base method for that class: Herb's `describe` does not r
 
 Calling `Seed.describe()` without `self` passes no object, so it raises a TypeError; the base version needs the object as its first argument.
 
+## Diagrams
+
+![A table of two calls. k.describe on a Seed object runs Seed's describe. b.describe on a Herb object runs Herb's describe, which overrides Seed's. The second row is marked.](./assets/diagrams/override-a-method-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Override a method on Quarry School](https://quarry.school/courses/programming-in-python/define-your-own-objects/override-a-method/)
@@ -65,4 +68,3 @@ Calling `Seed.describe()` without `self` passes no object, so it raises a TypeEr
 - **Builds on:** [Build a class on another](../../programming-in-python/define-your-own-objects/build-a-class-on-another.md) — Looking a name up in the derived class and then in its base class
 - **Builds on:** [Give a class a method](../../programming-in-python/define-your-own-objects/give-a-class-a-method.md) — Calling a method through its class with the object passed as the first argument
 - **Builds on:** [Return a result](../../programming-in-python/functions/return-a-result.md) — Using the value a call returns in an expression
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

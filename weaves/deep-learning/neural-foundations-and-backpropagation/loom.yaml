@@ -1,0 +1,10 @@
+slug: neural-foundations-and-backpropagation
+title: Neural foundations and backpropagation
+kind: unit
+summary: Represent batched data as tensors, compose affine layers with nonlinear activations, stabilize
+  softmax cross-entropy loss, trace reverse-mode backpropagation through computation graphs, and calibrate
+  weight initialization so signals and...
+tags:
+- computing
+- deep-learning
+- quarry-school

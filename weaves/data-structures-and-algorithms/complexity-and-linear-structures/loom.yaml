@@ -1,0 +1,9 @@
+slug: complexity-and-linear-structures
+title: Complexity and linear structures
+kind: unit
+summary: Measure how running time and memory scale with input size, analyze recursive work and amortized
+  resizing, and build the core linear containers and pointer patterns in Python.
+tags:
+- computing
+- data-structures-and-algorithms
+- quarry-school

@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Say which vitamins the body stores
@@ -54,6 +54,10 @@ The fat-soluble vitamins A, D, E and K are stored in the liver, fatty tissue and
 ## Watch Out
 
 Water-soluble does not always mean not stored: vitamin B12 is water-soluble, yet the liver can store it for many years.
+
+## Diagrams
+
+![A table in two columns, vitamins and whether the body stores them, with one row for each of three groups.](./assets/diagrams/say-which-vitamins-the-body-stores-picture-1.svg)
 
 ## Connections
 

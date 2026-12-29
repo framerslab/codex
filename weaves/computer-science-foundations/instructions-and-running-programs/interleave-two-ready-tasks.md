@@ -25,8 +25,7 @@ relationships:
   - computer-science-foundations/instructions-and-running-programs/step-through-a-conditional-jump
   - computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/instructions-and-running-programs/distinguish-working-memory-and-persistent-files
   - computer-science-foundations/operating-systems/say-what-an-operating-system-does
@@ -63,6 +62,10 @@ Saving the PC but not A loses the sum X has worked out and still needs for STORE
 
 Restoring the wrong saved state sends a task down the other's instructions: if Y's second turn began from the state X saved after its first turn, PC 2, in place of Y's own PC 6, Y would run X's STORE 12 instead of its own STORE 13. Each task resumes from its own saved PC and A.
 
+## Diagrams
+
+![A table of four turns. In turn 1 task X runs and is saved with PC 2 and A 4. In turn 2 task Y runs and is saved with PC 6 and A 10. In turn 3 task X is restored, halts and is saved with PC 4 and A 4. In turn 4 task Y is restored, halts and is saved with PC 8 and A 10. The third turn is marked.](./assets/diagrams/interleave-two-ready-tasks-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Interleave two ready tasks on Quarry School](https://quarry.school/courses/computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks/)
@@ -73,4 +76,3 @@ Restoring the wrong saved state sends a task down the other's instructions: if Y
 - **Comes back in:** [Say what an operating system does](../../computer-science-foundations/operating-systems/say-what-an-operating-system-does.md) — Several tasks sharing one processor by taking turns
 - **Comes back in:** [Follow a process through its states](../../computer-science-foundations/operating-systems/follow-a-process-through-its-states.md) — One processor running one task at a time while others wait
 - **Comes back in:** [Schedule processes round robin](../../computer-science-foundations/operating-systems/schedule-processes-round-robin.md) — A context switch between tasks
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

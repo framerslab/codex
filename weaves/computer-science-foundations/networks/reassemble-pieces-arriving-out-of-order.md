@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/networks/split-a-message-into-numbered-pieces
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol
   - computer-science-foundations/networks/explain-a-duplicate-request
@@ -59,6 +58,10 @@ Joining pieces in the order they arrive gives `NOONMEET-AT-` for the arrivals 3,
 
 Reading the message while a slot is empty gives a message with a hole in it. Wait for every slot; the next lesson shows how the sender sends a missing piece again.
 
+## Diagrams
+
+![A table of three cards that arrive out of order. The first to arrive is piece 3 of 3, which fills slot 3. The second is piece 1 of 3, so slots 1 and 3 are filled. The third is piece 2 of 3, and all three slots are filled. The last row is marked.](./assets/diagrams/reassemble-pieces-arriving-out-of-order-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Reassemble pieces arriving out of order on Quarry School](https://quarry.school/courses/computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order/)
@@ -67,4 +70,3 @@ Reading the message while a slot is empty gives a message with a hole in it. Wai
 - **Next in unit:** [Use acknowledgments in a paper protocol](./use-acknowledgments-in-a-paper-protocol.md)
 - **Builds on:** [Split a message into numbered pieces](../../computer-science-foundations/networks/split-a-message-into-numbered-pieces.md) — Using sequence numbers to put the message back together
 - **Comes back in:** [Explain a duplicate request](../../computer-science-foundations/networks/explain-a-duplicate-request.md) — Recognizing a retransmission by its already-filled slot
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

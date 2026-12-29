@@ -57,6 +57,10 @@ A sequence is arithmetic when a_{n} − a_{n−1} = d, the same number, at every
 
 Adding d a full n times. From the 1st term to the nth there are n − 1 steps, so a_{n} = a_{1} + (n − 1)d. The expression a_{1} + nd goes one step too far: it is the value of the pattern at position n + 1. For the arithmetic sequence 5, 8, 11, …, 5 + 4 · 3 = 17 is a_{5}, while a_{4} = 5 + 3 · 3 = 14.
 
+## Diagrams
+
+![A table of the inputs n and the outputs a_(n): 1 gives 5, 2 gives 8, 3 gives 11, 4 gives 14 and 5 gives 17.](./assets/diagrams/arithmetic-sequences-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Arithmetic sequences on Quarry School](https://quarry.school/courses/college-algebra/sequences/arithmetic-sequences/)

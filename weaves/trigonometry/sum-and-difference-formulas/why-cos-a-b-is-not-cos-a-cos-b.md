@@ -58,6 +58,10 @@ cos(a + b) ≠ cos a + cos b in general: for example, cos([[π|4]] + [[π|4]]) =
 
 Splitting the cosine over the plus sign: writing cos(a + b) = cos a + cos b, or its twin cos(2a) = 2 cos a. Avoid it by adding the angles first and taking one cosine of the total, then checking that the answer lies from −1 to 1.
 
+## Diagrams
+
+![An angle of 90° split into 45° and 45°.](./assets/diagrams/why-cos-a-b-is-not-cos-a-cos-b-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Why cos(a + b) is not cos a + cos b on Quarry School](https://quarry.school/courses/trigonometry/sum-and-difference-formulas/why-cos-a-b-is-not-cos-a-cos-b/)

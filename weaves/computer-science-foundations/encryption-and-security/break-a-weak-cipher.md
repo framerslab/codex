@@ -24,15 +24,14 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/encryption-and-security/share-a-key-or-publish-one
   - computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-09'
+  lastUpdated: '2026-12-29'
 ---
 
 # Break a weak cipher
@@ -60,6 +59,10 @@ Encrypting twice adds no security: a Caesar cipher with key 3 and then key 5 giv
 
 Frequency analysis is a guess, not a proof: in a short message the commonest letter need not be E, so the next guess is T or A, and the right key is the one whose result reads as words.
 
+## Diagrams
+
+![A table of four keys tried on the ciphertext KHOOR. Key 1 gives JGNNQ, key 2 gives IFMMP, key 3 gives HELLO, and key 4 gives GDKKN. Only key 3 gives an English word, and that row is marked.](./assets/diagrams/break-a-weak-cipher-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Break a weak cipher on Quarry School](https://quarry.school/courses/computer-science-foundations/encryption-and-security/break-a-weak-cipher/)
@@ -68,4 +71,3 @@ Frequency analysis is a guess, not a proof: in a short message the commonest let
 - **Next in unit:** [Share a key or publish one](./share-a-key-or-publish-one.md)
 - **Builds on:** [Encrypt with a Caesar cipher](../../computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher.md) — Decrypting a Caesar cipher with a given key
 - **Comes back in:** [Store a password as a salted hash](../../computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash.md) — A brute-force attack that tries every candidate
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

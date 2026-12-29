@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Find a food source of a mineral
@@ -53,6 +53,10 @@ Read the mineral’s row in the summary table for its group, major or trace, and
 ## Watch Out
 
 Some sources are foods with a mineral added. The trace table lists iron-fortified foods for iron and iodized salt for iodine.
+
+## Diagrams
+
+![A table in two columns, mineral and food source, with four rows.](./assets/diagrams/find-a-food-source-of-a-mineral-picture-1.svg)
 
 ## Connections
 

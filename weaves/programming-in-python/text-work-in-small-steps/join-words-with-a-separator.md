@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/text-work-in-small-steps/split-a-short-line
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment
 publishing:
@@ -56,6 +55,10 @@ A number in the list stops join with a TypeError; `str()` turns it into text fir
 
 Writing the separator as the argument, as in `crops.join(", ")`, does not work: join belongs to the separator string, and the list goes inside its parentheses.
 
+## Diagrams
+
+![A table of three separators used to join the list of kale and pea. A comma and a space gives kale, comma, space, pea. A dash gives kale-pea. The empty string gives kalepea, with nothing between. The first row is marked.](./assets/diagrams/join-words-with-a-separator-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Join words with a separator on Quarry School](https://quarry.school/courses/programming-in-python/text-work-in-small-steps/join-words-with-a-separator/)
@@ -63,4 +66,3 @@ Writing the separator as the argument, as in `crops.join(", ")`, does not work: 
 - **Previous in unit:** [Split a short line](./split-a-short-line.md)
 - **Next in unit:** [Search and replace a fragment](./search-and-replace-a-fragment.md)
 - **Builds on:** [Split a short line](../../programming-in-python/text-work-in-small-steps/split-a-short-line.md) — Splitting a line into pieces before joining them in a new form
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -29,10 +29,12 @@ relationships:
   references: []
   seeAlso:
   - mma/rules/weight-cutting
+  - mma/clinch-and-takedowns/knees-in-the-clinch
+  - mma/the-ground/strikes-on-the-ground
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-28'
 ---
 
 # What a novice may not do
@@ -65,3 +67,5 @@ The mistake is to take an action the novice list allows as one to try. The ABC's
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/mma/rules/novice-limits.md)
 - **Previous in unit:** [Fouls](./fouls.md)
 - **Next in unit:** [Weight cutting, and the commissions' warning](./weight-cutting.md)
+- **Comes back in:** [Knees in the clinch](../../mma/clinch-and-takedowns/knees-in-the-clinch.md) — Respecting amateur novice bans on elbows and knees to the head
+- **Comes back in:** [Strikes on the ground](../../mma/the-ground/strikes-on-the-ground.md) — Following the novice amateur rule against striking a grounded fighter's head

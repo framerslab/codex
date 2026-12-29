@@ -25,14 +25,13 @@ relationships:
   - computer-science-foundations/hexadecimal-and-negative-numbers/read-a-hex-numbers-value
   - computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Write a negative number in two's complement
@@ -59,6 +58,10 @@ Inverting alone is not enough: inverting 0110 gives 1001, and 1 must still be ad
 
 Writing a 1 in front of the size, as 1110 for -6, does not give two's complement: worked out by inverting and adding 1, -6 is 1010, and 1110 is -2.
 
+## Diagrams
+
+![A table of four numbers written in 4-bit two's complement. 6 is 0110. 1 is 0001. Minus 1 is 1111. Minus 6 is 1010. The last row is marked.](./assets/diagrams/write-a-negative-number-in-twos-complement-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Write a negative number in two's complement on Quarry School](https://quarry.school/courses/computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement/)
@@ -67,4 +70,3 @@ Writing a 1 in front of the size, as 1110 for -6, does not give two's complement
 - **Next in unit:** [Read and add two's-complement numbers](./read-and-add-twos-complement-numbers.md)
 - **Builds on:** [Add two numbers with full adders](../../computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders.md) — Adding binary numbers with carries, including the carry out of the leftmost place
 - **Comes back in:** [Read and add two's-complement numbers](../../computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers.md) — Negative numbers written in two's complement
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

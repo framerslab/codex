@@ -27,14 +27,13 @@ relationships:
   - programming-in-python/functions/pass-an-argument
   - programming-in-python/functions/trace-a-local-name
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/readable-code/space-a-line-for-a-reader
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name things the PEP 8 way
@@ -61,6 +60,10 @@ Capitals do not make a value constant: Python lets a later line assign `MAX_PACK
 
 CapWords is for classes; a function written `PacketsLeft` still runs, because it is a valid name, but it looks like a class name in the style PEP 8 sets.
 
+## Diagrams
+
+![A table of four kinds of names and the style PEP 8 gives each. A function is written packets_left. A variable is written seeds_used. A class is written SeedPacket. A constant is written MAX_PACKETS. The fourth row is marked.](./assets/diagrams/name-things-the-pep-8-way-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name things the PEP 8 way on Quarry School](https://quarry.school/courses/programming-in-python/readable-code/name-things-the-pep-8-way/)
@@ -73,4 +76,3 @@ CapWords is for classes; a function written `PacketsLeft` still runs, because it
 - **Builds on:** [Pass an argument](../../programming-in-python/functions/pass-an-argument.md) — A call's argument fills the def line's parameter
 - **Builds on:** [Trace a local name](../../programming-in-python/functions/trace-a-local-name.md) — A function reading a name bound at the top level of the file
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — What PEP 8 is: the style guide most Python projects follow
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

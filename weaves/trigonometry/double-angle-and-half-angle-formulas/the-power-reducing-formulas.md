@@ -60,6 +60,10 @@ Dividing the first by the second gives tan² t = [[1 − cos 2t|1 + cos 2t]], wh
 
 Forgetting to double the angle. The cosine on the right always carries twice the angle of the square on the left: sin² t goes with cos 2t, cos² 3t with cos 6t, sin² 40° with cos 80°. Writing [[1 − cos t|2]] for sin² t gives [[1|2]] at t = 90°, where sin² 90° is 1. Before moving on, point at the angle in the square, double it, and make sure that double is what you wrote.
 
+## Diagrams
+
+![The graph of y = −0.5 cos 2x + 0.5, solid, beside y = 0.5 cos 2x + 0.5, dashed, with the midline marked.](./assets/diagrams/the-power-reducing-formulas-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The power-reducing formulas on Quarry School](https://quarry.school/courses/trigonometry/double-angle-and-half-angle-formulas/the-power-reducing-formulas/)

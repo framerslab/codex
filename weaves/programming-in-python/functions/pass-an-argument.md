@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/functions/give-a-repeated-task-a-name
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/functions/return-a-result
   - programming-in-python/define-your-own-objects/make-an-object-from-a-class
@@ -62,6 +61,10 @@ Arguments in the wrong order are the quiet mistake. `label(3, "pens")` is a lega
 
 A second slip is to put quotation marks around a parameter's name in the body. Quotation marks make text, so `print("name")` displays the word name for every guest. Write the name without quotation marks, or inside the braces of an f-string, to use the value it holds.
 
+## Diagrams
+
+![A table for the call label("pens", 3). The first position ties the parameter item to the argument "pens". The second position ties the parameter count to the argument 3. The first row is marked.](./assets/diagrams/pass-an-argument-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Pass an argument on Quarry School](https://quarry.school/courses/programming-in-python/functions/pass-an-argument/)
@@ -74,4 +77,3 @@ A second slip is to put quotation marks around a parameter's name in the body. Q
 - **Comes back in:** [Give a class a method](../../programming-in-python/define-your-own-objects/give-a-class-a-method.md) — Tying the arguments of a call to the parameters in order
 - **Comes back in:** [Name things the PEP 8 way](../../programming-in-python/readable-code/name-things-the-pep-8-way.md) — A call's argument fills the def line's parameter
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — Arguments fill the parameters in order
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

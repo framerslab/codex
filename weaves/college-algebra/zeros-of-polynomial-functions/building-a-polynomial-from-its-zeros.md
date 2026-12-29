@@ -58,6 +58,10 @@ A polynomial of degree n whose zeros are exactly c_{1}, c_{2}, ..., c_{n}, each 
 
 Wrong: assume the multiplier is one. Right: use the given point to find it.
 
+## Diagrams
+
+![The graph of y = −2(x + 1)² + 8 for x from −5 to 3, solid, beside y = (x + 1)² − 4, dashed.](./assets/diagrams/building-a-polynomial-from-its-zeros-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Building a polynomial from its zeros on Quarry School](https://quarry.school/courses/college-algebra/zeros-of-polynomial-functions/building-a-polynomial-from-its-zeros/)

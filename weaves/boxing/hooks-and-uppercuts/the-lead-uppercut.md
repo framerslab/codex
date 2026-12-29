@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # The lead uppercut
@@ -49,7 +49,7 @@ Boxing Australia's manual throws the lead uppercut with the palm turned in and t
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand in your guard facing a mirror, and throw the lead hand from where it sits, with no wind-up.
-3. Throw it slowly into the air, with no bag.
+3. Throw it slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique.
 4. Bend your knees a little and turn your upper body very slightly to the lead side as your weight moves onto your lead leg.
 5. Turn the lead wrist so the palm faces you, and drive up from the front leg as its heel lifts.
 

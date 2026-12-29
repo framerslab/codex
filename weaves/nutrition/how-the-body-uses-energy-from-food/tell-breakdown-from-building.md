@@ -55,6 +55,10 @@ Sort a pathway by what it does: one that breaks a molecule down is catabolic and
 
 Two names that start the same can do opposite jobs: in Table 8.1 glycogenesis synthesizes glycogen and is anabolic, and glycogenolysis breaks glycogen down and is catabolic.
 
+## Diagrams
+
+![A table in two columns, pathway and kind, with four rows.](./assets/diagrams/tell-breakdown-from-building-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell breakdown from building on Quarry School](https://quarry.school/courses/nutrition/how-the-body-uses-energy-from-food/tell-breakdown-from-building/)

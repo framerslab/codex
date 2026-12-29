@@ -57,6 +57,10 @@ Read the age and how the baby is fed, then the Guidelines' step for it: vitamin 
 
 In the Guidelines, solid foods at about 6 months come alongside breast milk or formula, not in place of them. They say breast milk or infant formula continues to be the main source of nutrition up to 12 months of age.
 
+## Diagrams
+
+![A table in three columns, age, breastfed and formula-fed, with four rows.](./assets/diagrams/read-the-steps-for-feeding-in-the-first-year-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the steps for feeding in the first year on Quarry School](https://quarry.school/courses/nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-the-steps-for-feeding-in-the-first-year/)

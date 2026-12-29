@@ -1,0 +1,14 @@
+slug: recurrent-attention-and-sequence-models
+title: Recurrent, attention, and sequence models
+kind: unit
+summary: Unroll recurrent networks through time to trace gradient decay and clipping, inspect gated cell
+  paths in LSTMs and GRUs, compute scaled multi-head attention with causal masks, and assemble Transformer
+  blocks with positional encodings and...
+tags:
+- computing
+- deep-learning
+- quarry-school
+relationships:
+- targetSlug: convolutional-networks-and-residual-architectures
+  type: follows
+  strength: 1.0

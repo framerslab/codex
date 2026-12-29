@@ -24,13 +24,12 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-09'
+  lastUpdated: '2026-12-29'
 ---
 
 # Add a second factor and spot an attack
@@ -58,10 +57,13 @@ Two pieces of evidence of the same kind are still one factor: a password and a P
 
 Multi-factor authentication can still be got round: phishing is one of the ways attackers bypass it, for example by relaying what a person types on a fake page to the real site.
 
+## Diagrams
+
+![A table of the three kinds of authentication factor with an example of each. Something you know: a PIN. Something you have: a bank card. Something you are: a fingerprint. The second row is marked.](./assets/diagrams/add-a-second-factor-and-spot-an-attack-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Add a second factor and spot an attack on Quarry School](https://quarry.school/courses/computer-science-foundations/encryption-and-security/add-a-second-factor-and-spot-an-attack/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/encryption-and-security/add-a-second-factor-and-spot-an-attack.md)
 - **Previous in unit:** [Store a password as a salted hash](./store-a-password-as-a-salted-hash.md)
 - **Builds on:** [Store a password as a salted hash](../../computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash.md) — Attackers finding passwords from a leaked database or by guessing common ones
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

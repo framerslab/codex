@@ -1,0 +1,14 @@
+slug: aggregation-and-time-series
+title: Aggregation, pivots, and time series
+kind: unit
+summary: Summarize grouped records with pandas split-apply-combine pipelines, build two-way pivot tables
+  and cross-tabulations, and parse timezone-aware timestamps to resample frequencies, compute rolling
+  averages, and align lagged series.
+tags:
+- computing
+- python-for-data-science
+- quarry-school
+relationships:
+- targetSlug: data-ingestion-and-cleaning
+  type: follows
+  strength: 1.0

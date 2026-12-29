@@ -56,6 +56,10 @@ If t = a solves sin t = c or cos t = c, so does t = a + 2kπ for every integer k
 
 Mixing up the two steps. A family of sine or cosine solutions steps by a full turn, + 2kπ; a family of tangent solutions steps by a half turn, + kπ. For cos t = −[[√{2}|2]], writing [[3π|4]] + kπ would make [[7π|4]] (k = 1) a solution, but cos [[7π|4]] = [[√{2}|2]], the wrong sign. Before you write + kπ, ask: is this tangent? The one other case is sin t = 0 or cos t = 0, whose two families sit half a turn apart and may be joined into one with + kπ.
 
+## Diagrams
+
+![The graph of y = sin x for x from −6.5 to 9.6, with the period marked.](./assets/diagrams/writing-every-solution-with-the-period-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Writing every solution with the period on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/writing-every-solution-with-the-period/)

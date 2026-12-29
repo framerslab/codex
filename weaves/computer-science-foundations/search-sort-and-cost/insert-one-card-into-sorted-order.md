@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/search-sort-and-cost/trace-a-sort-on-repeated-keys
 publishing:
@@ -58,10 +57,13 @@ The case with no stopping card needs its own step. Inserting 2 into `4 9 13` pas
 
 A second slip is placing the new card to the left of the stopping card. Inserting 12 next to 11 that way gives `3 8 12 11 15 20`, which is not sorted. The new card goes to the right of the first card that is not larger.
 
+## Diagrams
+
+![A table of three comparisons that insert 12 into the sorted row 3 8 11 15 20. The 20 is larger than 12, and so is the 15. The 11 is not larger, so the comparisons stop there and 12 goes directly to the right of 11. The last row is marked.](./assets/diagrams/insert-one-card-into-sorted-order-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Insert one card into sorted order on Quarry School](https://quarry.school/courses/computer-science-foundations/search-sort-and-cost/insert-one-card-into-sorted-order/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/search-sort-and-cost/insert-one-card-into-sorted-order.md)
 - **Previous in unit:** [Keep a sorted interval for binary search](./keep-a-sorted-interval-for-binary-search.md)
 - **Next in unit:** [Trace a sort on repeated keys](./trace-a-sort-on-repeated-keys.md)
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

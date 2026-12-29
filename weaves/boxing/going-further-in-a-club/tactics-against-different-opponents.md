@@ -33,7 +33,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-29'
 ---
 
 # Tactics against different opponents
@@ -42,7 +42,7 @@ publishing:
 
 ## Overview
 
-AIBA's coaches manual and Boxing Canada's club coach manual each set out tactics against different kinds of opponent: the tall, the short or crouching, the heavy puncher, the counter puncher and the boxer of the other stance. Boxing Canada's manual says the coach should never teach a tactic whose demands are beyond the boxer's current skill level. This lesson sets the tactics out as knowledge of what a coach may teach; trying them against a partner is done only in a club, with a qualified coach present. If you are under 18, boxing with a partner is for a club, with a coach and your parent's or guardian's permission, as the governing bodies require.
+AIBA's coaches manual and Boxing Canada's club coach manual each set out tactics against different kinds of opponent: the tall, the short or crouching, the heavy puncher, the counter puncher and the boxer of the other stance. This lesson sets the tactics out as knowledge of what a coach may teach; trying them against a partner is done only in a club, with a qualified coach present. If you are under 18, boxing with a partner is for a club, with a coach and your parent's or guardian's permission, as the governing bodies require.
 
 ## Core Rule
 
@@ -58,7 +58,7 @@ Against a tall opponent, both manuals keep moving both ways and draw the lead be
 
 ## Watch Out
 
-The error to watch for is trying a tactic beyond your skills: Boxing Canada's manual says the coach should never teach a tactic whose demands are beyond the boxer's current skill level. Put it right by asking your coach which tactic fits the techniques you have now.
+The error to watch for is trying a tactic beyond your skills: Boxing Canada's manual says the coach should never teach a tactic whose demands are beyond the boxer's current skill level. Put it right by going back to the supporting moves alone, and let the coach say when to try the tactic.
 
 ## Connections
 

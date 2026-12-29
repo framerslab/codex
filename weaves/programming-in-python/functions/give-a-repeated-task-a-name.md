@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/functions/pass-an-argument
   - programming-in-python/organize-a-small-program/document-a-function-with-a-docstring
@@ -62,6 +61,10 @@ The parentheses make the call. On a line below the function's definition, the na
 
 The body belongs to the function only while it is indented. A print line at the margin, after the body, is not part of the function. It runs once, when Python reaches it, and not at each call.
 
+## Diagrams
+
+![A table of three parts of a program and what each does. The def line names the body. The body waits to be run. A call runs the body. The row for the call is marked.](./assets/diagrams/give-a-repeated-task-a-name-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Give a repeated task a name on Quarry School](https://quarry.school/courses/programming-in-python/functions/give-a-repeated-task-a-name/)
@@ -73,4 +76,3 @@ The body belongs to the function only while it is indented. A print line at the 
 - **Comes back in:** [Make an object from a class](../../programming-in-python/define-your-own-objects/make-an-object-from-a-class.md) — A function's name followed by parentheses calls it; the name alone does not
 - **Comes back in:** [Name things the PEP 8 way](../../programming-in-python/readable-code/name-things-the-pep-8-way.md) — Defining a function with def and calling it
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — An indented body belongs to its def line
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

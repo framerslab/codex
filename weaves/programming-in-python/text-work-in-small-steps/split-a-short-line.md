@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/quantities-and-text/index-and-slice-a-label
   - programming-in-python/text-work-in-small-steps/strip-surrounding-spaces
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/text-work-in-small-steps/join-words-with-a-separator
   - programming-in-python/files-and-tables/read-csv-rows
@@ -58,6 +57,10 @@ A pencil mark at each comma of a note cuts it into the items it lists.
 
 Asking for an index past the last piece, such as `parts[3]` of three pieces, stops the program with an IndexError.
 
+## Diagrams
+
+![A table of three lines split at commas. kale,3 gives the list of kale and 3. pea, with no comma, gives a list of one item, pea. A line that starts with a comma, then 3, gives an empty string and 3. That row is marked.](./assets/diagrams/split-a-short-line-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Split a short line on Quarry School](https://quarry.school/courses/programming-in-python/text-work-in-small-steps/split-a-short-line/)
@@ -68,4 +71,3 @@ Asking for an index past the last piece, such as `parts[3]` of three pieces, sto
 - **Builds on:** [Strip surrounding spaces](../../programming-in-python/text-work-in-small-steps/strip-surrounding-spaces.md) — Stripping the spaces left around a piece
 - **Comes back in:** [Join words with a separator](../../programming-in-python/text-work-in-small-steps/join-words-with-a-separator.md) — Splitting a line into pieces before joining them in a new form
 - **Comes back in:** [Read CSV rows](../../programming-in-python/files-and-tables/read-csv-rows.md) — Reading a field from a list by its zero-based index
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

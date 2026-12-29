@@ -1,0 +1,10 @@
+slug: javascript
+title: JavaScript Programming
+kind: course
+description: Write and trace modern JavaScript from bindings, closures, and arrays to DOM events, Promises,
+  async/await, modules, and static types.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

@@ -24,15 +24,14 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement
   - computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Add two numbers with full adders
@@ -60,6 +59,10 @@ Dropping the last carry out loses the top of the answer: two places alone show 0
 
 Carries move left, to the next place up, never right: the 1s place is worked out first because every other place needs the carry from the one before it.
 
+## Diagrams
+
+![A table of two places of the sum 11 plus 01 and the answer. In the 1s place, A is 1, B is 1 and the carry in is 0, so the carry out is 1 and the sum bit is 0. In the 2s place, A is 1, B is 0 and the carry in is 1, so the carry out is 1 and the sum bit is 0. The answer row gives 11 plus 01 as 100, four. The second row is marked.](./assets/diagrams/add-two-numbers-with-full-adders-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Add two numbers with full adders on Quarry School](https://quarry.school/courses/computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders/)
@@ -68,4 +71,3 @@ Carries move left, to the next place up, never right: the 1s place is worked out
 - **Builds on:** [Add two bits with a half adder](../../computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder.md) — A half adder's sum bit and carry bit
 - **Comes back in:** [Write a negative number in two's complement](../../computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement.md) — Adding binary numbers with carries, including the carry out of the leftmost place
 - **Comes back in:** [Read and add two's-complement numbers](../../computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers.md) — Adding binary numbers column by column with carries
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

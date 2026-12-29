@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Follow the fuel as exercise goes on
@@ -54,6 +54,10 @@ Follow the order the textbook gives for the source the muscles rely on most: sto
 ## Watch Out
 
 Glycogen is not unlimited. The textbook calls the extreme fatigue that sets in after about 120 minutes of an endurance sport, when the muscles have used up their stored glycogen, hitting the wall.
+
+## Diagrams
+
+![A table in two columns, time and mainly from, with four rows.](./assets/diagrams/follow-the-fuel-as-exercise-goes-on-picture-1.svg)
 
 ## Connections
 

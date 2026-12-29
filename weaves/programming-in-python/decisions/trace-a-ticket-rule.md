@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/decisions/combine-two-conditions
   - programming-in-python/decisions/handle-a-boundary-value
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -58,10 +57,13 @@ Moving a line sideways can change which decision it belongs to, and Python accep
 
 A second slip is tracing only the case you had in mind when you wrote the code. The case you traced proves nothing about a visitor who takes a different branch. Check the list of test cases against the blocks, and add a case for any block that no test reaches.
 
+## Diagrams
+
+![A table of four test cases. Age 3, a member, pays 0. Age 15, not a member, pays 6. Age 16, not a member, pays 10. Age 16, a member, pays 8. The last row is marked: it is the case traced in this lesson.](./assets/diagrams/trace-a-ticket-rule-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a ticket rule on Quarry School](https://quarry.school/courses/programming-in-python/decisions/trace-a-ticket-rule/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/programming-in-python/decisions/trace-a-ticket-rule.md)
 - **Previous in unit:** [Combine two conditions](./combine-two-conditions.md)
 - **Builds on:** [Handle a boundary value](../../programming-in-python/decisions/handle-a-boundary-value.md) — Checking which ticket price applies when a strict comparison excludes the age cutoff
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

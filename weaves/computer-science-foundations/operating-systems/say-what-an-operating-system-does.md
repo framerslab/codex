@@ -23,8 +23,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/operating-systems/follow-a-process-through-its-states
   - computer-science-foundations/operating-systems/schedule-processes-round-robin
@@ -59,6 +58,10 @@ The operating system is not the programs a person opens, such as a browser or a 
 
 A program does not reach the disk or the network directly: it asks the operating system, which acts as the intermediary.
 
+## Diagrams
+
+![A table of three resources and what the operating system gives each program of them. Of the processor, it gives turns of time. Of memory, it gives each program a space of its own. Of the disk and the network, it gives a common way to use them. The first row is marked.](./assets/diagrams/say-what-an-operating-system-does-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Say what an operating system does on Quarry School](https://quarry.school/courses/computer-science-foundations/operating-systems/say-what-an-operating-system-does/)
@@ -68,4 +71,3 @@ A program does not reach the disk or the network directly: it asks the operating
 - **Comes back in:** [Follow a process through its states](../../computer-science-foundations/operating-systems/follow-a-process-through-its-states.md) — The operating system giving out processor time
 - **Comes back in:** [Schedule processes round robin](../../computer-science-foundations/operating-systems/schedule-processes-round-robin.md) — The operating system sharing processor time so that no program takes over the computer
 - **Comes back in:** [Give each process its own memory](../../computer-science-foundations/operating-systems/give-each-process-its-own-memory.md) — The operating system giving each program its own space in memory
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -58,6 +58,12 @@ In Boxing Canada's manual, the relaxed jabbing hand snaps out with a slight pivo
 
 A common error in England Boxing's handbook is pushing or flicking the jab with the arm and shoulder instead of the hips. To put it right, throw the punch as the handbook does, from a good base with a quick quarter turn of the hips and the relaxed arm extending fully.
 
+## Diagrams
+
+![A boxer seen from the side throwing a jab in the orthodox stance: the left arm straight out at shoulder height, the right fist still by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-points-and-errors-picture-1.svg)
+
+![A boxer seen from the side throwing a jab in the southpaw stance: the right arm straight out at shoulder height, the left fist still by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-points-and-errors-picture-2.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The jab to head and body: points and errors on Quarry School](https://quarry.school/courses/boxing/straight-punches/the-jab-points-and-errors/)

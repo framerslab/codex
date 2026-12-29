@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # Hooks and uppercuts
@@ -55,7 +55,7 @@ Hooks carry the numbers 3 and 4 and uppercuts carry 5 and 6, with the lead hand 
 
 ## Watch Out
 
-A mistake to avoid: hearing a number and taking for granted that it names the punch in this lesson's chart. In the chart, which follows one guide, the 4 is a rear hook. One coach's guide gives the 4 to an overhand punch with the rear hand instead. The fix is to ask your coach which numbers they call, since a second guide says most coaches and boxers go by a number system, and most is not all.
+A mistake to avoid: hearing a number and taking for granted that it names the punch in this lesson's chart. In the chart, which follows one guide, the 4 is a rear hook. One coach's guide gives the 4 to an overhand punch with the rear hand instead. The fix is to ask your coach which numbers they call, and which punch goes with each one.
 
 ## Connections
 

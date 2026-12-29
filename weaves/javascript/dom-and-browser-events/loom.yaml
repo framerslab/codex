@@ -1,0 +1,13 @@
+slug: dom-and-browser-events
+title: DOM and browser events
+kind: unit
+summary: Query and update the DOM tree with element APIs and textContent, trace event capture, bubbling,
+  and delegation, and work with forms, timers, URLs, and browser storage.
+tags:
+- computing
+- javascript
+- quarry-school
+relationships:
+- targetSlug: objects-arrays-and-prototypes
+  type: follows
+  strength: 1.0

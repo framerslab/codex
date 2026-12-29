@@ -55,6 +55,10 @@ For b > 0 and b ≠ 1: b^{u} = b^{v} exactly when u = v.
 
 Setting the bases equal, or comparing exponents of different bases. 4^{x} = 8^{x − 1} does not give x = x − 1; rewrite both sides with base 2 first.
 
+## Diagrams
+
+![The graph of y = 2^x for x from −1 to 6.](./assets/diagrams/rewrite-both-sides-with-one-base-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Rewrite both sides with one base on Quarry School](https://quarry.school/courses/college-algebra/exponential-and-logarithmic-equations/rewrite-both-sides-with-one-base/)

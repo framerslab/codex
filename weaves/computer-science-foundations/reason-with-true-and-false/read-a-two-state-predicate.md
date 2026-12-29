@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/reason-with-true-and-false/fill-an-and-table
   - computer-science-foundations/reason-with-true-and-false/fill-an-or-table
@@ -31,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-26'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read a two-state predicate
@@ -58,6 +57,10 @@ Use the states from one moment and keep them fixed while you work. The rule here
 
 On the returns cart, the count 1 answers “How many slots are free?” That one free slot makes the answer to “Is at least one slot free?” true. Keep the free count and the predicate result on separate lines.
 
+## Diagrams
+
+![The four cart slots are labeled A through D. A, B and C hold books. D is empty and labeled Free. An arrow points to the question Is any slot free? and the result true.](./assets/diagrams/read-a-two-state-predicate-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a two-state predicate on Quarry School](https://quarry.school/courses/computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate/)
@@ -67,4 +70,3 @@ On the returns cart, the count 1 answers “How many slots are free?” That one
 - **Comes back in:** [Fill an OR table](../../computer-science-foundations/reason-with-true-and-false/fill-an-or-table.md) — Giving each observation a Boolean value
 - **Comes back in:** [Negate a condition](../../computer-science-foundations/reason-with-true-and-false/negate-a-condition.md) — Reading a predicate's known truth value
 - **Comes back in:** [Trace a decision](../../computer-science-foundations/algorithms-on-paper/trace-a-decision.md) — Evaluating a condition against the current inputs and choosing its outcome
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

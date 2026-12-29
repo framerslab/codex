@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-28'
 ---
 
 # Shadow rounds
@@ -54,7 +54,7 @@ Shadow box in rounds, each with a theme, an opponent in the mind's eye, the feet
 
 ## Watch Out
 
-A common slip is to stand still and throw short punches. The handbook names static feet and punches that do not reach their full extension among the problems of shadow boxing. Put it right by moving after every combination.
+A common slip is to stand still and throw short punches. The handbook names static feet and punches that do not reach their full extension among the problems of shadow boxing. Put it right by moving after every combination and letting each straight punch reach its full extension.
 
 ## Connections
 

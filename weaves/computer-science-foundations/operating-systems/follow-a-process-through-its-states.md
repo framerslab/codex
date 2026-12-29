@@ -26,11 +26,11 @@ relationships:
   - computer-science-foundations/operating-systems/say-what-an-operating-system-does
   - computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/operating-systems/schedule-processes-round-robin
   - computer-science-foundations/operating-systems/give-each-process-its-own-memory
+  - discrete-mathematics/graphs-trees-and-automata/finite-automata-and-regular-languages
 publishing:
   status: published
   license: CC-BY-4.0
@@ -62,6 +62,10 @@ A blocked process does not go straight back to running when its input comes: it 
 
 A program and a process are not the same thing: one program opened twice can be two processes, each with its own memory and state.
 
+## Diagrams
+
+![A table of four process states. A ready process waits to run on a processor. A running process runs on the processor now. A blocked process waits for an event, such as input. A terminated process has finished. The second row, running, is marked.](./assets/diagrams/follow-a-process-through-its-states-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Follow a process through its states on Quarry School](https://quarry.school/courses/computer-science-foundations/operating-systems/follow-a-process-through-its-states/)
@@ -73,4 +77,4 @@ A program and a process are not the same thing: one program opened twice can be 
 - **Builds on:** [Trace registers and a memory address](../../computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address.md) — Instructions held in memory and carried out one after another
 - **Comes back in:** [Schedule processes round robin](../../computer-science-foundations/operating-systems/schedule-processes-round-robin.md) — A running process that blocks or finishes
 - **Comes back in:** [Give each process its own memory](../../computer-science-foundations/operating-systems/give-each-process-its-own-memory.md) — A process as a program being run, each with its own memory and state
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Finite automata and regular languages](../../discrete-mathematics/graphs-trees-and-automata/finite-automata-and-regular-languages.md) — Formalizing finite state-transition models as deterministic and nondeterministic finite automata

@@ -56,6 +56,10 @@ A solution of a system of two equations in x and y is an ordered pair (x, y) tha
 
 Checking only one equation. (1, 4) makes x + y = 5 true but not 2x − y = 1, so it is not a solution of the system.
 
+## Diagrams
+
+![The graph of y = −x + 5 for x from −2 to 6, solid, beside y = 2x − 1, dashed.](./assets/diagrams/what-solves-a-system-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [What solves a system on Quarry School](https://quarry.school/courses/college-algebra/systems-of-two-linear-equations/what-solves-a-system/)

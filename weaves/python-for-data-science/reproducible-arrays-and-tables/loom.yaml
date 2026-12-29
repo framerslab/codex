@@ -1,0 +1,10 @@
+slug: reproducible-arrays-and-tables
+title: Reproducible workflows, NumPy, and pandas
+kind: unit
+summary: Structure Python data projects with isolated environments and modular scripts, store numeric
+  datasets in fixed-width NumPy arrays, write element-wise and linear-algebra operations with ufuncs and
+  broadcasting, and select tabular records...
+tags:
+- computing
+- python-for-data-science
+- quarry-school

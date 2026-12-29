@@ -27,10 +27,11 @@ relationships:
   references: []
   seeAlso:
   - mma/punches/slips-and-catches
+  - mma/clinch-and-takedowns/into-the-clinch
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-28'
 ---
 
 # Covers: front and rear
@@ -65,3 +66,4 @@ A common slip is to duck the head into the cover. The manual's notes say not to 
 - **Next in unit:** [Slips and catches against a jab](./slips-and-catches.md)
 - **Builds on:** [The cross](../../mma/punches/the-cross.md) — Covering against a cross
 - **Builds on:** [The hook](../../mma/punches/the-hook.md) — Covering against a hook
+- **Comes back in:** [Into the clinch](../../mma/clinch-and-takedowns/into-the-clinch.md) — Keeping the hands up to cover the face while closing the distance

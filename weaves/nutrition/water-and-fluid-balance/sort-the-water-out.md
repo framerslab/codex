@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Sort the water out
@@ -54,6 +54,10 @@ Losses a person does not notice, through breath and unnoticed through the skin, 
 ## Watch Out
 
 Insensible does not mean small. Breath and skin together lose about 900 milliliters a day, more than half the 1,500 milliliters of urine.
+
+## Diagrams
+
+![A table in three columns, the way out, the kind of loss and liters, with four rows.](./assets/diagrams/sort-the-water-out-picture-1.svg)
 
 ## Connections
 

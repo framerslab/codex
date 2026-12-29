@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-20'
+  lastUpdated: '2026-12-29'
 ---
 
 # What sparring means for your head
@@ -48,10 +48,10 @@ England Boxing's 2026 rule book has all male senior boxers box without head guar
 ## Key Steps
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Before any club session, read the signs in the Knocks to the head lesson again, since England Boxing's 2026 rule book defines sparring as training in which blows reach the target area.
+2. Before any club session, read the signs in the Knocks to the head lesson again.
 3. Ask the club coach which kind of sparring, if any, a session holds, as England Boxing's handbook calls a novice's first sparring a key point for careful coaching.
 4. Ask what the club's governing body requires on head guards: England Boxing's 2026 rule book has male senior boxers compete without them and every other category with them, and USA Boxing's 2026 rule book requires headgear in all divisions of its competitions.
-5. Ask the club coach how the club applies its rule book after a blow to the head in sparring, which England Boxing's 2026 rule book defines as training in which blows reach the target area.
+5. Ask the club coach how the club applies its rule book after a blow to the head in sparring.
 
 ## Watch Out
 

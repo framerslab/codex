@@ -60,6 +60,10 @@ For another amount of the food, count how many servings it is. Multiply the per-
 
 On the sample label, the Calories number is for one serving. One package of food may hold more than one serving. The sample package holds 4 servings, so the whole package is 1,120 calories and not 280. A second trap sits on the front of a package. The FDA notes that fat-free and no added sugars do not mean calorie-free.
 
+## Diagrams
+
+![A table for the FDA’s sample lasagna label. One serving is 1 cup and 280 calories. Two servings are 2 cups and 560 calories. The whole package is four servings and 1,120 calories.](./assets/diagrams/read-the-calories-line-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the Calories line on Quarry School](https://quarry.school/courses/nutrition/calories-and-nutrient-classes/read-the-calories-line/)

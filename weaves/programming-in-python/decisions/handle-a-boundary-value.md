@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/decisions/choose-a-branch
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/decisions/combine-two-conditions
   - programming-in-python/decisions/trace-a-ticket-rule
@@ -61,6 +60,10 @@ Writing `<` where the rule needs `<=` moves one value to the wrong side. With `w
 
 Using a second `if` where the rule needs `elif` is the other common slip. Two separate `if` statements are two separate decisions, and Python tests each one it reaches. With `if weight <= 2:` followed by `if weight <= 10:`, a parcel with a weight of `2` passes both, and the second block replaces the price of `4` with `9`. An `elif` is tested only when every condition above it in the same chain was false.
 
+## Diagrams
+
+![A table of four test weights. A weight of 2 passes the test weight <= 2 and costs 4. A weight of 3 first passes weight <= 10 and costs 9. A weight of 10 also first passes weight <= 10 and costs 9. A weight of 11 passes neither test and costs 15. The rows for the boundary values 2 and 10 are marked.](./assets/diagrams/handle-a-boundary-value-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Handle a boundary value on Quarry School](https://quarry.school/courses/programming-in-python/decisions/handle-a-boundary-value/)
@@ -69,4 +72,3 @@ Using a second `if` where the rule needs `elif` is the other common slip. Two se
 - **Next in unit:** [Combine two conditions](./combine-two-conditions.md)
 - **Builds on:** [Choose a branch](../../programming-in-python/decisions/choose-a-branch.md) — Using `else` for the price when the earlier conditions are false
 - **Comes back in:** [Trace a ticket rule](../../programming-in-python/decisions/trace-a-ticket-rule.md) — Checking which ticket price applies when a strict comparison excludes the age cutoff
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -25,8 +25,7 @@ relationships:
   - computer-science-foundations/reason-with-true-and-false/fill-an-or-table
   - computer-science-foundations/reason-with-true-and-false/negate-a-condition
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates
   - computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder
@@ -34,7 +33,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read a gate's truth table
@@ -62,6 +61,10 @@ An OR gate given 1 and 1 outputs 1. It is the inclusive OR, true when at least o
 
 A gate does not count its inputs: 1 and 1 into an OR gate give 1, not 2. A circuit that adds bits joins several gates, as the half adder and the full adder of the last two lessons do.
 
+## Diagrams
+
+![A table of the four input pairs of two bits A and B with the output of an AND gate. For 0 and 0, the output is 0. For 0 and 1, it is 0. For 1 and 0, it is 0. For 1 and 1, it is 1. The fourth row is marked.](./assets/diagrams/read-a-gates-truth-table-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a gate's truth table on Quarry School](https://quarry.school/courses/computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table/)
@@ -73,4 +76,3 @@ A gate does not count its inputs: 1 and 1 into an OR gate give 1, not 2. A circu
 - **Comes back in:** [Trace a circuit of two gates](../../computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates.md) — The truth tables of the AND and NOT gates
 - **Comes back in:** [Add two bits with a half adder](../../computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder.md) — The AND gate's truth table
 - **Comes back in:** [Hold a bit with a latch](../../computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch.md) — The OR and NOT gates and their truth tables
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

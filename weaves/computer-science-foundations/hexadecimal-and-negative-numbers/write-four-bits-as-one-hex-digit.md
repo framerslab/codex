@@ -22,14 +22,13 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/hexadecimal-and-negative-numbers/read-a-hex-numbers-value
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Write four bits as one hex digit
@@ -57,10 +56,13 @@ Group from the right, not from the left: 101111 is 10 1111, which becomes 0010 1
 
 A and a are the same hex digit: hex is usually written in either upper or lower case, and the case does not change the digit.
 
+## Diagrams
+
+![A table of four groups of four bits with their values and hex digits. 1001 is 9, written 9. 1010 is 10, written A. 1110 is 14, written E. 1111 is 15, written F. The second row, the first letter digit, is marked.](./assets/diagrams/write-four-bits-as-one-hex-digit-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Write four bits as one hex digit on Quarry School](https://quarry.school/courses/computer-science-foundations/hexadecimal-and-negative-numbers/write-four-bits-as-one-hex-digit/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/hexadecimal-and-negative-numbers/write-four-bits-as-one-hex-digit.md)
 - **Next in unit:** [Read a hex number's value](./read-a-hex-numbers-value.md)
 - **Comes back in:** [Read a hex number's value](../../computer-science-foundations/hexadecimal-and-negative-numbers/read-a-hex-numbers-value.md) — Hex digits worth 0 to 15
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

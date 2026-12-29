@@ -1,0 +1,14 @@
+slug: evaluation-and-adaptation
+title: Evaluation and model adaptation
+kind: unit
+summary: 'Measure AI applications rigorously before changing prompts or weights: build golden datasets
+  with deterministic assertions and retrieval metrics, calibrate LLM-as-judge rubrics behind CI regression
+  gates, and choose among prompting, RAG...'
+tags:
+- ai-engineering
+- computing
+- quarry-school
+relationships:
+- targetSlug: tools-agents-and-multimodal
+  type: follows
+  strength: 1.0

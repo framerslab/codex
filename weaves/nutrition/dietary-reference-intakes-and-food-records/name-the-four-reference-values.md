@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the four reference values
@@ -55,6 +55,10 @@ Name the four values the textbook puts under the DRI umbrella: the EAR, the RDA,
 ## Watch Out
 
 Having no UL does not make a nutrient safe in large amounts. The textbook says a nutrient with no known issue in excessive doses is not assigned a UL, but that it is not necessarily safe to consume in large amounts.
+
+## Diagrams
+
+![A table in two columns, value and what it marks, with four rows.](./assets/diagrams/name-the-four-reference-values-picture-1.svg)
 
 ## Connections
 

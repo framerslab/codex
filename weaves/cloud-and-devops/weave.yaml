@@ -1,0 +1,10 @@
+slug: cloud-and-devops
+title: Cloud and DevOps
+kind: course
+description: Design resilient cloud networks, package apps in containers, automate CI/CD and Infrastructure
+  as Code, orchestrate Kubernetes workloads, and run observable, cost-aware systems.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

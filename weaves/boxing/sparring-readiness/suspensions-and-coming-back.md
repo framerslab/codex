@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-20'
+  lastUpdated: '2026-12-29'
 ---
 
 # Medical suspensions and coming back after a knock
@@ -49,9 +49,9 @@ Under both 2026 rule books, England Boxing's and USA Boxing's, a boxer with a me
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. After any blow to the head in a club, tell the coach, since England Boxing's 2026 rule book applies its medical suspensions to a sparring session stopped for blows to the head, and USA Boxing's 2026 rule book applies its measures in training too.
-3. Follow the suspension the ringside doctor sets and then the governing body's concussion protocol, as England Boxing's 2026 rule book and its Sparring Resource both have it.
-4. Do not train or spar while a medical restriction lasts, as England Boxing's 2026 rule book and USA Boxing's 2026 rule book both say.
-5. Read again the Knocks to the head lesson's lines on what to do after a knock, beside the UK guidelines' 2024 update, which rule out competition and training in the first 24 hours after a suspected concussion.
+3. After a knockout, see a doctor as soon as possible, as Boxing Canada's 2016 manual says.
+4. Read again the Knocks to the head lesson's lines on what to do after a knock, beside the UK guidelines' 2024 update, which rule out competition and training in the first 24 hours after a suspected concussion.
+5. Do not train or spar while a medical restriction lasts, as England Boxing's 2026 rule book and USA Boxing's 2026 rule book both say.
 
 ## Watch Out
 

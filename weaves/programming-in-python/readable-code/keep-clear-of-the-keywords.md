@@ -26,14 +26,13 @@ relationships:
   - programming-in-python/organize-a-small-program/import-a-standard-module
   - programming-in-python/lists-and-dictionaries/build-an-ordered-list
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/readable-code/name-things-the-pep-8-way
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Keep clear of the keywords
@@ -60,6 +59,10 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
 
 `True`, `False` and `None` are keywords, with capitals: `true` is an ordinary name.
 
+## Diagrams
+
+![A table of four words. class is a keyword. Class, with a capital C, is not. match is a soft keyword. print is not a keyword: it is the name of a built-in function. The fourth row is marked.](./assets/diagrams/keep-clear-of-the-keywords-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep clear of the keywords on Quarry School](https://quarry.school/courses/programming-in-python/readable-code/keep-clear-of-the-keywords/)
@@ -71,4 +74,3 @@ A keyword, such as `class` or `pass`, cannot be used as an ordinary name; `keywo
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — True and False are the Boolean values
 - **Builds on:** [Import a standard module](../../programming-in-python/organize-a-small-program/import-a-standard-module.md) — `import math` binds `math`, and you write a name from it with `math.` before it
 - **Builds on:** [Build an ordered list](../../programming-in-python/lists-and-dictionaries/build-an-ordered-list.md) — `len(a)` gives the number of items in a list
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

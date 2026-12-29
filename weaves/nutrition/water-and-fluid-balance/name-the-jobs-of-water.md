@@ -27,7 +27,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the jobs of water
@@ -51,7 +51,11 @@ Name water’s job from what it does: carrying substances is transport, hosting 
 
 ## Watch Out
 
-Water regulates temperature by storing heat, a property the textbook calls heat capacity.
+Carrying things is not water’s only job. Water also regulates temperature by storing heat, a property the textbook calls heat capacity.
+
+## Diagrams
+
+![A table in two columns, job and example, with one row for each of four jobs.](./assets/diagrams/name-the-jobs-of-water-picture-1.svg)
 
 ## Connections
 

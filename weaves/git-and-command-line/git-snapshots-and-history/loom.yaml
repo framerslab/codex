@@ -1,0 +1,13 @@
+slug: git-snapshots-and-history
+title: Git snapshots and history
+kind: unit
+summary: Configure Git and SSH keys, record project snapshots across the working tree and staging area,
+  read diffs and commit logs, and list untracked path patterns in .gitignore.
+tags:
+- computing
+- git-and-command-line
+- quarry-school
+relationships:
+- targetSlug: the-unix-shell
+  type: follows
+  strength: 1.0

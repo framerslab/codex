@@ -1,0 +1,14 @@
+slug: infrastructure-as-code-and-immutability
+title: Infrastructure as Code and drift
+kind: unit
+summary: Replace manual cloud console clicks with versioned, declarative Infrastructure as Code, coordinate
+  remote state with locking and drift checks, and instantiate staging and production from shared IaC modules
+  and versioned images.
+tags:
+- cloud-and-devops
+- computing
+- quarry-school
+relationships:
+- targetSlug: ci-cd-and-safe-releases
+  type: follows
+  strength: 1.0

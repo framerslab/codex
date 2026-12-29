@@ -27,7 +27,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the condition linked with too little
@@ -52,6 +52,10 @@ Pair the condition with its vitamin as the textbook does: scurvy with vitamin C,
 ## Watch Out
 
 Thiamin and niacin are both B vitamins, with different conditions. The textbook pairs beriberi with thiamin, B1, and pellagra with niacin, B3.
+
+## Diagrams
+
+![A table in two columns, vitamin and condition, with one row for each of four vitamins.](./assets/diagrams/name-the-condition-linked-with-too-little-picture-1.svg)
 
 ## Connections
 

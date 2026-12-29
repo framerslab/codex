@@ -53,6 +53,10 @@ Match the food to the report's examples: if it is one, take that group; if not, 
 
 Adding vitamins and minerals does not move a food out of group 1. The report keeps flour fortified with iron and folic acid in group 1.
 
+## Diagrams
+
+![A table in two columns, food and its NOVA group, with four rows.](./assets/diagrams/place-a-food-in-its-nova-group-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Place a food in its NOVA group on Quarry School](https://quarry.school/courses/nutrition/highly-processed-foods-and-the-nova-groups/place-a-food-in-its-nova-group/)

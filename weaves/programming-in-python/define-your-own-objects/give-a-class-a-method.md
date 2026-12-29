@@ -26,8 +26,7 @@ relationships:
   - programming-in-python/repeated-work/keep-a-running-total
   - programming-in-python/functions/trace-a-local-name
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/define-your-own-objects/keep-each-objects-own-values
   - programming-in-python/define-your-own-objects/build-a-class-on-another
@@ -62,6 +61,10 @@ A method defined without `self`, such as `def add(n):`, still receives the objec
 
 Inside a method, `packets` alone is not the object's count; write `self.packets`. Python has no shorthand for an object's attributes inside its methods.
 
+## Diagrams
+
+![A table of two method calls on a Seed object named k. In k.add of 2, self is k and n is 2. In k.seeds of 10, self is k and per_packet is 10. The first row is marked.](./assets/diagrams/give-a-class-a-method-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Give a class a method on Quarry School](https://quarry.school/courses/programming-in-python/define-your-own-objects/give-a-class-a-method/)
@@ -76,4 +79,3 @@ Inside a method, `packets` alone is not the object's count; write `self.packets`
 - **Comes back in:** [Keep each object's own values](../../programming-in-python/define-your-own-objects/keep-each-objects-own-values.md) — Calling a method through an object, which becomes `self` inside it
 - **Comes back in:** [Build a class on another](../../programming-in-python/define-your-own-objects/build-a-class-on-another.md) — Calling a method through an object, which becomes `self` inside it
 - **Comes back in:** [Override a method](../../programming-in-python/define-your-own-objects/override-a-method.md) — Calling a method through its class with the object passed as the first argument
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

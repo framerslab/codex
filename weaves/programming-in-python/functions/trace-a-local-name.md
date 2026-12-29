@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/functions/return-a-result
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/functions/compose-two-small-functions
   - programming-in-python/define-your-own-objects/make-an-object-from-a-class
@@ -62,6 +61,10 @@ The common surprise is expecting an assignment inside a function to change a glo
 
 A sharper form of the same slip is a line such as `count = count + 1` inside a function, with `count` assigned only at the margin. The assignment makes `count` local, so the right side asks for a local name that has no value yet, and the program stops with an UnboundLocalError, which is a kind of NameError. Pass the value in as an argument and return the result.
 
+## Diagrams
+
+![A table of two names that are both spelled count. The local count holds 0 inside the function reset and is gone after the call. The global count is not changed inside reset and holds 5 after the call. The row for the global name is marked.](./assets/diagrams/trace-a-local-name-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a local name on Quarry School](https://quarry.school/courses/programming-in-python/functions/trace-a-local-name/)
@@ -72,4 +75,3 @@ A sharper form of the same slip is a line such as `count = count + 1` inside a f
 - **Comes back in:** [Give a class a method](../../programming-in-python/define-your-own-objects/give-a-class-a-method.md) — A name used in a function's body is local when the body assigns it, and is otherwise looked up among the global names
 - **Comes back in:** [Keep clear of the keywords](../../programming-in-python/readable-code/keep-clear-of-the-keywords.md) — Python looks a name up among local, then global, then built-in names
 - **Comes back in:** [Name things the PEP 8 way](../../programming-in-python/readable-code/name-things-the-pep-8-way.md) — A function reading a name bound at the top level of the file
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

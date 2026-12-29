@@ -58,6 +58,10 @@ In each ± form, keep the one sign the function has in the quadrant where [[t|2]
 
 Taking the sign from the quadrant of t instead of [[t|2]]. With cos t = −[[7|25]] and π < t < [[3π|2]], t is in Quadrant III, where sine is negative, so it is tempting to write sin [[t|2]] = −[[4|5]]. But the formula gives the sine of [[t|2]], which lies between [[π|2]] and [[3π|4]], in Quadrant II, where sine is positive: sin [[t|2]] = [[4|5]]. Halve the bounds and name the quadrant of [[t|2]] before any arithmetic.
 
+## Diagrams
+
+![The unit circle with the point t/2 = 150° at 150° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-half-angle-formulas-and-the-sign-of-the-answer-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The half-angle formulas and the sign of the answer on Quarry School](https://quarry.school/courses/trigonometry/double-angle-and-half-angle-formulas/the-half-angle-formulas-and-the-sign-of-the-answer/)

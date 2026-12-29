@@ -25,14 +25,13 @@ relationships:
   - programming-in-python/records-in-a-collection/unpack-a-pair
   - programming-in-python/lists-and-dictionaries/build-an-ordered-list
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/records-in-a-collection/sort-numbers-and-strings
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Keep an index with enumerate
@@ -59,6 +58,10 @@ When `start` is left out, the first count is 0: a list numbered for people then 
 
 The count comes first and the item second: `for name, i in enumerate(crops):` puts the numbers in `name`.
 
+## Diagrams
+
+![A table of the three passes of a loop over enumerate of kale, pea and leek. Pass 1 gives i 0 and name kale. Pass 2 gives i 1 and name pea. Pass 3 gives i 2 and name leek. The first row is marked.](./assets/diagrams/keep-an-index-with-enumerate-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep an index with enumerate on Quarry School](https://quarry.school/courses/programming-in-python/records-in-a-collection/keep-an-index-with-enumerate/)
@@ -68,4 +71,3 @@ The count comes first and the item second: `for name, i in enumerate(crops):` pu
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — A for loop that gives its name each item of a sequence in turn
 - **Builds on:** [Unpack a pair](../../programming-in-python/records-in-a-collection/unpack-a-pair.md) — Unpacking a pair into two names
 - **Builds on:** [Build an ordered list](../../programming-in-python/lists-and-dictionaries/build-an-ordered-list.md) — A list's indexes, counted from 0
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

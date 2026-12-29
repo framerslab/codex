@@ -54,6 +54,10 @@ Work out a BMI as the textbook does: weight in kilograms divided by height in me
 
 Square the height before dividing, not after. Dividing 70 by 1.75 alone gives 40, which is not a BMI.
 
+## Diagrams
+
+![A table in two columns, step and value, with four rows.](./assets/diagrams/work-out-a-body-mass-index-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Work out a body mass index on Quarry School](https://quarry.school/courses/nutrition/body-weight-and-its-measures/work-out-a-body-mass-index/)

@@ -1,0 +1,14 @@
+slug: optimization-regularization-and-normalization
+title: Optimization, regularization, and normalization
+kind: unit
+summary: Navigate ill-conditioned loss surfaces with momentum and AdamW, vary learning rates with schedules
+  and cap gradient norms with clipping, modify training capacity and targets with weight decay, inverted
+  dropout, and label smoothing, and...
+tags:
+- computing
+- deep-learning
+- quarry-school
+relationships:
+- targetSlug: neural-foundations-and-backpropagation
+  type: follows
+  strength: 1.0

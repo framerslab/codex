@@ -54,6 +54,10 @@ Ask whether the body can make the amino acid: if it cannot, at all or in suffici
 
 Nonessential does not mean unneeded. The textbook says the body needs all twenty amino acids; nonessential only means the body can make them.
 
+## Diagrams
+
+![A table in two columns, kind of amino acid and how many, with three rows.](./assets/diagrams/name-the-essential-amino-acids-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the essential amino acids on Quarry School](https://quarry.school/courses/nutrition/protein-quality-and-protein-needs/name-the-essential-amino-acids/)

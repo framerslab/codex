@@ -26,12 +26,12 @@ relationships:
   - programming-in-python/functions/give-a-repeated-task-a-name
   - programming-in-python/functions/trace-a-local-name
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/define-your-own-objects/give-a-class-a-method
   - programming-in-python/define-your-own-objects/keep-each-objects-own-values
   - programming-in-python/define-your-own-objects/build-a-class-on-another
+  - data-structures-and-algorithms/complexity-and-linear-structures/dynamic-arrays-linked-lists-and-two-pointers
 publishing:
   status: published
   license: CC-BY-4.0
@@ -62,6 +62,10 @@ A printed form for a seed packet has blanks for a name and a count; each packet 
 
 Inside `__init__`, `name = name` without `self.` sets nothing on the object; only `self.name = name` makes the attribute.
 
+## Diagrams
+
+![A table of three expressions. kale.name is the string kale. kale.packets is 3. pea.packets is 12, because pea is a separate object made from the same class. The third row is marked.](./assets/diagrams/make-an-object-from-a-class-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Make an object from a class on Quarry School](https://quarry.school/courses/programming-in-python/define-your-own-objects/make-an-object-from-a-class/)
@@ -73,4 +77,4 @@ Inside `__init__`, `name = name` without `self.` sets nothing on the object; onl
 - **Comes back in:** [Give a class a method](../../programming-in-python/define-your-own-objects/give-a-class-a-method.md) — An object made from a class, with attributes stored on it
 - **Comes back in:** [Keep each object's own values](../../programming-in-python/define-your-own-objects/keep-each-objects-own-values.md) — `__init__` storing values on each new object through `self`, and a name read on an object looked for on the object, then in its class
 - **Comes back in:** [Build a class on another](../../programming-in-python/define-your-own-objects/build-a-class-on-another.md) — Calling a class runs `__init__`, and a name is looked up on the object, then in its class, and a name found on neither raises an AttributeError
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Arrays, linked lists and two pointers](../../data-structures-and-algorithms/complexity-and-linear-structures/dynamic-arrays-linked-lists-and-two-pointers.md) — Instantiates Node objects from a custom Python class to link values by reference.

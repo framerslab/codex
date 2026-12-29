@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # Uppercuts to the body
@@ -49,7 +49,7 @@ Boxing Australia's manual throws the rip with a slight bend of the knees, a move
 ## Key Steps
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Stand in your guard facing a mirror, and throw each uppercut slowly into the air, with no bag.
+2. Stand in your guard facing a mirror, and throw each uppercut slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique.
 3. Bend your knees slightly and move off the center line.
 4. Turn the lead palm up, keep the elbow bent, and send the fist up on a diagonal toward the pictured opponent's body as your hips twist.
 5. Keep your rear arm up and firm, and your chin behind your shoulder.

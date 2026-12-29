@@ -59,6 +59,10 @@ Two steps multiply or divide by 1,000,000. Keep the amount tied to the same serv
 
 Copying 1.25 mg as 1.25 mcg makes the recorded mass one thousandth of the original. When you switch from mg to mcg, the smaller unit takes a larger number to describe the same mass. If the number shrinks, check the arrow and use multiplication for that step.
 
+## Diagrams
+
+![The tiles read 0.00125 g, 1.25 mg and 1,250 mcg from left to right. At each step right multiply by 1,000. At each step left divide by 1,000.](./assets/diagrams/read-grams-milligrams-and-micrograms-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read grams, milligrams and micrograms on Quarry School](https://quarry.school/courses/nutrition/food-nutrients-and-measurements/read-grams-milligrams-and-micrograms/)

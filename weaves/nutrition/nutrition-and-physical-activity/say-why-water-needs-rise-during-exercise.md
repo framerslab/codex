@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Say why water needs rise during exercise
@@ -53,6 +53,10 @@ Account for water during exercise by its losses: evaporation and sweat raise the
 ## Watch Out
 
 Sweat is not only water. The textbook says it also carries away sodium, potassium, calcium and magnesium, and that sodium losses are larger in long endurance exercise such as a marathon or triathlon.
+
+## Diagrams
+
+![A table in two columns, job and what, with four rows.](./assets/diagrams/say-why-water-needs-rise-during-exercise-picture-1.svg)
 
 ## Connections
 

@@ -55,6 +55,10 @@ Find what each food lacks, then pair it with a food that is not low in the same 
 
 Complementary foods need not share a plate. The textbook says they can be eaten at different times, as long as both are eaten within the same day.
 
+## Diagrams
+
+![A table in three columns, food, amino acids it lacks and its complement, with three rows.](./assets/diagrams/pair-complementary-proteins-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Pair complementary proteins on Quarry School](https://quarry.school/courses/nutrition/protein-quality-and-protein-needs/pair-complementary-proteins/)

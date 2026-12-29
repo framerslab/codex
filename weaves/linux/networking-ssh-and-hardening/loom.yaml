@@ -1,0 +1,14 @@
+slug: networking-ssh-and-hardening
+title: Networking, SSH, and hardening
+kind: unit
+summary: Inspect Linux network interfaces, routing tables, and DNS resolution, diagnose listening ports
+  and HTTP/TLS endpoints with ss and curl, and configure remote host access using Ed25519 SSH keys, tunnels,
+  sshd settings, and ufw or nftables...
+tags:
+- computing
+- linux
+- quarry-school
+relationships:
+- targetSlug: editors-text-and-shell-scripts
+  type: follows
+  strength: 1.0

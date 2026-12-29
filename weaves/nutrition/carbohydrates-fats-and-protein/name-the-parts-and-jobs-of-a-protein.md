@@ -54,6 +54,10 @@ Name a protein’s job from what it does: give structure, carry out a chemical r
 
 Cooking changes a protein’s folded shape, and its amino acids stay. The textbook describes a protein that unravels completely as a long strand of amino acids again. With its shape changed, a protein can stop doing its job.
 
+## Diagrams
+
+![A table in two columns, job and example protein, with one row for each of four jobs.](./assets/diagrams/name-the-parts-and-jobs-of-a-protein-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the parts and jobs of a protein on Quarry School](https://quarry.school/courses/nutrition/carbohydrates-fats-and-protein/name-the-parts-and-jobs-of-a-protein/)

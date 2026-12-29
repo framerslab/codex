@@ -27,13 +27,12 @@ relationships:
   - programming-in-python/lists-and-dictionaries/count-repeated-labels
   - programming-in-python/files-and-tables/open-and-close-a-text-file
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-02'
+  lastUpdated: '2026-12-29'
 ---
 
 # Write a summary CSV
@@ -62,6 +61,10 @@ Opening the output file without `newline=""` can put an extra `\r` into each lin
 
 A row is any iterable of strings or numbers, and a string is an iterable of its characters, so `writer.writerow("kale,7")` writes each character as a field of its own. Pass a list.
 
+## Diagrams
+
+![A table of three lists and the lines they become. The header list becomes variety,packets. The list of kale and the number 7 becomes kale,7. The list of basil and 12 becomes basil,12. The kale row is marked.](./assets/diagrams/write-a-summary-csv-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Write a summary CSV on Quarry School](https://quarry.school/courses/programming-in-python/files-and-tables/write-a-summary-csv/)
@@ -70,4 +73,3 @@ A row is any iterable of strings or numbers, and a string is an iterable of its 
 - **Builds on:** [Read CSV rows](../../programming-in-python/files-and-tables/read-csv-rows.md) — Reading the written rows back with csv.reader
 - **Builds on:** [Count repeated labels](../../programming-in-python/lists-and-dictionaries/count-repeated-labels.md) — Building a dictionary of totals for the summary
 - **Builds on:** [Open and close a text file](../../programming-in-python/files-and-tables/open-and-close-a-text-file.md) — Opening the output file with "w" inside a with block
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

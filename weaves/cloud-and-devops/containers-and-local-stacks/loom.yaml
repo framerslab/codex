@@ -1,0 +1,14 @@
+slug: containers-and-local-stacks
+title: Containers and local stacks
+kind: unit
+summary: Understand how Linux namespaces, cgroups, and layered images package reproducible software while
+  sharing the host kernel, write lean non-root multi-stage Dockerfiles, and wire multi-container stacks
+  with networks, health checks, and...
+tags:
+- cloud-and-devops
+- computing
+- quarry-school
+relationships:
+- targetSlug: cloud-foundations-and-networking
+  type: follows
+  strength: 1.0

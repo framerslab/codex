@@ -55,6 +55,10 @@ Use the front of these packages to answer **What food is this?** Use the label e
 
 If you write **Iron** as the food name, check the package front. The name there is **Cinnamon Oat Cup**. A 50 g serving is 50 g of the food. The two rows give only the protein and iron amounts for that serving.
 
+## Diagrams
+
+![The front of a fictional Cinnamon Oat Cup sits beside a label excerpt. Its serving is 50 g, with 5 g of protein and 2 mg of iron per serving.](./assets/diagrams/distinguish-food-from-nutrient-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Distinguish a food from a nutrient on Quarry School](https://quarry.school/courses/nutrition/food-nutrients-and-measurements/distinguish-food-from-nutrient/)

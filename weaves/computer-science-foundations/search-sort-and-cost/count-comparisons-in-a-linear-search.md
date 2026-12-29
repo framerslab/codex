@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search
   - computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles
@@ -58,10 +57,13 @@ A linear search that stops early cannot say not found. If you check three cards 
 
 When the target appears twice, the search stops at the first one. In the row `6 2 8 2 5`, a search for 2 stops at position 2 after two comparisons and never reaches the second 2.
 
+## Diagrams
+
+![A table of three linear searches of the row 7 3 9 4. The target 7 takes 1 comparison and is found at position 1. The target 9 takes 3 comparisons and is found at position 3. The target 5 takes 4 comparisons and is not found. The row for 5 is marked.](./assets/diagrams/count-comparisons-in-a-linear-search-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Count comparisons in a linear search on Quarry School](https://quarry.school/courses/computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search.md)
 - **Next in unit:** [Keep a sorted interval for binary search](./keep-a-sorted-interval-for-binary-search.md)
 - **Comes back in:** [Compare work as the collection doubles](../../computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles.md) — Using the linear-search comparison count for each input size
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

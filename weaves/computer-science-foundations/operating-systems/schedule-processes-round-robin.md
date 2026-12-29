@@ -26,8 +26,7 @@ relationships:
   - computer-science-foundations/operating-systems/follow-a-process-through-its-states
   - computer-science-foundations/operating-systems/say-what-an-operating-system-does
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/operating-systems/give-each-process-its-own-memory
 publishing:
@@ -61,6 +60,10 @@ A process that needs less than a slice does not keep the processor for the whole
 
 Round robin gives no priority: a short process does not jump the queue, and P2 waits for P1's first slice even though it needs only one slice itself.
 
+## Diagrams
+
+![A table of three processes that all arrive at time 0, scheduled round robin with slices of 100 milliseconds in the order P1, P2, P3. P1 needs 250 milliseconds of processor time and finishes at 500. P2 needs 100 and finishes at 200. P3 needs 150 and finishes at 450. The first row is marked.](./assets/diagrams/schedule-processes-round-robin-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Schedule processes round robin on Quarry School](https://quarry.school/courses/computer-science-foundations/operating-systems/schedule-processes-round-robin/)
@@ -70,4 +73,3 @@ Round robin gives no priority: a short process does not jump the queue, and P2 w
 - **Builds on:** [Interleave two ready tasks](../../computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks.md) — A context switch between tasks
 - **Builds on:** [Follow a process through its states](../../computer-science-foundations/operating-systems/follow-a-process-through-its-states.md) — A running process that blocks or finishes
 - **Builds on:** [Say what an operating system does](../../computer-science-foundations/operating-systems/say-what-an-operating-system-does.md) — The operating system sharing processor time so that no program takes over the computer
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

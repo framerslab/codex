@@ -1,0 +1,10 @@
+slug: cloud-foundations-and-networking
+title: Cloud foundations and networking
+kind: unit
+summary: Learn how cloud providers divide responsibility across service models and physical fault domains,
+  then design isolated virtual networks with CIDR subnets, routing tables, DNS, load balancers, and TLS
+  termination.
+tags:
+- cloud-and-devops
+- computing
+- quarry-school

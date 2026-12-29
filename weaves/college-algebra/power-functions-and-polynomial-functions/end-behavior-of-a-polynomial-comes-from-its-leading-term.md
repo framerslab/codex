@@ -91,6 +91,10 @@ Taking the first term on the page as the leading term. In f(x) = 6 + 2x − x^{4
 
 For degree one or more, far from zero, the term with the highest power wins. Its size grows so fast that the other terms cannot keep up. So a polynomial's ends behave like its leading term alone. The leading term is the one with the highest power, wherever it is written. For fifty x squared minus x cubed plus one hundred, the leading term is negative x cubed. Its right arm goes down, and since three is odd, its left arm goes up. Near zero, and even at some larger inputs, the other terms can still win, so use the leading term to predict the ends.
 
+## Diagrams
+
+![The graph of y = (x − 2)³ + 3 for x from −30 to 30, solid, beside y = x³, dashed.](./assets/diagrams/end-behavior-of-a-polynomial-comes-from-its-leading-term-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [End behavior of a polynomial comes from its leading term on Quarry School](https://quarry.school/courses/college-algebra/power-functions-and-polynomial-functions/end-behavior-of-a-polynomial-comes-from-its-leading-term/)

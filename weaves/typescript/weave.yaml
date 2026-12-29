@@ -1,0 +1,10 @@
+slug: typescript
+title: TypeScript Programming
+kind: course
+description: 'Build reliable software with TypeScript: structural typing, narrowing, generics, mapped
+  and conditional types, tsconfig, declaration files, and runtime boundary validation.'
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

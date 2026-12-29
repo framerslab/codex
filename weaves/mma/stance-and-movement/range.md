@@ -29,6 +29,7 @@ relationships:
   references: []
   seeAlso:
   - mma/stance-and-movement/fitness-for-mma
+  - mma/clinch-and-takedowns/the-clinch
 publishing:
   status: published
   license: CC-BY-4.0
@@ -67,3 +68,4 @@ A common slip is to lean the head forward to reach instead of stepping. The manu
 - **Next in unit:** [Fitness for MMA](./fitness-for-mma.md)
 - **Builds on:** [The fighting stance](../../mma/stance-and-movement/the-fighting-stance.md) — Keeping the head above the hips while changing range, as the stance sets it
 - **Builds on:** [Footwork in four directions](../../mma/stance-and-movement/footwork.md) — Keeping the stance while moving through footwork to control range
+- **Comes back in:** [The clinch](../../mma/clinch-and-takedowns/the-clinch.md) — Placing the clinch among the four fighting ranges after closing the distance

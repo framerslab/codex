@@ -23,14 +23,13 @@ relationships:
   - computer-science-foundations/logic-gates-and-an-adder/build-other-gates-from-nand
   - computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Add two bits with a half adder
@@ -58,6 +57,10 @@ An OR gate in place of XOR gives a wrong sum bit for 1 + 1: OR outputs 1, but th
 
 The carry is not part of this place's bit. It goes to the place on the left, as the 1 carried in column addition does.
 
+## Diagrams
+
+![A table of the four input pairs of A and B with the half adder's carry C and sum S. For 0 and 0, C is 0 and S is 0. For 0 and 1, C is 0 and S is 1. For 1 and 0, C is 0 and S is 1. For 1 and 1, C is 1 and S is 0, which reads 10, two. The fourth row is marked.](./assets/diagrams/add-two-bits-with-a-half-adder-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Add two bits with a half adder on Quarry School](https://quarry.school/courses/computer-science-foundations/logic-gates-and-an-adder/add-two-bits-with-a-half-adder/)
@@ -66,4 +69,3 @@ The carry is not part of this place's bit. It goes to the place on the left, as 
 - **Next in unit:** [Add two numbers with full adders](./add-two-numbers-with-full-adders.md)
 - **Builds on:** [Read a gate's truth table](../../computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table.md) — The AND gate's truth table
 - **Comes back in:** [Add two numbers with full adders](../../computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders.md) — A half adder's sum bit and carry bit
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

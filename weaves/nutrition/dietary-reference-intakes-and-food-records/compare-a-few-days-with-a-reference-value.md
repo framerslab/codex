@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-06'
+  lastUpdated: '2026-12-29'
 ---
 
 # Compare a few days with a reference value
@@ -53,6 +53,10 @@ In a made-up record, add the days' shares, divide by the number of days, and com
 ## Watch Out
 
 A single day is not the average. Day 1's 40 percent is below the range of 45 to 65, while the three-day average of 51 percent is inside it; the textbook says the values are meant for average intake over time.
+
+## Diagrams
+
+![A table in two columns, day and carbohydrate share in percent of calories, with four rows.](./assets/diagrams/compare-a-few-days-with-a-reference-value-picture-1.svg)
 
 ## Connections
 

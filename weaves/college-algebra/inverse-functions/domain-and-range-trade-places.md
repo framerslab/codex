@@ -91,6 +91,10 @@ Writing the domain of f again as the domain of f^{−1}. The two lists trade pla
 
 When a function is one-to-one, so no two inputs share an output, its outputs become the inputs of its inverse, and its inputs become the outputs. Picture a coat check. The coats the counter accepts are its domain. The tickets it hands out are its range. When the counter runs backward, it takes only the tickets it handed out and gives back coats. So the two lists trade places. For f, take the square root of the whole quantity x minus two, then add one. It takes inputs of two or more and gives outputs of one or more. So f inverse takes inputs of one or more and gives outputs of two or more.
 
+## Diagrams
+
+![A mapping diagram: 1 goes to 5, 2 goes to 7 and 3 goes to 9. It is a function.](./assets/diagrams/domain-and-range-trade-places-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Domain and range trade places on Quarry School](https://quarry.school/courses/college-algebra/inverse-functions/domain-and-range-trade-places/)

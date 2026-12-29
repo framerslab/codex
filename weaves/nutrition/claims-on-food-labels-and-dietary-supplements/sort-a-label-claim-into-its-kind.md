@@ -55,6 +55,10 @@ Read what the claim names: a substance and reduced risk of a disease or conditio
 
 A number on a label can become a claim. FDA says "200 mg of sodium" may state the amount, but "only 200 mg of sodium" implies the level is low, so the food must meet the definition of low or say that it does not.
 
+## Diagrams
+
+![A table in two columns, example statement and its kind, with three rows.](./assets/diagrams/sort-a-label-claim-into-its-kind-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort a label claim into its kind on Quarry School](https://quarry.school/courses/nutrition/claims-on-food-labels-and-dietary-supplements/sort-a-label-claim-into-its-kind/)

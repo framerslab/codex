@@ -1,0 +1,10 @@
+slug: graphs-trees-and-automata
+title: Graphs, trees, and automata
+kind: unit
+summary: 'Networks, hierarchies, schedules, and parsers all share one mathematical language: vertices
+  linked by edges and states linked by transitions. This unit covers graph representations, the handshaking
+  lemma, Euler and Hamiltonian paths...'
+tags:
+- discrete-mathematics
+- mathematics
+- quarry-school

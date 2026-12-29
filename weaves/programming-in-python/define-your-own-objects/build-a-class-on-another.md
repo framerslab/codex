@@ -25,8 +25,7 @@ relationships:
   - programming-in-python/define-your-own-objects/make-an-object-from-a-class
   - programming-in-python/decisions/ask-a-true-or-false-question
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/define-your-own-objects/override-a-method
 publishing:
@@ -59,6 +58,10 @@ Inheritance goes one way: a derived class has its base's methods, but the base c
 
 `isinstance(basil, Seed)` is True even though basil was made by Herb; ask `isinstance(basil, Herb)` to know it is a Herb.
 
+## Diagrams
+
+![A table of three names looked up on the Herb object basil. basil.name is found on the object. basil.add is found in Seed, the base class. basil.cuttings is found in Herb. The second row is marked.](./assets/diagrams/build-a-class-on-another-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Build a class on another on Quarry School](https://quarry.school/courses/programming-in-python/define-your-own-objects/build-a-class-on-another/)
@@ -69,4 +72,3 @@ Inheritance goes one way: a derived class has its base's methods, but the base c
 - **Builds on:** [Make an object from a class](../../programming-in-python/define-your-own-objects/make-an-object-from-a-class.md) — Calling a class runs `__init__`, and a name is looked up on the object, then in its class, and a name found on neither raises an AttributeError
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — A question Python works out gives back one of the two Boolean values, `True` or `False`
 - **Comes back in:** [Override a method](../../programming-in-python/define-your-own-objects/override-a-method.md) — Looking a name up in the derived class and then in its base class
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

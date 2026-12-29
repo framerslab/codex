@@ -61,6 +61,10 @@ For b > 0 and b ≠ 1, f(x) = log_{b} x has domain x > 0, range all real numbers
 
 Taking the domain as x > 0 for every logarithm. The condition is on the inside: log (x + 4) is defined for x > −4, and log (5 − x) for x < 5.
 
+## Diagrams
+
+![The graph of y = log₂ x for x from −4 to 8, solid, beside y = 2^x, dashed.](./assets/diagrams/the-logarithmic-function-its-domain-and-its-graph-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The logarithmic function, its domain and its graph on Quarry School](https://quarry.school/courses/college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph/)

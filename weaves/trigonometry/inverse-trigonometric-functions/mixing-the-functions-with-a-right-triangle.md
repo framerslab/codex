@@ -58,6 +58,10 @@ For an expression such as cos(arcsin a): let θ = arcsin a, the principal value;
 
 Drawing every triangle in Quadrant I. A negative input moves the inside angle: to Quadrant IV for the inverse sine and the inverse tangent, to Quadrant II for the inverse cosine, and one leg turns negative. An input of −1 to the inverse sine or cosine puts the angle on an axis instead, where no triangle forms; read that answer from the unit circle. Skip this and you get the right size with the wrong sign: [[12|5]] instead of −[[12|5]] for tan(arccos(−[[5|13]])). Decide the quadrant before you draw anything.
 
+## Diagrams
+
+![A right triangle with the angle θ, its opposite side 3, its adjacent side ? and its hypotenuse 5, with the opposite side and hypotenuse highlighted.](./assets/diagrams/mixing-the-functions-with-a-right-triangle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Mixing the functions with a right triangle on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/mixing-the-functions-with-a-right-triangle/)

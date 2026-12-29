@@ -55,6 +55,10 @@ Ask where the food goes: managed composting, which needs oxygen, turns it into c
 
 Food in a landfill does not become compost. The EPA says its nutrients never return to the soil.
 
+## Diagrams
+
+![A table in two columns, pathway and what it produces, with two rows.](./assets/diagrams/tell-composting-from-landfilling-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell composting from landfilling on Quarry School](https://quarry.school/courses/nutrition/wasted-food-and-sustainable-food-systems/tell-composting-from-landfilling/)

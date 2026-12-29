@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name who oversees the food supply
@@ -53,6 +53,10 @@ Name the agency by the job: meat, poultry and processed egg products go to the U
 ## Watch Out
 
 The FDA does not oversee every food alone. The textbook says the USDA in particular oversees meat, poultry and processed egg products.
+
+## Diagrams
+
+![A table in two columns, agency and its job, with four rows.](./assets/diagrams/name-who-oversees-the-food-supply-picture-1.svg)
 
 ## Connections
 

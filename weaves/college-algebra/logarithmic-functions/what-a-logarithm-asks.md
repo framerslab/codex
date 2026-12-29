@@ -31,6 +31,7 @@ relationships:
   - college-algebra/properties-of-logarithms/the-power-rule
   - college-algebra/exponential-and-logarithmic-equations/solve-a-logarithmic-equation
   - college-algebra/exponential-and-logarithmic-inequalities/logarithmic-inequalities
+  - statistics/regression-and-anova/residuals-r-squared-and-regression-inference
 publishing:
   status: published
   license: CC-BY-4.0
@@ -60,6 +61,10 @@ For b > 0, b ≠ 1 and x > 0: log_{b} x = y means exactly b^{y} = x.
 
 Swapping the parts. log_{2} 8 = 3 is 2³ = 8, not 3² = 8 or 8³ = 2. The base of the logarithm is the base of the power, and the logarithm's value is the exponent.
 
+## Diagrams
+
+![A table of the inputs y and the outputs 2^y: −2 gives 1/4, −1 gives 1/2, 0 gives 1, 1 gives 2, 2 gives 4 and 3 gives 8.](./assets/diagrams/what-a-logarithm-asks-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [What a logarithm asks on Quarry School](https://quarry.school/courses/college-algebra/logarithmic-functions/what-a-logarithm-asks/)
@@ -73,3 +78,4 @@ Swapping the parts. log_{2} 8 = 3 is 2³ = 8, not 3² = 8 or 8³ = 2. The base o
 - **Comes back in:** [The power rule](../../college-algebra/properties-of-logarithms/the-power-rule.md) — Reading a logarithm as an exponent
 - **Comes back in:** [Solve a logarithmic equation](../../college-algebra/exponential-and-logarithmic-equations/solve-a-logarithmic-equation.md) — Rewriting a logarithm in exponential form
 - **Comes back in:** [Logarithmic inequalities](../../college-algebra/exponential-and-logarithmic-inequalities/logarithmic-inequalities.md) — Reading the logarithm as the inverse of the exponential
+- **Comes back in:** [Residuals, R² and regression inference](../../statistics/regression-and-anova/residuals-r-squared-and-regression-inference.md) — Taking base-10 logarithms to linearize exponential growth and exponentiating to back-transform predictions.

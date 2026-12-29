@@ -1,0 +1,10 @@
+slug: tokenization-embeddings-and-attention-mechanics
+title: Tokenization, embeddings, and attention mechanics
+kind: unit
+summary: Convert raw UTF-8 strings into integer token IDs and dense embedding vectors, derive causal multi-head
+  scaled dot-product attention, encode sequence order with RoPE and ALiBi, and assemble a modern Pre-RMSNorm
+  SwiGLU transformer block.
+tags:
+- computing
+- quarry-school
+- transformers-and-llms

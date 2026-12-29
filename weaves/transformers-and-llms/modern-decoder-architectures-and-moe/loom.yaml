@@ -1,0 +1,14 @@
+slug: modern-decoder-architectures-and-moe
+title: Modern decoder architectures and Mixture of Experts
+kind: unit
+summary: Compare encoder-only, encoder-decoder, and decoder-only attention masks, derive Grouped-Query
+  Attention and tiled online-softmax FlashAttention, analyze Sparse Mixture-of-Experts routing and load-balancing
+  losses, and integrate vision...
+tags:
+- computing
+- quarry-school
+- transformers-and-llms
+relationships:
+- targetSlug: tokenization-embeddings-and-attention-mechanics
+  type: follows
+  strength: 1.0

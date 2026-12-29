@@ -25,14 +25,14 @@ relationships:
   - computer-science-foundations/encryption-and-security/break-a-weak-cipher
   - computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/encryption-and-security/store-a-password-as-a-salted-hash
+  - discrete-mathematics/number-theory-and-modular-arithmetic/euler-totient-fermat-and-rsa
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-09'
+  lastUpdated: '2026-12-29'
 ---
 
 # Share a key or publish one
@@ -60,6 +60,10 @@ Bob encrypts with Alice's public key, not his own: a message encrypted with Bob'
 
 A public key is not a secret to protect, and publishing it is the point; the key that must never be sent or shown is the private key.
 
+## Diagrams
+
+![A table comparing symmetric and public key encryption. Symmetric encryption encrypts and decrypts with one shared key, which both sides keep secret. Public key encryption encrypts with the receiver's public key and decrypts with the receiver's private key, and only the private key is kept secret, by the receiver. The last row, what is kept secret, is marked.](./assets/diagrams/share-a-key-or-publish-one-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Share a key or publish one on Quarry School](https://quarry.school/courses/computer-science-foundations/encryption-and-security/share-a-key-or-publish-one/)
@@ -67,4 +71,4 @@ A public key is not a secret to protect, and publishing it is the point; the key
 - **Previous in unit:** [Break a weak cipher](./break-a-weak-cipher.md)
 - **Next in unit:** [Store a password as a salted hash](./store-a-password-as-a-salted-hash.md)
 - **Builds on:** [Encrypt with a Caesar cipher](../../computer-science-foundations/encryption-and-security/encrypt-with-a-caesar-cipher.md) — A key that encrypts and decrypts a message
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Euler's totient, Fermat, and RSA](../../discrete-mathematics/number-theory-and-modular-arithmetic/euler-totient-fermat-and-rsa.md) — Connecting public-key encryption concepts to the concrete modular arithmetic equations of RSA

@@ -1,0 +1,14 @@
+slug: data-models-auth-and-access
+title: Data models, auth, and access control
+kind: unit
+summary: Choose between relational and document storage, evolve JSON and Protobuf schemas across rolling
+  deploys, hash passwords with Argon2id, manage HttpOnly sessions, rotate JWT refresh tokens, implement
+  OAuth 2.0 PKCE, and enforce server-side...
+tags:
+- backend-development
+- computing
+- quarry-school
+relationships:
+- targetSlug: http-and-rest-api-design
+  type: follows
+  strength: 1.0

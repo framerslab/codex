@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Keep food out of the danger zone
@@ -54,6 +54,10 @@ Check the temperature first: above 90°F the limit out of refrigeration is 1 hou
 ## Watch Out
 
 Doubling is fast, not slow. The service says bacteria in the danger zone can double in number in as little as 20 minutes, so in 1 hour they can double as many as three times.
+
+## Diagrams
+
+![A table in two columns, what and the limit, with four rows.](./assets/diagrams/keep-food-out-of-the-danger-zone-picture-1.svg)
 
 ## Connections
 

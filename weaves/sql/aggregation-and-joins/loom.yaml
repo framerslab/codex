@@ -1,0 +1,13 @@
+slug: aggregation-and-joins
+title: Aggregation and joins
+kind: unit
+summary: Summarize grouped rows with aggregate functions, GROUP BY, HAVING, and conditional CASE expressions,
+  then combine tables with INNER, OUTER, self-joins, anti-joins, and set operations.
+tags:
+- computing
+- quarry-school
+- sql
+relationships:
+- targetSlug: querying-and-filtering-tables
+  type: follows
+  strength: 1.0

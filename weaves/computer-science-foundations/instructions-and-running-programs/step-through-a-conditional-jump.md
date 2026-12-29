@@ -25,8 +25,7 @@ relationships:
   - computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address
   - computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks
 publishing:
@@ -60,6 +59,10 @@ JUMPZERO tests A, not a cell. Cell 13 still holds 2 when the program halts, beca
 
 Moving the test after the SUB makes a counter that starts at 0 lose 1 before it is ever tested. Instructions run in the order of their cells, except where a jump writes a new address into the PC.
 
+## Diagrams
+
+![A table of the countdown program. Cell 0 holds LOAD 13, which puts the counter in A. Cell 1 holds JUMPZERO 4, which sends the program to the HALT in cell 4 when A is 0. Cell 2 holds SUB 14, which takes 1 away. Cell 3 holds JUMP 1, which goes back to the test. The table shows cells 0 to 3 only. The JUMPZERO row is marked.](./assets/diagrams/step-through-a-conditional-jump-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Step through a conditional jump on Quarry School](https://quarry.school/courses/computer-science-foundations/instructions-and-running-programs/step-through-a-conditional-jump/)
@@ -68,4 +71,3 @@ Moving the test after the SUB makes a counter that starts at 0 lose 1 before it 
 - **Next in unit:** [Interleave two ready tasks](./interleave-two-ready-tasks.md)
 - **Builds on:** [Trace registers and a memory address](../../computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address.md) — Tracing the fetch cycle and moving the PC on at each fetch
 - **Builds on:** [Explain when a repetition ends](../../computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends.md) — A loop that repeats its steps until a stopping test is met
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

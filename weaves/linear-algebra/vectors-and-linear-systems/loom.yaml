@@ -1,0 +1,10 @@
+slug: vectors-and-linear-systems
+title: Vectors and linear systems
+kind: unit
+summary: 'Linear algebra begins with two linked objects: vectors that combine by scaling and adding, and
+  systems of linear equations that ask which combination hits a target. This unit builds vector operations,
+  dot and cross products, and planes in...'
+tags:
+- linear-algebra
+- mathematics
+- quarry-school

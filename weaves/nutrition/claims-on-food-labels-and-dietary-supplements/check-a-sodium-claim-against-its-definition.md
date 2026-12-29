@@ -54,6 +54,10 @@ Find the claim's row and compare the food's sodium per RACC with its limit, per 
 
 Reduced does not mean low. The guide says the reference food for a reduced sodium claim may not itself be low sodium, and a reduced food can still hold more than 140 mg per RACC.
 
+## Diagrams
+
+![A table in two columns, claim and sodium per RACC, with four rows.](./assets/diagrams/check-a-sodium-claim-against-its-definition-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Check a sodium claim against its definition on Quarry School](https://quarry.school/courses/nutrition/claims-on-food-labels-and-dietary-supplements/check-a-sodium-claim-against-its-definition/)

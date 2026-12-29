@@ -55,6 +55,10 @@ Food moves by muscle: chewing in the mouth, peristalsis in the esophagus and the
 
 Peristalsis is not one squeeze. The muscle behind the food contracts while the muscle in front relaxes, again and again along the tube.
 
+## Diagrams
+
+![A table in two columns, organ and how food moves through it, with four rows.](./assets/diagrams/follow-food-as-muscles-push-it-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Follow food as muscles push it on Quarry School](https://quarry.school/courses/nutrition/how-food-is-broken-down-and-absorbed/follow-food-as-muscles-push-it/)

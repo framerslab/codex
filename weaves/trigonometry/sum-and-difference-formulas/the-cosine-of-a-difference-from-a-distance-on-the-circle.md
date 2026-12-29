@@ -58,6 +58,10 @@ For every pair of angles a and b, in degrees or in radians: cos(a − b) = cos a
 
 Copying the minus sign. The angle inside is a − b, so a minus between the two products feels natural, but the formula has a plus: cos(a − b) = cos a cos b + sin a sin b. Catch it with a = b: the gap is 0° and cos 0° = 1, and only the plus gives cos²a + sin²a = 1.
 
+## Diagrams
+
+![An angle of 60°, turned counterclockwise from a side at 30°.](./assets/diagrams/the-cosine-of-a-difference-from-a-distance-on-the-circle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The cosine of a difference, from a distance on the circle on Quarry School](https://quarry.school/courses/trigonometry/sum-and-difference-formulas/the-cosine-of-a-difference-from-a-distance-on-the-circle/)

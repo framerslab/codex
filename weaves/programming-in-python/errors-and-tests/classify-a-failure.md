@@ -23,8 +23,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/errors-and-tests/reduce-it-to-one-input
   - programming-in-python/errors-and-tests/catch-a-specific-exception
@@ -60,6 +59,10 @@ The arrows of a syntax error point where Python noticed the problem, which is no
 
 A program that ends with no message is not shown to be right. Check one answer by hand before trusting it.
 
+## Diagrams
+
+![A table of three kinds of failure. A syntax error shows before the first line runs, and its clue is SyntaxError or a kind of it, such as IndentationError. A runtime error that nothing handles shows at one line while the program runs, and after the traceback the message gives its type. A wrong result shows in the output, with no message. The exception row is marked.](./assets/diagrams/classify-a-failure-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Classify a failure on Quarry School](https://quarry.school/courses/programming-in-python/errors-and-tests/classify-a-failure/)
@@ -67,4 +70,3 @@ A program that ends with no message is not shown to be right. Check one answer b
 - **Next in unit:** [Reduce it to one input](./reduce-it-to-one-input.md)
 - **Comes back in:** [Reduce it to one input](../../programming-in-python/errors-and-tests/reduce-it-to-one-input.md) — Telling a runtime error and a wrong answer from a syntax error
 - **Comes back in:** [Catch a specific exception](../../programming-in-python/errors-and-tests/catch-a-specific-exception.md) — Naming the type of a runtime error from its message
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

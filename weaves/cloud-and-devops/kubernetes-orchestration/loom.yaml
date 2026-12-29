@@ -1,0 +1,14 @@
+slug: kubernetes-orchestration
+title: Kubernetes orchestration
+kind: unit
+summary: Orchestrate containerized workloads across a fleet of nodes using Kubernetes control-plane reconciliation,
+  Deployments, Services, Ingress and Gateway routing, persistent storage, StatefulSets, autoscaling, RBAC,
+  NetworkPolicies, and Helm.
+tags:
+- cloud-and-devops
+- computing
+- quarry-school
+relationships:
+- targetSlug: infrastructure-as-code-and-immutability
+  type: follows
+  strength: 1.0

@@ -53,6 +53,10 @@ Check a claim’s source: peer-reviewed publication, disclosed methods, the subj
 
 A news report can draw a conclusion its study does not support. The textbook says to track down the original journal article and see whether it backs the report.
 
+## Diagrams
+
+![A table in two columns, question and what to look for, with four rows.](./assets/diagrams/check-where-a-claim-comes-from-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Check where a claim comes from on Quarry School](https://quarry.school/courses/nutrition/how-nutrition-science-works/check-where-a-claim-comes-from/)

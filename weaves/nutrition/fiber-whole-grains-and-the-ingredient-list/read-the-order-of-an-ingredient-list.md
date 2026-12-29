@@ -55,6 +55,10 @@ Read the list in order: ingredients are listed in descending order by weight, so
 
 The Nutrition Facts label does not settle whether a food is refined. The textbook says the label helps with the amount of carbohydrates, and the ingredients list gives some help with telling a refined food.
 
+## Diagrams
+
+![A table in two columns, place and ingredient, with three rows.](./assets/diagrams/read-the-order-of-an-ingredient-list-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the order of an ingredient list on Quarry School](https://quarry.school/courses/nutrition/fiber-whole-grains-and-the-ingredient-list/read-the-order-of-an-ingredient-list/)
