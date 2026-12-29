@@ -55,6 +55,10 @@ Find the row for the life stage and read its amount in grams a day; for a span o
 
 The infants' amount is not ALA alone. The office's table gives 0.5 g for birth to 12 months as total omega-3s.
 
+## Diagrams
+
+![A table in two columns, life stage and the amount of ALA a day, with four rows.](./assets/diagrams/read-the-recommended-amounts-of-ala-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the recommended amounts of ALA on Quarry School](https://quarry.school/courses/nutrition/essential-fatty-acids-and-omega-3s/read-the-recommended-amounts-of-ala/)

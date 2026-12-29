@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/repeated-work/trace-a-while-loop
   - programming-in-python/repeated-work/read-a-for-loop
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/repeated-work/stop-a-search-at-a-match
   - programming-in-python/lists-and-dictionaries/count-repeated-labels
@@ -61,6 +60,10 @@ A total set to 0 at the top of the body starts again on every pass. With `total 
 
 Starting the biggest value at 0 goes wrong when every value is below 0: no value is bigger than 0, so the program would display 0, a number that was never read. Start with the first value instead, as the worked example does.
 
+## Diagrams
+
+![A table of the four passes of the step-count program. The total starts at 0. After the first pass it is 4000, after the second 10500, after the third 16000 and after the fourth 20000. The values are the input of the first worked example. The last row is marked.](./assets/diagrams/keep-a-running-total-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep a running total on Quarry School](https://quarry.school/courses/programming-in-python/repeated-work/keep-a-running-total/)
@@ -70,4 +73,3 @@ Starting the biggest value at 0 goes wrong when every value is below 0: no value
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — Adding a value once for each item in a sequence
 - **Comes back in:** [Count repeated labels](../../programming-in-python/lists-and-dictionaries/count-repeated-labels.md) — Updating a running count once per item
 - **Comes back in:** [Give a class a method](../../programming-in-python/define-your-own-objects/give-a-class-a-method.md) — The short form `+=` adds to a value and keeps the result: `count += 1` adds 1 to `count`, much like `count = count + 1`
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

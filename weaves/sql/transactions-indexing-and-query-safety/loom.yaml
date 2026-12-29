@@ -1,0 +1,13 @@
+slug: transactions-indexing-and-query-safety
+title: Transactions, indexing, and query safety
+kind: unit
+summary: Group multi-step writes in ACID transactions with isolation levels, inspect B-tree index lookups
+  through EXPLAIN query plans, and bind user inputs separately from SQL syntax using parameterized queries.
+tags:
+- computing
+- quarry-school
+- sql
+relationships:
+- targetSlug: schema-design-and-data-modification
+  type: follows
+  strength: 1.0

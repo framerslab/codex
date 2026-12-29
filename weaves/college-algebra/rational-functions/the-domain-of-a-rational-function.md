@@ -61,6 +61,10 @@ Domain of f: every real number x with Q(x) ≠ 0. Solve Q(x) = 0 on the original
 
 Canceling before you find the domain. f(x) = [[x² − 1|x − 1]] factors to [[(x − 1)(x + 1)|x − 1]] and cancels to x + 1, which looks as if it accepts every number. But the original formula at x = 1 is 0 ÷ 0, which has no answer. The domain is still (−∞, 1) ∪ (1, ∞). Always solve bottom = 0 on the formula as it was given, and simplify only after that.
 
+## Diagrams
+
+![The graph of y = 1/(x − 3) for x from −2 to 8, with the domain marked.](./assets/diagrams/the-domain-of-a-rational-function-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The domain of a rational function on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/the-domain-of-a-rational-function/)

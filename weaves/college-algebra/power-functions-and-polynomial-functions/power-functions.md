@@ -89,6 +89,10 @@ Letting the power grab the number in front. In f(x) = −3x², at x = 2, square 
 
 A power function is a fixed number k, not zero, times a fixed power of x, like two x cubed. The number in front is k, and the power is p. In this form, the power belongs to x alone, so you work out the power first and multiply by k afterward. For an odd whole-number power, like a cube, x cubed keeps the minus sign of a negative input, before you multiply by k, so opposite inputs give opposite outputs. For two x cubed, the input two gives sixteen and negative two gives negative sixteen. Its graph is the cube shape, stretched to twice the height.
 
+## Diagrams
+
+![The graph of y = x² for x from −2 to 2, solid, beside y = x³, dashed.](./assets/diagrams/power-functions-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Power functions on Quarry School](https://quarry.school/courses/college-algebra/power-functions-and-polynomial-functions/power-functions/)

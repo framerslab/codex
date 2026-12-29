@@ -56,6 +56,10 @@ Use grams for both food weights and milligrams for sodium. Rounding means replac
 
 B lists more sodium per printed serving. That serving weighs 55 g, while A’s weighs 30 g. At 60 g each, B has the lower sodium estimate. Name the nutrient and the food weight when you report which amount is higher or lower.
 
+## Diagrams
+
+![A lists 180 mg sodium per 30 g and B lists 220 mg per 55 g. At the same 60 g portion, the estimates beneath them are about 360 mg for A and 240 mg for B.](./assets/diagrams/compare-two-labels-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compare two labels on the same basis on Quarry School](https://quarry.school/courses/nutrition/read-a-food-label/compare-two-labels/)

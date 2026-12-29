@@ -60,6 +60,10 @@ In a right triangle with acute angle θ: opposite = hypotenuse · sin θ, adjace
 
 Labeling the sides before choosing θ. Opposite and adjacent depend on which acute angle you use: the side opposite one acute angle is adjacent to the other. Label from the angle the problem gives.
 
+## Diagrams
+
+![A right triangle with the angle θ, its opposite side 5.74, its adjacent side 8.19 and its hypotenuse 10, with the opposite side and adjacent side highlighted.](./assets/diagrams/a-side-from-an-angle-and-a-side-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [A side from an angle and a side on Quarry School](https://quarry.school/courses/trigonometry/solving-right-triangles/a-side-from-an-angle-and-a-side/)

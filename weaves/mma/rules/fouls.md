@@ -25,10 +25,11 @@ relationships:
   references: []
   seeAlso:
   - mma/rules/novice-limits
+  - mma/clinch-and-takedowns/the-cage
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-28'
 ---
 
 # Fouls
@@ -61,3 +62,4 @@ A common mistake is to read past the word **grounded**. Under the unified rules 
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/mma/rules/fouls.md)
 - **Previous in unit:** [The ABC's amateur rules](./amateur-rules.md)
 - **Next in unit:** [What a novice may not do](./novice-limits.md)
+- **Comes back in:** [The cage](../../mma/clinch-and-takedowns/the-cage.md) — Distinguishing pushing off the fence from the foul of grabbing it to control position

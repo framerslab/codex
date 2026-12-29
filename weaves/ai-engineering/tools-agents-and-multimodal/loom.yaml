@@ -1,0 +1,14 @@
+slug: tools-agents-and-multimodal
+title: Tools, agents, and multimodal AI
+kind: unit
+summary: 'Connect foundation models to live systems and non-text inputs: declare strict tool schemas with
+  allowlisted dispatch, orchestrate bounded ReAct agent loops with human approval gates, and parse images,
+  tables, and audio into multimodal...'
+tags:
+- ai-engineering
+- computing
+- quarry-school
+relationships:
+- targetSlug: retrieval-and-rag
+  type: follows
+  strength: 1.0

@@ -1,0 +1,10 @@
+slug: machine-learning
+title: Machine Learning
+kind: course
+description: 'Build, evaluate, and debug machine learning models in Python: linear models, classifiers,
+  tree ensembles, clustering, PCA, tabular RL, neural networks, and responsible ML.'
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

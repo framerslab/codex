@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/quantities-and-text/group-a-calculation
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/quantities-and-text/index-and-slice-a-label
   - programming-in-python/readable-code/write-a-comment
@@ -60,6 +59,10 @@ Put the total on the left and the group size on the right. With `//` between the
 
 If you catch yourself reading `%` as “percent,” read `38 % 6` aloud as “How many cards are left?” Its answer counts two loose cards. If you swap the two results, you get two full sleeves and six loose cards. Six loose cards would fill one more sleeve, so the swap fails the remainder check.
 
+## Diagrams
+
+![Six sleeves each contain six postcard marks. Two more marks sit outside the sleeves. The 36 packed cards and two loose cards account for all 38.](./assets/diagrams/keep-a-remainder-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep a remainder on Quarry School](https://quarry.school/courses/programming-in-python/quantities-and-text/keep-a-remainder/)
@@ -68,4 +71,3 @@ If you catch yourself reading `%` as “percent,” read `38 % 6` aloud as “Ho
 - **Next in unit:** [Index and slice a label](./index-and-slice-a-label.md)
 - **Comes back in:** [Write a comment](../../programming-in-python/readable-code/write-a-comment.md) — // giving the number of full groups
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — // giving the number of full groups
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

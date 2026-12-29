@@ -1,0 +1,14 @@
+slug: modeling-unsupervised-and-ethics
+title: Modeling, clustering, and data ethics
+kind: unit
+summary: Build leak-free scikit-learn preprocessing and modeling pipelines, compare OLS regression, k-NN,
+  and logistic regression with cross-validation, discover unlabeled structure using standardized k-means
+  clustering and PCA, and guard against...
+tags:
+- computing
+- python-for-data-science
+- quarry-school
+relationships:
+- targetSlug: eda-visualization-and-inference
+  type: follows
+  strength: 1.0

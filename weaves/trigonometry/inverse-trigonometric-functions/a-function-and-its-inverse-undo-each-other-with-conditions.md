@@ -28,6 +28,7 @@ relationships:
   - college-algebra
   seeAlso:
   - trigonometry/inverse-trigonometric-functions/mixing-the-functions-with-a-right-triangle
+  - calculus-1/derivatives-and-differentiation-rules/the-chain-rule-and-implicit-differentiation
 publishing:
   status: published
   license: CC-BY-4.0
@@ -60,6 +61,10 @@ cos(arccos x) = x for x in [−1, 1] (undefined for other x); arccos(cos x) = x 
 
 Canceling on sight. arcsin and sine look as if they cross out, so it is tempting to write arcsin(sin([[5π|6]])) = [[5π|6]]. Before you cancel, test the angle against the range of the outside inverse. [[5π|6]] is past [[π|2]] = [[3π|6]], so it fails; work from the inside instead: sin([[5π|6]]) = [[1|2]], then arcsin([[1|2]]) = [[π|6]].
 
+## Diagrams
+
+![Two machines in a row: 5π/6 goes into sin, 1/2 comes out and goes into arcsin, and π/6 comes out.](./assets/diagrams/a-function-and-its-inverse-undo-each-other-with-conditions-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [A function and its inverse undo each other, with conditions on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/a-function-and-its-inverse-undo-each-other-with-conditions/)
@@ -68,3 +73,4 @@ Canceling on sight. arcsin and sine look as if they cross out, so it is tempting
 - **Next in unit:** [Mixing the functions with a right triangle](./mixing-the-functions-with-a-right-triangle.md)
 - **Builds on:** [A function and its inverse undo each other](../../college-algebra/inverses-and-radical-functions/a-function-and-its-inverse-undo-each-other.md) — Composing a function and its inverse, with each domain stated
 - **Builds on:** [The inverse sine](../../trigonometry/inverse-trigonometric-functions/the-inverse-sine.md) — Reading arcsin x as the angle whose sine is x
+- **Comes back in:** [Chain Rule and implicit derivatives](../../calculus-1/derivatives-and-differentiation-rules/the-chain-rule-and-implicit-differentiation.md) — Using inverse trig identities and implicit differentiation to derive arcsin, arccos, and arctan derivatives.

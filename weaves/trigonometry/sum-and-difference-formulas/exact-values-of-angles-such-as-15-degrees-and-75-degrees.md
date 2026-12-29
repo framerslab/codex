@@ -60,6 +60,10 @@ cos(a + b) = cos a cos b − sin a sin b and cos(a − b) = cos a cos b + sin a 
 
 Getting the sign wrong in the cosine formula. cos 15° = cos(45° − 30°) has a plus in the middle: cos 30° cos 45° + sin 30° sin 45° = [[√{6} + √{2}|4]] ≈ 0.9659. Copying the minus from the angles gives [[√{6} − √{2}|4]] ≈ 0.2588, which is cos 75°, not cos 15°. Catch it with a size check: a small angle such as 15° has a cosine close to 1, so its cosine must be the larger of the two numbers.
 
+## Diagrams
+
+![An angle of 75° split into 45° and 30°.](./assets/diagrams/exact-values-of-angles-such-as-15-degrees-and-75-degrees-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Exact values of angles such as 15 degrees and 75 degrees on Quarry School](https://quarry.school/courses/trigonometry/sum-and-difference-formulas/exact-values-of-angles-such-as-15-degrees-and-75-degrees/)

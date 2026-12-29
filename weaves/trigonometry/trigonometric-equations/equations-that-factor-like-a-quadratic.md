@@ -57,6 +57,10 @@ An equation a·sin² t + b·sin t + c = 0, with a ≠ 0, is a quadratic in sin t
 
 Stopping at the values of sin t. Factoring hands you numbers such as sin t = −[[1|2]] and sin t = 4, not angles. Each number still needs two more steps: throw it out if it is below −1 or above 1, and otherwise turn it into every angle on one turn with that sine (one angle for 1 and −1, two for the others). Only those angles are the answers.
 
+## Diagrams
+
+![The graph of y = sin x for x from 0 to 2π.](./assets/diagrams/equations-that-factor-like-a-quadratic-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Equations that factor like a quadratic on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/equations-that-factor-like-a-quadratic/)

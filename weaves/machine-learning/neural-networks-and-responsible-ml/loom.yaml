@@ -1,0 +1,14 @@
+slug: neural-networks-and-responsible-ml
+title: Neural networks and responsible ML
+kind: unit
+summary: Build multilayer perceptrons with nonlinear activations, derive exact gradients with computational
+  graphs and backpropagation, train deep networks with Adam, dropout, normalization, CNNs, and self-attention,
+  and audit deployed models for...
+tags:
+- computing
+- machine-learning
+- quarry-school
+relationships:
+- targetSlug: reinforcement-learning-foundations
+  type: follows
+  strength: 1.0

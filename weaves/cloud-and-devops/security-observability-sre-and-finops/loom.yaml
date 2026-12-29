@@ -1,0 +1,14 @@
+slug: security-observability-sre-and-finops
+title: Security, observability, SRE and FinOps
+kind: unit
+summary: Secure cloud identities and build supply chains without static keys, instrument systems with
+  metrics, structured logs, and distributed traces, govern reliability through SLO error budgets and blameless
+  postmortems, and manage cloud spend...
+tags:
+- cloud-and-devops
+- computing
+- quarry-school
+relationships:
+- targetSlug: kubernetes-orchestration
+  type: follows
+  strength: 1.0

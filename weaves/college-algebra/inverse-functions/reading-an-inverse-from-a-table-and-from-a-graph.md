@@ -92,6 +92,10 @@ Reading in the forward direction. For f^{−1}(5), the 5 is an output of f: look
 
 When a function is one-to-one, you can read its inverse from its table or graph. A table pairs each input with its output. Read it backward, from the output row to the input row, and you are reading the inverse. Trade the two rows, and you have the table of the inverse. A graph shows the same pairs as points. Swap the two numbers in each point, and you get a point on the graph of the inverse. That swap looks like a flip across the line y equals x. For the table of g, seven sits under three, so g inverse of seven is three.
 
+## Diagrams
+
+![The graph of y = 2x + 1 for x from −3 to 6, solid, beside y = 0.5x − 0.5, dashed.](./assets/diagrams/reading-an-inverse-from-a-table-and-from-a-graph-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Reading an inverse from a table and from a graph on Quarry School](https://quarry.school/courses/college-algebra/inverse-functions/reading-an-inverse-from-a-table-and-from-a-graph/)

@@ -27,8 +27,7 @@ relationships:
   - computer-science-foundations/operating-systems/follow-a-process-through-its-states
   - computer-science-foundations/operating-systems/say-what-an-operating-system-does
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -60,6 +59,10 @@ In this lesson's map, two processes that use the same virtual address do not sha
 
 A program does not choose its physical addresses: it uses virtual ones, and the operating system, with the hardware, does the mapping.
 
+## Diagrams
+
+![A table of two processes that both use virtual address 100. In this lesson's invented map, process A's addresses start at physical address 1000, so its address 100 is physical address 1100; process B's start at 2000, so its address 100 is physical address 2100. The second row is marked.](./assets/diagrams/give-each-process-its-own-memory-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Give each process its own memory on Quarry School](https://quarry.school/courses/computer-science-foundations/operating-systems/give-each-process-its-own-memory/)
@@ -68,4 +71,3 @@ A program does not choose its physical addresses: it uses virtual ones, and the 
 - **Builds on:** [Trace registers and a memory address](../../computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address.md) — Memory addresses that name cells of memory
 - **Builds on:** [Follow a process through its states](../../computer-science-foundations/operating-systems/follow-a-process-through-its-states.md) — A process as a program being run, each with its own memory and state
 - **Builds on:** [Say what an operating system does](../../computer-science-foundations/operating-systems/say-what-an-operating-system-does.md) — The operating system giving each program its own space in memory
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

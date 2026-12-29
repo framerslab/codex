@@ -57,6 +57,10 @@ The reference triangle joins the center, a point (x, y) on the terminal side of 
 
 The most common mistake is giving the new leg the wrong sign, nearly always by keeping the positive root without looking at the quadrant. x² = 144 gives 12 and −12, and only the quadrant chooses between them. The wrong sign is hard to spot: cos 2t comes out the same, because it uses only squares, and (sin 2t)² + (cos 2t)² = 1 still holds, yet sin 2t has the wrong sign. Sketch the point before you compute, and test sin 2t against the pattern: positive for t in Quadrant I or III, negative for t in Quadrant II or IV.
 
+## Diagrams
+
+![The point P(−12, 5), the ray from the origin through it and the right triangle it makes with the x axis.](./assets/diagrams/finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Finding sin 2t and cos 2t from one value and a quadrant on Quarry School](https://quarry.school/courses/trigonometry/double-angle-and-half-angle-formulas/finding-sin-2t-and-cos-2t-from-one-value-and-a-quadrant/)

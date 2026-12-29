@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read calorie ranges for children and teenagers
@@ -55,6 +55,10 @@ Find the row for the child's age, then read the column for the child's sex: the 
 ## Watch Out
 
 The bottom of a range can be the same for both sexes. For ages 2 through 4 and 5 through 8, the ranges for females and males start at the same number; only the top differs.
+
+## Diagrams
+
+![A table in three columns, age, females and males, with four rows.](./assets/diagrams/read-calorie-ranges-for-children-and-teenagers-picture-1.svg)
 
 ## Connections
 

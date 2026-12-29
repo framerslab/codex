@@ -58,6 +58,10 @@ Divide, multiply, subtract, bring down. Write powers in descending order with ze
 
 Wrong: change only the first sign when subtracting a row. Right: change every sign, then add.
 
+## Diagrams
+
+![Dividing the area x² + 5x + 6 by the side x + 2 gives the other side x + 3.](./assets/diagrams/polynomial-long-division-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Polynomial long division on Quarry School](https://quarry.school/courses/college-algebra/dividing-polynomials/polynomial-long-division/)

@@ -31,6 +31,7 @@ relationships:
   - college-algebra/rational-functions/intercepts-of-a-rational-function
   - college-algebra/rational-functions/graphing-a-rational-function-from-its-features
   - trigonometry/inverse-trigonometric-functions/the-inverse-tangent
+  - calculus-1/limits-and-continuity/infinite-limits-and-limits-at-infinity
 publishing:
   status: published
   license: CC-BY-4.0
@@ -61,6 +62,10 @@ For a top that is not the constant 0, compare the degree of the top with the deg
 
 Dividing the leading coefficients without first comparing the degrees. The ratio of leading coefficients is the horizontal asymptote only when the two degrees are equal. For [[3x + 1|x² − 4]] the tempting answer y = 3 is wrong: the bottom is stronger, so the answer is y = 0. Write the two degrees down before you touch the coefficients.
 
+## Diagrams
+
+![The graph of y = 3/(x − 1) + 2 for x from −8 to 10, with the asymptotes marked.](./assets/diagrams/horizontal-and-slant-asymptotes-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Horizontal and slant asymptotes on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/horizontal-and-slant-asymptotes/)
@@ -73,3 +78,4 @@ Dividing the leading coefficients without first comparing the degrees. The ratio
 - **Builds on:** [Polynomial long division](../../college-algebra/dividing-polynomials/polynomial-long-division.md) — Dividing top by bottom to find the slant line
 - **Comes back in:** [Graphing a rational function from its features](../../college-algebra/rational-functions/graphing-a-rational-function-from-its-features.md) — Drawing the asymptotes first
 - **Comes back in:** [The inverse tangent](../../trigonometry/inverse-trigonometric-functions/the-inverse-tangent.md) — Reading levels the outputs approach as horizontal asymptotes
+- **Comes back in:** [Infinite limits and asymptotes](../../calculus-1/limits-and-continuity/infinite-limits-and-limits-at-infinity.md) — Using end behavior and dominant terms to locate horizontal asymptotes.

@@ -25,13 +25,12 @@ relationships:
   - computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement
   - computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read and add two's-complement numbers
@@ -59,6 +58,10 @@ The dropped carry is not an error: 6 + -3 produces a fifth bit, and dropping it 
 
 A sum can be wrong without any carry being dropped: in 4 bits, 0111 + 0001 is 1000, which reads as -8, not 8, because 8 is outside the range -8 to 7.
 
+## Diagrams
+
+![A table of four 4-bit two's-complement numbers, what the leftmost bit is worth and the value. 0111 has a leftmost 0 and is 7. 1000 has a leftmost bit worth -8 and is -8. 1101 is -8 + 4 + 1, which is -3. 1111 is -8 + 4 + 2 + 1, which is -1. The third row is marked.](./assets/diagrams/read-and-add-twos-complement-numbers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read and add two's-complement numbers on Quarry School](https://quarry.school/courses/computer-science-foundations/hexadecimal-and-negative-numbers/read-and-add-twos-complement-numbers/)
@@ -66,4 +69,3 @@ A sum can be wrong without any carry being dropped: in 4 bits, 0111 + 0001 is 10
 - **Previous in unit:** [Write a negative number in two's complement](./write-a-negative-number-in-twos-complement.md)
 - **Builds on:** [Write a negative number in two's complement](../../computer-science-foundations/hexadecimal-and-negative-numbers/write-a-negative-number-in-twos-complement.md) — Negative numbers written in two's complement
 - **Builds on:** [Add two numbers with full adders](../../computer-science-foundations/logic-gates-and-an-adder/add-two-numbers-with-full-adders.md) — Adding binary numbers column by column with carries
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

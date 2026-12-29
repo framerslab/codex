@@ -59,6 +59,10 @@ P(t) = [[c|1 + ae^{−bt}]] with c, a, b > 0: P(0) = [[c|1 + a]], P(t) → c as 
 
 Letting a logistic model grow past its capacity. P(t) stays below c for every t when it starts below c: a pond that holds 4,000 fish never holds 4,500 in this model.
 
+## Diagrams
+
+![A table of the inputs t and the outputs P(t): 0 gives 100, 2 gives 185, 4 gives 299, 6 gives 413, 8 gives 498 and 12 gives 576.](./assets/diagrams/logistic-growth-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Logistic growth on Quarry School](https://quarry.school/courses/college-algebra/exponential-and-logarithmic-models/logistic-growth/)

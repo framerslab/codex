@@ -57,6 +57,10 @@ If a division gives remainder 0, the divisor is a factor of the dividend, and di
 
 Wrong: give only the factored quotient. Right: include the divisor too, so the product rebuilds the original polynomial.
 
+## Diagrams
+
+![Notice that a zero remainder means the divisor and the quotient are the two sides of a rectangle that the dividend fills exactly.](./assets/diagrams/what-a-zero-remainder-means-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [What a zero remainder means on Quarry School](https://quarry.school/courses/college-algebra/dividing-polynomials/what-a-zero-remainder-means/)

@@ -22,14 +22,13 @@ relationships:
   prerequisites: &id001
   - programming-in-python/quantities-and-text/keep-a-remainder
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/readable-code/choose-a-valid-name
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Write a comment
@@ -56,10 +55,13 @@ A `#` inside quotation marks does not start a comment: `print("Bed #2")` prints 
 
 A comment cannot fix a wrong line: Python runs the program exactly as if the comment were not there.
 
+## Diagrams
+
+![A table of three parts of a program. The assignment seeds = 12 is run. A comment that starts with a hash and the words packets is skipped. The string Bed #2 in quotation marks is kept as text, hash and all. The second row is marked.](./assets/diagrams/write-a-comment-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Write a comment on Quarry School](https://quarry.school/courses/programming-in-python/readable-code/write-a-comment/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/programming-in-python/readable-code/write-a-comment.md)
 - **Next in unit:** [Choose a valid name](./choose-a-valid-name.md)
 - **Builds on:** [Keep a remainder](../../programming-in-python/quantities-and-text/keep-a-remainder.md) — // giving the number of full groups
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

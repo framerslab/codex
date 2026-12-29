@@ -56,6 +56,10 @@ Put the stages in the textbook’s order: define the problem as a question, set 
 
 The approach evaluates a body of evidence. The textbook says one study is not enough to make a guideline.
 
+## Diagrams
+
+![A table in two columns, stage and what happens, with four rows.](./assets/diagrams/follow-the-evidence-based-approach-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Follow the evidence-based approach on Quarry School](https://quarry.school/courses/nutrition/how-nutrition-science-works/follow-the-evidence-based-approach/)

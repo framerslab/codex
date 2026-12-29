@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Tell a food infection from a food intoxication
@@ -53,7 +53,11 @@ Ask what the agent is: a microorganism, a parasite or a virus makes a food infec
 
 ## Watch Out
 
-A food intoxication needs no living germ in the food. The textbook says intoxications are caused by natural toxins or harmful chemicals, such as the toxins produced by molds.
+Not every foodborne illness is an infection. The textbook says intoxications are caused by natural toxins or harmful chemicals, such as the toxins produced by molds.
+
+## Diagrams
+
+![A table in two columns, kind of illness and what causes it, with two rows.](./assets/diagrams/tell-a-food-infection-from-a-food-intoxication-picture-1.svg)
 
 ## Connections
 

@@ -1,0 +1,13 @@
+slug: queuing-qos-sdn-and-data-centers
+title: Queuing, QoS, SDN, and data centers
+kind: unit
+summary: Trace router queues, fair scheduling, and token buckets, address bufferbloat with active queue
+  management and ECN, and design programmable SDN and Clos leaf-spine data center fabrics with ECMP.
+tags:
+- computer-networking
+- computing
+- quarry-school
+relationships:
+- targetSlug: ip-addressing-and-routing
+  type: follows
+  strength: 1.0

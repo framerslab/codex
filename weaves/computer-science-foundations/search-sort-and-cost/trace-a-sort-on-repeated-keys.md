@@ -25,8 +25,7 @@ relationships:
   - computer-science-foundations/search-sort-and-cost/insert-one-card-into-sorted-order
   - computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles
 publishing:
@@ -61,6 +60,10 @@ One word changes the order of equal keys. If the mark switched to a card that is
 
 A second slip is comparing against cards already sorted. Each pass compares only unsorted cards, which is why the count falls by one each pass.
 
+## Diagrams
+
+![A table of the four passes of selection sort on the row red 4, 2, blue 4, 1. Pass 1 moves the 1 after 3 comparisons. Pass 2 moves the 2 after 2 comparisons. Pass 3 moves the red 4 after 1 comparison. Pass 4 moves the blue 4 with no comparison. The row for pass 3 is marked.](./assets/diagrams/trace-a-sort-on-repeated-keys-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a sort on repeated keys on Quarry School](https://quarry.school/courses/computer-science-foundations/search-sort-and-cost/trace-a-sort-on-repeated-keys/)
@@ -68,4 +71,3 @@ A second slip is comparing against cards already sorted. Each pass compares only
 - **Previous in unit:** [Insert one card into sorted order](./insert-one-card-into-sorted-order.md)
 - **Next in unit:** [Compare work as the collection doubles](./compare-work-as-the-collection-doubles.md)
 - **Builds on:** [Explain when a repetition ends](../../computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends.md) — Checking the stopping condition of successive passes
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

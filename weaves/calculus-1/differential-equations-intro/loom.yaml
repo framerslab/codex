@@ -1,0 +1,14 @@
+slug: differential-equations-intro
+title: Introductory differential equations
+kind: unit
+summary: Many laws of physics, chemistry, and biology never hand you an explicit formula for temperature,
+  population, or drug level. Instead, they state how fast a quantity changes based on its current state.
+  This unit introduces differential...
+tags:
+- calculus-1
+- mathematics
+- quarry-school
+relationships:
+- targetSlug: integration-and-the-fundamental-theorem
+  type: follows
+  strength: 1.0

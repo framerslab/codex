@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the elements of fitness
@@ -54,6 +54,10 @@ Tell an exercise’s kind as the textbook describes it: continuous exercise last
 ## Watch Out
 
 Body composition is not body weight. The textbook defines it as the proportions of fat and fat-free mass in the body.
+
+## Diagrams
+
+![A table in two columns, kind and feature, with four rows.](./assets/diagrams/name-the-elements-of-fitness-picture-1.svg)
 
 ## Connections
 

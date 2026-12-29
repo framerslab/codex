@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Defending kicks: evading and checking
@@ -48,9 +48,8 @@ Evade a kick by moving quickly back out of range; check it by lifting the target
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Alone: from your stance, step back with unit 4's backward footwork, then set your stance again.
-3. Ask the coach what pads the club uses for kick drills.
-4. In a club: ask the coach to teach the check, with a partner throwing slow kicks.
-5. When you check, use the leg, never the hands or arms.
+3. In a club: ask the coach to teach the check, with the club's pads on and a partner throwing slow kicks.
+4. When you check, use the leg, never the hands or arms.
 
 ## Watch Out
 

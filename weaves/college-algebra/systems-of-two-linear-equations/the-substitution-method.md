@@ -60,6 +60,10 @@ To solve by substitution: solve one equation for one unknown, replace that unkno
 
 Leaving out the brackets. 3x + 2(2x + 1) is 7x + 2; written 3x + 2 · 2x + 1 it becomes 7x + 1, and the answer comes out wrong.
 
+## Diagrams
+
+![The graph of y = 2x + 1 for x from −1 to 5, solid, beside y = −1.5x + 8, dashed.](./assets/diagrams/the-substitution-method-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The substitution method on Quarry School](https://quarry.school/courses/college-algebra/systems-of-two-linear-equations/the-substitution-method/)

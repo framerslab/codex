@@ -26,13 +26,12 @@ relationships:
   - computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions
   - computer-science-foundations/instructions-and-running-programs/decode-an-invented-instruction
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso: []
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Translate one line for two machines
@@ -61,6 +60,10 @@ Copying the Pocket computer's bits to Pocket B does not run the program there: P
 
 The source line does not change between machines; only its translation does. A programmer who writes `c = a - b` writes it once.
 
+## Diagrams
+
+![A table of the three instructions of c = a + b and their bits on two machines. LOAD 14 is 0001 1110 on the Pocket computer and 1000 1110 on Pocket B. ADD 15 is 0010 1111 and 1001 1111. STORE 13 is 0100 1101 and 1011 1101. The address bits are the same; the operation codes differ. The first row is marked.](./assets/diagrams/translate-one-line-for-two-machines-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Translate one line for two machines on Quarry School](https://quarry.school/courses/computer-science-foundations/from-source-code-to-machine-code/translate-one-line-for-two-machines/)
@@ -68,4 +71,3 @@ The source line does not change between machines; only its translation does. A p
 - **Previous in unit:** [Compare compiled and interpreted programs](./compare-compiled-and-interpreted-programs.md)
 - **Builds on:** [Translate one line into instructions](../../computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions.md) — Translating a line into instructions with names replaced by cells
 - **Builds on:** [Decode an invented instruction](../../computer-science-foundations/instructions-and-running-programs/decode-an-invented-instruction.md) — The Pocket computer's operation codes and its 4-bit address field
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

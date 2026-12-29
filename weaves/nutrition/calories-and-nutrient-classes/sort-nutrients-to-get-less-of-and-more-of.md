@@ -60,6 +60,10 @@ Then, where the label prints a %DV for the line, read it with the guide’s two 
 
 A high %DV means one serving is high in that nutrient, and the guide’s group says which way the guide points for it. On the sample label, calcium at 25% DV and sodium at 37% DV are both high. Calcium is on the get more of list and sodium is on the get less of list. Name the group before you read the percent.
 
+## Diagrams
+
+![A table of the FDA guide’s two groups, with its get more of list set out in two columns. The guide’s get less of: saturated fat, sodium, added sugars. The guide’s get more of: dietary fiber, vitamin D, calcium, iron, potassium.](./assets/diagrams/sort-nutrients-to-get-less-of-and-more-of-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort nutrients to get less of and more of on Quarry School](https://quarry.school/courses/nutrition/calories-and-nutrient-classes/sort-nutrients-to-get-less-of-and-more-of/)

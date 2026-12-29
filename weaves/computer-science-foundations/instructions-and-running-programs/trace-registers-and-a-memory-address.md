@@ -24,8 +24,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/instructions-and-running-programs/decode-an-invented-instruction
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/instructions-and-running-programs/step-through-a-conditional-jump
   - computer-science-foundations/instructions-and-running-programs/interleave-two-ready-tasks
@@ -63,6 +62,10 @@ In this program, which has no jump, forgetting to add 1 to the PC makes a trace 
 
 LOAD 14 copies the number in cell 14; it does not put the number 14 into A. An address names a place, and the place holds the value.
 
+## Diagrams
+
+![A table of the first four cells of the Pocket computer's memory, with their bits. Cell 0 holds LOAD 14, cell 1 holds ADD 15, cell 2 holds STORE 13 and cell 3 holds HALT. Elsewhere, cell 13 holds 0, cell 14 holds the number 5 and cell 15 holds 3. The STORE row is marked.](./assets/diagrams/trace-registers-and-a-memory-address-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace registers and a memory address on Quarry School](https://quarry.school/courses/computer-science-foundations/instructions-and-running-programs/trace-registers-and-a-memory-address/)
@@ -75,4 +78,3 @@ LOAD 14 copies the number in cell 14; it does not put the number 14 into A. An a
 - **Comes back in:** [Distinguish working memory and persistent files](../../computer-science-foundations/instructions-and-running-programs/distinguish-working-memory-and-persistent-files.md) — The processor fetching its instructions from memory and executing them
 - **Comes back in:** [Follow a process through its states](../../computer-science-foundations/operating-systems/follow-a-process-through-its-states.md) — Instructions held in memory and carried out one after another
 - **Comes back in:** [Give each process its own memory](../../computer-science-foundations/operating-systems/give-each-process-its-own-memory.md) — Memory addresses that name cells of memory
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

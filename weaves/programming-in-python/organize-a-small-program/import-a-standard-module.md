@@ -23,17 +23,17 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/organize-a-small-program/read-a-qualified-name
   - programming-in-python/organize-a-small-program/draw-repeatable-random-numbers
   - programming-in-python/organize-a-small-program/trace-the-programs-entry-point
   - programming-in-python/readable-code/keep-clear-of-the-keywords
+  - python-for-data-science/reproducible-arrays-and-tables/data-lifecycle-and-reproducibility
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Import a standard module
@@ -60,6 +60,10 @@ A cook takes a measuring jug from the kitchen drawer instead of making one, and 
 
 `math.floor` always rounds down and `math.ceil` always rounds up, whatever the decimal part: `math.ceil(7.01)` is 8 and `math.floor(7.99)` is 7.
 
+## Diagrams
+
+![A table of three calls after import math. math.sqrt of 49 gives 7.0. math.floor of 7.8, which rounds down, gives 7. math.ceil of 7.2, which rounds up, gives 8. The first row is marked.](./assets/diagrams/import-a-standard-module-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Import a standard module on Quarry School](https://quarry.school/courses/programming-in-python/organize-a-small-program/import-a-standard-module/)
@@ -69,4 +73,4 @@ A cook takes a measuring jug from the kitchen drawer instead of making one, and 
 - **Comes back in:** [Draw repeatable random numbers](../../programming-in-python/organize-a-small-program/draw-repeatable-random-numbers.md) — Importing a standard module and calling its functions by the module's name
 - **Comes back in:** [Trace the program's entry point](../../programming-in-python/organize-a-small-program/trace-the-programs-entry-point.md) — Writing the import lines at the top of a file
 - **Comes back in:** [Keep clear of the keywords](../../programming-in-python/readable-code/keep-clear-of-the-keywords.md) — `import math` binds `math`, and you write a name from it with `math.` before it
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Data lifecycle and reproducibility](../../python-for-data-science/reproducible-arrays-and-tables/data-lifecycle-and-reproducibility.md) — Factoring reusable data cleaning helpers into Python modules imported cleanly into notebooks.

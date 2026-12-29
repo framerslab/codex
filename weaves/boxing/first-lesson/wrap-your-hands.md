@@ -32,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # Wrap your hands
@@ -52,8 +52,8 @@ One coach's guide favors a 180-inch wrap and allows a 120-inch one for a small h
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Spread the wrap flat, loop side up, before you begin.
 3. Put your thumb through the loop and lead the cloth over the back of your hand, not across the palm.
-4. Wind the wrist and the hand, make three X's between the fingers, turn once around the thumb, add the thumb lock, wind the knuckles and end at the wrist.
-5. Keep your fingers fanned out while the cloth goes around the knuckles.
+4. Fan your fingers out, and keep them fanned out until the cloth has gone around the knuckles.
+5. Wind the wrist and the hand, make three X's between the fingers, turn once around the thumb, add the thumb lock, wind the knuckles and end at the wrist.
 
 ## Watch Out
 

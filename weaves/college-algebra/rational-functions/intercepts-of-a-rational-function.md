@@ -63,6 +63,10 @@ Let f(x) = [[p(x)|q(x)]] be a rational function, where p(x) is the top and q(x) 
 
 Keeping a zero of the top that also makes the bottom zero. For f(x) = [[x² − 1|x − 1]], the top is 0 at x = 1 and at x = −1. But x = 1 makes the bottom 0 too, so f(1) is 0 ÷ 0, which is undefined. The graph has a hole at (1, 2) there, and the only x-intercept is (−1, 0). Test every candidate in the original bottom before you call it an intercept.
 
+## Diagrams
+
+![The graph of y = −3/(x + 1) + 1 for x from −7 to 7, with the asymptotes marked.](./assets/diagrams/intercepts-of-a-rational-function-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Intercepts of a rational function on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/intercepts-of-a-rational-function/)

@@ -57,6 +57,10 @@ The first candidate formula, with the simplest factors, for a graph that crosses
 
 Stopping after the factors. [[x − 1|x + 2]] has the right crossing and the right wall, but its graph passes through (0, −[[1|2]]) and levels off at y = 1. The graph in the example passes through (0, −1) and levels off at y = 2. Always write a in front and use a point to find it, even when a turns out to be 1.
 
+## Diagrams
+
+![The graph of y = −9/(x + 1) + 3 for x from −10 to 8, with the asymptotes marked.](./assets/diagrams/writing-a-rational-function-from-its-graph-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Writing a rational function from its graph on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/writing-a-rational-function-from-its-graph/)

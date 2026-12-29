@@ -22,10 +22,10 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/networks/agree-on-a-message-format
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order
+  - computer-networking/network-architecture-and-apps/packet-switching-and-layering
 publishing:
   status: published
   license: CC-BY-4.0
@@ -58,6 +58,10 @@ Leaving spaces and punctuation out of the count can give the wrong number of pie
 
 Numbering from 0 on some cards and from 1 on others breaks the agreement. The card protocol numbers from 1 to N.
 
+## Diagrams
+
+![A table of the message MEET-AT-NOON split into three pieces of 4 characters. Piece 1 of 3 holds MEET, piece 2 of 3 holds -AT- and piece 3 of 3 holds NOON. The row for piece 2 is marked.](./assets/diagrams/split-a-message-into-numbered-pieces-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Split a message into numbered pieces on Quarry School](https://quarry.school/courses/computer-science-foundations/networks/split-a-message-into-numbered-pieces/)
@@ -66,4 +70,4 @@ Numbering from 0 on some cards and from 1 on others breaks the agreement. The ca
 - **Next in unit:** [Reassemble pieces arriving out of order](./reassemble-pieces-arriving-out-of-order.md)
 - **Builds on:** [Agree on a message format](../../computer-science-foundations/networks/agree-on-a-message-format.md) — Fitting numbered pieces into the protocol's payload width
 - **Comes back in:** [Reassemble pieces arriving out of order](../../computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order.md) — Using sequence numbers to put the message back together
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Packet switching and protocol layers](../../computer-networking/network-architecture-and-apps/packet-switching-and-layering.md) — Packet switching splits each long message into small numbered packets so bursty users share links dynamically.

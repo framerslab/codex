@@ -55,6 +55,10 @@ Read the number after omega as the position of the first carbon double bond, cou
 
 Omega does not name the other end of the chain. The textbook says omega refers to the methyl end.
 
+## Diagrams
+
+![A table in two columns, group and the position of its first double bond, with two rows.](./assets/diagrams/read-an-omega-name-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read an omega name on Quarry School](https://quarry.school/courses/nutrition/essential-fatty-acids-and-omega-3s/read-an-omega-name/)

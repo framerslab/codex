@@ -1,0 +1,10 @@
+slug: bases-complex-spaces-and-networks
+title: Bases, complex spaces, and networks
+kind: unit
+summary: Linear algebra reaches its full power when you step outside fixed standard coordinates and real
+  columns. This unit changes bases to link similar matrices to one underlying operator, extends vectors
+  and eigenvalues to complex spaces...
+tags:
+- linear-algebra
+- mathematics
+- quarry-school

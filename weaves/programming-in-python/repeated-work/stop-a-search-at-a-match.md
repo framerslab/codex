@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/repeated-work/keep-a-running-total
   - programming-in-python/repeated-work/read-a-for-loop
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -58,10 +57,13 @@ A message about a miss written in the body after the match test runs on every pa
 
 In a `while True:` loop, the test never ends the loop. If the test before the `break` is never true for the replies typed, as when each reply is compared with `"Done"` and the person types done each time, the loop keeps asking. It stops only with an error: an EOFError when the input runs out, or a KeyboardInterrupt when you press Control-C, the interrupt key.
 
+## Diagrams
+
+![A table of the passes of a loop that searches the string plan B for a space. On passes 1 to 4 the characters p, l, a and n do not match and are displayed. On pass 5 the space matches and break ends the loop. The character B is never reached. These are the passes of the first worked example. The row for the match is marked.](./assets/diagrams/stop-a-search-at-a-match-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Stop a search at a match on Quarry School](https://quarry.school/courses/programming-in-python/repeated-work/stop-a-search-at-a-match/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/programming-in-python/repeated-work/stop-a-search-at-a-match.md)
 - **Previous in unit:** [Keep a running total](./keep-a-running-total.md)
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — Tracing each item in order when a search finds no match
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

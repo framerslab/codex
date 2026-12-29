@@ -55,6 +55,10 @@ Sort an omega-3 by its source: ALA comes mainly from plant oils, and EPA and DHA
 
 ALA is not a large source of EPA and DHA in the body. The office says the body converts some ALA into EPA and then DHA, but only in very small amounts.
 
+## Diagrams
+
+![A table in two columns, omega-3 and where it is found, with three rows.](./assets/diagrams/name-the-three-main-omega-3s-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the three main omega-3s on Quarry School](https://quarry.school/courses/nutrition/essential-fatty-acids-and-omega-3s/name-the-three-main-omega-3s/)

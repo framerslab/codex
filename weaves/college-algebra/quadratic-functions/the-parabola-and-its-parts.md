@@ -62,6 +62,10 @@ y-intercept: the one point of the graph with x = 0. x-intercepts: the points of 
 
 Wrong: a maximum is the point (h, k). Right: the vertex is (h, k); the maximum is the height k.
 
+## Diagrams
+
+![The graph of y = (x − 2)² − 1 for x from −1 to 5, with the vertex marked.](./assets/diagrams/the-parabola-and-its-parts-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The parabola and its parts on Quarry School](https://quarry.school/courses/college-algebra/quadratic-functions/the-parabola-and-its-parts/)

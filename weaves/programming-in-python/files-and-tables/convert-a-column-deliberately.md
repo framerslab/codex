@@ -22,15 +22,14 @@ relationships:
   prerequisites: &id001
   - programming-in-python/files-and-tables/read-csv-rows
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/files-and-tables/write-a-summary-csv
   - programming-in-python/errors-and-tests/catch-a-specific-exception
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-02'
+  lastUpdated: '2026-12-29'
 ---
 
 # Convert a column deliberately
@@ -58,6 +57,10 @@ Adding `row[1]` without converting it joins text: the total of `'3'` and `'12'` 
 
 `int("2.5")` raises a ValueError. A column with decimal points needs `float()`.
 
+## Diagrams
+
+![A table of three text fields. The field 3 gives 3 with int and 3.0 with float. The field 2.5 raises ValueError with int and gives 2.5 with float. The field seven raises ValueError with both. The 2.5 row is marked.](./assets/diagrams/convert-a-column-deliberately-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Convert a column deliberately on Quarry School](https://quarry.school/courses/programming-in-python/files-and-tables/convert-a-column-deliberately/)
@@ -66,4 +69,3 @@ Adding `row[1]` without converting it joins text: the total of `'3'` and `'12'` 
 - **Next in unit:** [Write a summary CSV](./write-a-summary-csv.md)
 - **Builds on:** [Read CSV rows](../../programming-in-python/files-and-tables/read-csv-rows.md) — Every field a CSV reader gives is a string
 - **Comes back in:** [Catch a specific exception](../../programming-in-python/errors-and-tests/catch-a-specific-exception.md) — int() raising a ValueError on text that is not a whole number
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

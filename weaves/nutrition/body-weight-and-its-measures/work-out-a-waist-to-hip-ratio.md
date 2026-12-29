@@ -55,6 +55,10 @@ Work out the waist-to-hip ratio as the textbook does: the waist circumference di
 
 Divide the waist by the hip, not the hip by the waist. 40 ÷ 32 = 1.25 is the ratio turned upside down.
 
+## Diagrams
+
+![A table in two columns, step and value, with three rows.](./assets/diagrams/work-out-a-waist-to-hip-ratio-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Work out a waist-to-hip ratio on Quarry School](https://quarry.school/courses/nutrition/body-weight-and-its-measures/work-out-a-waist-to-hip-ratio/)

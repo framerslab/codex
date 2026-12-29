@@ -1,0 +1,14 @@
+slug: inference-kv-cache-quantization-and-long-context
+title: Inference, KV cache, quantization, and long context
+kind: unit
+summary: Account for prefill and decode hardware bottlenecks with exact KV-cache memory formulas, control
+  token sampling with temperature, nucleus truncation, and finite-state grammar masks, reduce weight storage
+  with affine quantization and...
+tags:
+- computing
+- quarry-school
+- transformers-and-llms
+relationships:
+- targetSlug: post-training-sft-rlhf-and-dpo
+  type: follows
+  strength: 1.0

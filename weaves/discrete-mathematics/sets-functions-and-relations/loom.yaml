@@ -1,0 +1,10 @@
+slug: sets-functions-and-relations
+title: Sets, functions, and relations
+kind: unit
+summary: Sets provide the universal containers of discrete mathematics, functions map elements precisely
+  between them, and relations capture structure inside a set. This unit covers set operations, power sets,
+  Cartesian products, injective and...
+tags:
+- discrete-mathematics
+- mathematics
+- quarry-school

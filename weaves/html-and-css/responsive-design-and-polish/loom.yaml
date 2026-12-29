@@ -1,0 +1,14 @@
+slug: responsive-design-and-polish
+title: Responsive design and polish
+kind: unit
+summary: Adjust layouts and styles for viewport size, component container width, color scheme, and motion
+  settings. Combine mobile-first media queries and container queries with dark-mode custom properties,
+  visible focus outlines, and CSS motion...
+tags:
+- computing
+- html-and-css
+- quarry-school
+relationships:
+- targetSlug: modern-layout-with-flexbox-and-grid
+  type: follows
+  strength: 1.0

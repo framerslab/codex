@@ -55,6 +55,10 @@ Sort a study by what its researchers do: observe populations, change a variable 
 
 Every randomized clinical trial changes something between groups, but what makes it randomized is that chance, not the researchers or the participants, decides each person’s group.
 
+## Diagrams
+
+![A table in two columns, type of study and what it does, with four rows.](./assets/diagrams/sort-a-study-by-its-type-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort a study by its type on Quarry School](https://quarry.school/courses/nutrition/how-nutrition-science-works/sort-a-study-by-its-type/)

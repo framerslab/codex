@@ -24,9 +24,9 @@ relationships:
   - computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs
   - computer-science-foundations/reason-with-true-and-false/check-two-rules
   requires: *id001
-  references:
-  - programming-in-python
-  seeAlso: []
+  references: []
+  seeAlso:
+  - discrete-mathematics/proof-techniques-and-induction/direct-proofs-and-proof-by-cases
 publishing:
   status: published
   license: CC-BY-4.0
@@ -59,6 +59,10 @@ After several passing tests it is tempting to call the procedure correct. The th
 
 A second slip is patching the counterexample alone, for instance with a new step that announces `-3` for that one row. The row `-9 -4` would then fail in the same way. Correct the steps that cause the error by restoring the first two steps of the largest-card procedure of lesson 2. Step 1 takes the first card and writes its number on the slip, and step 2 goes on with the cards that are left.
 
+## Diagrams
+
+![A table of four tests of the changed procedure, with the expected output and the announced output of each. For the row 4 9 2 both are 9. For the row 7 both are 7. For the row 5 5 3 both are 5. For the row -3 -8 the expected output is -3 and the procedure announces 0. That last row is marked as the counterexample.](./assets/diagrams/check-a-procedure-against-a-counterexample-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Check a procedure against a counterexample on Quarry School](https://quarry.school/courses/computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample/)
@@ -66,4 +70,4 @@ A second slip is patching the counterexample alone, for instance with a new step
 - **Previous in unit:** [Explain when a repetition ends](./explain-when-a-repetition-ends.md)
 - **Builds on:** [State inputs and outputs](../../computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs.md) — Testing the expected result for an allowed input
 - **Builds on:** [Check two rules against every input pair](../../computer-science-foundations/reason-with-true-and-false/check-two-rules.md) — Using a disagreeing input as a counterexample to a general claim
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Direct proofs and proof by cases](../../discrete-mathematics/proof-techniques-and-induction/direct-proofs-and-proof-by-cases.md) — Refuting universal claims by exhibiting one concrete input satisfying hypotheses while failing the conclusion

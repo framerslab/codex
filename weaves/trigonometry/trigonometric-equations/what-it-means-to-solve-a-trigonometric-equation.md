@@ -56,6 +56,10 @@ A solution of a **trigonometric equation** is an angle t that makes it true. For
 
 Stopping at the first angle you find. When −1 < c < 1 and c ≠ 0, sin t = c has a second solution on one turn, the mirror image across the vertical axis, and every solution comes back after each full turn. Before you finish, ask two questions: did I find both points, and does the question want one turn or more?
 
+## Diagrams
+
+![The graph of y = sin x for x from 0 to 4π, with the period marked.](./assets/diagrams/what-it-means-to-solve-a-trigonometric-equation-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [What it means to solve a trigonometric equation on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/what-it-means-to-solve-a-trigonometric-equation/)

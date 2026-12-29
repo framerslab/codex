@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/repeated-work/read-a-for-loop
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/repeated-work/trace-a-while-loop
   - programming-in-python/organize-a-small-program/draw-repeatable-random-numbers
@@ -59,6 +58,10 @@ The usual slip is a stop one short. `range(1, 5)` ends at 4, so a loop meant to 
 
 Counting down needs a negative step. `range(5, 1)` holds no numbers, because its step is 1 and 5 is not below 1. The loop makes no passes and nothing is displayed. Write `range(5, 1, -1)` for 5, 4, 3 and 2.
 
+## Diagrams
+
+![A table of three calls of range. range(5) gives 0 1 2 3 4. range(1, 6) gives 1 2 3 4 5. range(5, 0, -1) gives 5 4 3 2 1. Each list starts at the start and moves by the step up to, but not including, the stop, as the rule of this lesson says. The row for range(1, 6) is marked.](./assets/diagrams/choose-the-bounds-of-range-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Choose the bounds of range on Quarry School](https://quarry.school/courses/programming-in-python/repeated-work/choose-the-bounds-of-range/)
@@ -67,4 +70,3 @@ Counting down needs a negative step. `range(5, 1)` holds no numbers, because its
 - **Next in unit:** [Trace a while loop](./trace-a-while-loop.md)
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — Supplying the for loop's sequence of items
 - **Comes back in:** [Draw repeatable random numbers](../../programming-in-python/organize-a-small-program/draw-repeatable-random-numbers.md) — range() stopping before its end value
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

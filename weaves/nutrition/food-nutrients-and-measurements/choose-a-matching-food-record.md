@@ -56,6 +56,10 @@ If you pick the first card in the set, you get DEMO-A, with a value for raw carr
 
 DEMO-A, DEMO-B and DEMO-C are fictional practice identifiers. For a live FoodData Central lookup, copy the FDC ID from the entry you used. The FoodData Central API can use that ID to retrieve the entry’s details.
 
+## Diagrams
+
+![Three fictional carrot records give sodium in mg per 100 g. DEMO-A is FNDDS, raw and plain, at 60 mg. DEMO-B is Branded Foods, cooked, drained and salted, at 180 mg. DEMO-C is FNDDS, cooked, drained and without added salt, at 45 mg. DEMO-C matches the request.](./assets/diagrams/choose-a-matching-food-record-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Match a food record on Quarry School](https://quarry.school/courses/nutrition/food-nutrients-and-measurements/choose-a-matching-food-record/)

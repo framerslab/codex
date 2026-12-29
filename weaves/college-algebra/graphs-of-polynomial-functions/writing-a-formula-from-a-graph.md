@@ -92,6 +92,10 @@ Assuming the number in front is 1. Use a point off the x-axis to solve for it.
 
 When the graph shows every zero and all are real, each zero gives a factor: a zero at c gives x minus c. A straight crossing gets power one. A touch and turn needs an even power, and two is the lowest. The lowest powers are only a start: the finished formula must fit every given fact. Then one exact point off the x-axis finds the number in front. For a graph that crosses at negative two, touches at one, and passes through zero, four, write a, times x plus two, times the square of x minus one. Zero gives four equals two a, so a is two.
 
+## Diagrams
+
+![The graph of y = 2(x − 1)² − 8 for x from −3 to 5, solid, beside y = (x − 1)² − 4, dashed.](./assets/diagrams/writing-a-formula-from-a-graph-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Writing a formula from a graph on Quarry School](https://quarry.school/courses/college-algebra/graphs-of-polynomial-functions/writing-a-formula-from-a-graph/)

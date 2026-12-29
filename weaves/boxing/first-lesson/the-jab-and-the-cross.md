@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # The jab and the cross
@@ -56,6 +56,16 @@ A straight punch goes straight to its target and returns by the same line to the
 ## Watch Out
 
 If your fist comes back on a different line from the one it went out on, put it right: in Boxing Canada's manual, a straight punch returns along the same line to the place it left. Back there, your elbows sit close to your ribs and your arms are bent, as they do in your stance.
+
+## Diagrams
+
+![A boxer seen from the side throwing a jab in the orthodox stance: the left arm straight out at shoulder height, the right fist still by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-1.svg)
+
+![A boxer seen from the side throwing a jab in the southpaw stance: the right arm straight out at shoulder height, the left fist still by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-2.svg)
+
+![A boxer seen from the side throwing a cross in the orthodox stance: the right arm straight out at shoulder height, the rear heel turned up, the left fist back by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-3.svg)
+
+![A boxer seen from the side throwing a cross in the southpaw stance: the left arm straight out at shoulder height, the rear heel turned up, the right fist back by the chin, and arrows for the line out and back.](./assets/diagrams/the-jab-and-the-cross-picture-4.svg)
 
 ## Connections
 

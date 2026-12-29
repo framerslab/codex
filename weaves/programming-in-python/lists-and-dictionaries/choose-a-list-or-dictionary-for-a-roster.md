@@ -24,8 +24,7 @@ relationships:
   - programming-in-python/lists-and-dictionaries/build-an-ordered-list
   - programming-in-python/lists-and-dictionaries/look-up-a-key
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -59,6 +58,10 @@ Using a name as a list index stops the program: `seats["Cy"]` raises a TypeError
 
 Using one dictionary for values that share a key loses one of them: storing a second value with the same key replaces the first.
 
+## Diagrams
+
+![A table of three roster questions. Who sits second is answered by the list, read with seats\[1\]. Cy's room is answered by the dictionary, read with rooms with the key Cy. Who is first is answered by the list, read with seats\[0\]. The first two rows are marked.](./assets/diagrams/choose-a-list-or-dictionary-for-a-roster-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Choose a list or dictionary for a roster on Quarry School](https://quarry.school/courses/programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster/)
@@ -66,4 +69,3 @@ Using one dictionary for values that share a key loses one of them: storing a se
 - **Previous in unit:** [Count repeated labels](./count-repeated-labels.md)
 - **Builds on:** [Build an ordered list](../../programming-in-python/lists-and-dictionaries/build-an-ordered-list.md) — Looking up a list member by position
 - **Builds on:** [Look up a key](../../programming-in-python/lists-and-dictionaries/look-up-a-key.md) — Looking up a dictionary value by its unique key
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

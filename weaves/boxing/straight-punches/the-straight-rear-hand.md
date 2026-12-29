@@ -58,6 +58,12 @@ Boxing Canada's manual has the boxer drive off the rear foot, turn the hips and 
 
 A common error in England Boxing's handbook is the arm punch, where the hips do not turn and the arm does all the work. To put it right, the handbook has the rear foot turn a quarter turn on its ball with a fast turn of the hips as the rear arm extends.
 
+## Diagrams
+
+![A boxer seen from the side throwing a cross in the orthodox stance: the right arm straight out at shoulder height, the rear heel turned up, the left fist back by the chin, and arrows for the line out and back.](./assets/diagrams/the-straight-rear-hand-picture-1.svg)
+
+![A boxer seen from the side throwing a cross in the southpaw stance: the left arm straight out at shoulder height, the rear heel turned up, the right fist back by the chin, and arrows for the line out and back.](./assets/diagrams/the-straight-rear-hand-picture-2.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The straight rear hand to head and body on Quarry School](https://quarry.school/courses/boxing/straight-punches/the-straight-rear-hand/)

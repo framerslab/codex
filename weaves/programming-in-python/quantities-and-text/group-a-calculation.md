@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/quantities-and-text/choose-an-arithmetic-operator
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/quantities-and-text/keep-a-remainder
   - programming-in-python/readable-code/space-a-line-for-a-reader
@@ -55,6 +54,10 @@ When parentheses group an addition, do the addition inside them before multiplyi
 
 Reading `6 + 3 * 4` strictly from left to right would give 36. Python does `3 * 4` first, which counts 12 rings, then adds six clips once, for 18 pieces. To count six clips in every kit, group the two counts as `(6 + 3) * 4`.
 
+## Diagrams
+
+![Four kit trays each contain six filled marks for clips and three open marks for rings. That is nine marks per kit and 36 marks in all.](./assets/diagrams/group-a-calculation-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Group a calculation on Quarry School](https://quarry.school/courses/programming-in-python/quantities-and-text/group-a-calculation/)
@@ -63,4 +66,3 @@ Reading `6 + 3 * 4` strictly from left to right would give 36. Python does `3 * 
 - **Next in unit:** [Keep a remainder](./keep-a-remainder.md)
 - **Builds on:** [Choose an arithmetic operator](../../programming-in-python/quantities-and-text/choose-an-arithmetic-operator.md) — Adding and multiplying numeric amounts
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — Without parentheses, Python multiplies before it adds
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

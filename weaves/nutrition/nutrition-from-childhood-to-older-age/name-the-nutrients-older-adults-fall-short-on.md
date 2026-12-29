@@ -2,12 +2,10 @@
 id: fb371123-dcf8-5a02-9ea4-7ad7d04c8b5f
 slug: name-the-nutrients-older-adults-fall-short-on
 title: Name the nutrients older adults fall short on
-summary: The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern for everyone,
-  calcium, vitamin D, potassium and dietary fiber, apply to older adults, ages 60 and older, and that
-  several additional...
+summary: The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern for the general
+  U.S.
 extractiveSummary: The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern
-  for everyone, calcium, vitamin D, potassium and dietary fiber, apply to older adults, ages 60 and older,
-  and that several additional...
+  for the general U.S.
 version: 1.0.0
 contentType: lesson
 taxonomy:
@@ -32,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the nutrients older adults fall short on
@@ -41,7 +39,7 @@ publishing:
 
 ## Overview
 
-The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern for everyone, calcium, vitamin D, potassium and dietary fiber, apply to older adults, ages 60 and older, and that several additional nutrients are more likely to be underconsumed in this stage, including dietary protein and vitamin B12. They say about 50 percent of women and 30 percent of men 71 and older fall short of protein foods recommendations.
+The Dietary Guidelines for Americans, 2020–2025 say the nutrients of public concern for the general U.S. population, calcium, vitamin D, potassium and dietary fiber, apply to older adults, ages 60 and older, and that several additional nutrients are more likely to be underconsumed in this stage, including dietary protein and vitamin B12. Among people 71 and older, they say, about 50 percent of women and 30 percent of men do not meet the protein foods recommendations.
 
 ## Core Rule
 
@@ -49,13 +47,17 @@ Name the additional nutrients the 2020–2025 Guidelines single out for older ad
 
 ## Key Steps
 
-1. Start from the stage: older adults, ages 60 and older.
-2. Name the additional nutrients the Guidelines single out for this stage: protein and vitamin B12.
-3. Give both reasons for vitamin B12: the ability to absorb it can decrease with age, and certain medications can decrease its absorption.
+1. Start from a made-up group: 200 men aged 71 and older.
+2. Read the share the Guidelines give for men that age: about 30 percent fall short of protein foods recommendations.
+3. Work out the number: 30 percent of 200 is about 60 men.
 
 ## Watch Out
 
-Eating less overall does not lower every need. The 2025–2030 Guidelines say some older adults need fewer calories but still require equal or greater amounts of protein, vitamin B12, vitamin D and calcium.
+The shares of 50 and 30 percent count the people who fall short, not how much protein they lack. They are for ages 71 and older, not for everyone aged 60 and older.
+
+## Diagrams
+
+![A table in two columns, group and number out of 100, with two rows.](./assets/diagrams/name-the-nutrients-older-adults-fall-short-on-picture-1.svg)
 
 ## Connections
 

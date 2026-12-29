@@ -56,6 +56,10 @@ To read the edition’s range for a made-up body weight, multiply the weight in 
 
 The goal is per kilogram of body weight, not per pound, so write the weight in kilograms before multiplying.
 
+## Diagrams
+
+![A table in three columns, body weight, low end and high end, with three rows.](./assets/diagrams/work-out-a-protein-goal-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Work out a protein goal on Quarry School](https://quarry.school/courses/nutrition/the-dietary-guidelines-for-americans/work-out-a-protein-goal/)

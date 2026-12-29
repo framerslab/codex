@@ -1,0 +1,14 @@
+slug: the-ground
+title: The ground
+kind: unit
+summary: This unit covers the ground, as the US Army's combatives manual, TC 3-25.150, teaches it, with
+  the amateur rules that bound it. Its lessons go through the four dominant positions and who is on top
+  in each; moving on the ground, from...
+tags:
+- mma
+- quarry-school
+- sport
+relationships:
+- targetSlug: clinch-and-takedowns
+  type: follows
+  strength: 1.0

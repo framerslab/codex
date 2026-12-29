@@ -55,6 +55,10 @@ Read the ingredient list for any food substance never or rarely used in kitchens
 
 Not every additive marks group 4. The report says additives that prolong a product's life, protect its original properties or prevent the growth of microorganisms may also be used in processed foods and culinary ingredients.
 
+## Diagrams
+
+![A table in two columns, kind of item and an example, with two rows.](./assets/diagrams/spot-an-ultra-processed-food-on-its-ingredient-list-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Spot an ultra-processed food on its ingredient list on Quarry School](https://quarry.school/courses/nutrition/highly-processed-foods-and-the-nova-groups/spot-an-ultra-processed-food-on-its-ingredient-list/)

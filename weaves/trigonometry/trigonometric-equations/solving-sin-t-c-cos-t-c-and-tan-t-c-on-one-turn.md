@@ -59,6 +59,10 @@ For 0 ≤ t < 2π, when c is not an axis value and the function can reach it: th
 
 Stopping at the table. The table gives only the size of c, so answering t = [[π|6]] to sin t = −[[1|2]] loses the sign: sin [[π|6]] is +[[1|2]]. After the table, always pick the two quadrants from the sign of c, write an angle in each, and put both answers back into the equation.
 
+## Diagrams
+
+![When the equation has answers and none sits on an axis, find the sign of c for your function: exactly two quadrants show it, and one answer lives in each.](./assets/diagrams/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Solving sin t = c, cos t = c and tan t = c on one turn on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/solving-sin-t-c-cos-t-c-and-tan-t-c-on-one-turn/)

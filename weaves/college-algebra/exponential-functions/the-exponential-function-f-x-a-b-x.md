@@ -90,6 +90,10 @@ Multiplying a by b before taking the power. 3 · 2⁴ is 3 · 16 = 48, not 6⁴ 
 
 Picture a jar of bacteria that starts with three thousand cells and doubles every hour. Measured in thousands of cells, the amount after x hours is three times two raised to the power x. Two numbers tell the story. a is the amount at the start, when x is zero. b is what each step multiplies by, the growth factor. The base b is positive and not one, and a is not zero. For three times two to the x, f of four is three times sixteen, forty-eight, and f of negative one is three halves.
 
+## Diagrams
+
+![The graph of y = 3·2^x for x from −3 to 4.](./assets/diagrams/the-exponential-function-f-x-a-b-x-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The exponential function f(x) = a · b^{x} on Quarry School](https://quarry.school/courses/college-algebra/exponential-functions/the-exponential-function-f-x-a-b-x/)

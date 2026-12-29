@@ -56,6 +56,10 @@ When both lines give grams for one serving, subtract the printed added sugars fr
 
 Adding 11 g and 4 g gives 15 g, the wrong total. That’s **double-counting**, which means counting the same amount twice. The 4 g was already counted in the 11 g per serving.
 
+## Diagrams
+
+![The label gives 11 g total sugars and marks the indented Includes 4 g Added Sugars line. One strip below has eleven cells, with four filled and seven open.](./assets/diagrams/total-and-added-sugars-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the two sugars lines together on Quarry School](https://quarry.school/courses/nutrition/read-a-food-label/total-and-added-sugars/)

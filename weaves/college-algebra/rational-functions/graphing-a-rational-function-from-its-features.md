@@ -58,6 +58,10 @@ For a top that is not the constant 0, split the x-axis at every x-intercept, eve
 
 The most common mistake is to plot a handful of points and join them all in one stroke, straight through a vertical asymptote. The function has no output at a vertical asymptote, so no part of the curve may pass through that dashed line. Draw every asymptote first, lift the pencil at each vertical one, and let the test point on each side decide whether that side climbs or dives.
 
+## Diagrams
+
+![The graph of y = −6/(x + 1) + 2 for x from −9 to 7, with the asymptotes marked.](./assets/diagrams/graphing-a-rational-function-from-its-features-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Graphing a rational function from its features on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/graphing-a-rational-function-from-its-features/)

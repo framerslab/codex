@@ -87,6 +87,10 @@ Deciding there is no zero because two outputs have the same sign. Between them, 
 
 Picture an unbroken trail that starts below sea level and ends above it. Somewhere, it must pass through sea level. A polynomial's graph is unbroken too. If its output is negative at one input and positive at another, the graph must cross the x-axis between them. That is the Intermediate Value Theorem, and intermediate means in between. For x cubed plus x minus three, the output at one is negative one, and at two it is seven. So a zero lies between one and two. Testing tenths traps a zero between one point two and one point three. If the signs match, you learn nothing.
 
+## Diagrams
+
+![The graph of y = x³ − 2 for x from −1 to 2.5.](./assets/diagrams/the-intermediate-value-theorem-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The Intermediate Value Theorem on Quarry School](https://quarry.school/courses/college-algebra/graphs-of-polynomial-functions/the-intermediate-value-theorem/)

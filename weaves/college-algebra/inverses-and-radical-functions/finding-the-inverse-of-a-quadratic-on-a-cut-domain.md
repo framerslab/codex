@@ -57,6 +57,14 @@ For f(x) = a(x − h)² + k on the restricted domain x ≥ h, the inverse functi
 
 Writing the plus root out of habit. The root step always produces ±, and the plus sign is right only when the right half of the parabola was kept. When the restricted domain is x ≤ h, the answer needs the minus sign. To avoid the mistake, carry the domain note through the swap, read it before you choose the sign, and test one number that is not the vertex.
 
+## Diagrams
+
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./assets/diagrams/finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-1.svg)
+
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./assets/diagrams/finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-2.svg)
+
+![The graph of y = √(x − 2) + 3 for x from 0 to 12, solid, beside y = −√(x − 2) + 3, dashed.](./assets/diagrams/finding-the-inverse-of-a-quadratic-on-a-cut-domain-picture-3.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Finding the inverse of a quadratic on a cut domain on Quarry School](https://quarry.school/courses/college-algebra/inverses-and-radical-functions/finding-the-inverse-of-a-quadratic-on-a-cut-domain/)

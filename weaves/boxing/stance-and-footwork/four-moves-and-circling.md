@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-29'
 ---
 
 # The four moves, circling, and the errors
@@ -56,6 +56,24 @@ In Boxing Canada's manual, the feet never cross, and both feet are planted when 
 ## Watch Out
 
 Boxing Canada's grid names crossing the legs while moving as a common error. Put it right as Boxing Canada's manual describes: lead with the left foot to go left and the right foot to go right, in short shuffling paces, and keep the feet from crossing.
+
+## Diagrams
+
+![Orthodox feet seen from above with an arrow forward from each: the left, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/four-moves-and-circling-picture-1.svg)
+
+![Southpaw feet seen from above with an arrow forward from each: the right, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/four-moves-and-circling-picture-2.svg)
+
+![Orthodox feet seen from above with an arrow back from each: the right, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/four-moves-and-circling-picture-3.svg)
+
+![Southpaw feet seen from above with an arrow back from each: the left, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/four-moves-and-circling-picture-4.svg)
+
+![Orthodox feet seen from above with an arrow to the left from each: the left, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/four-moves-and-circling-picture-5.svg)
+
+![Southpaw feet seen from above with an arrow to the right from each: the right, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/four-moves-and-circling-picture-6.svg)
+
+![Orthodox feet seen from above with an arrow to the right from each: the right, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/four-moves-and-circling-picture-7.svg)
+
+![Southpaw feet seen from above with an arrow to the left from each: the left, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/four-moves-and-circling-picture-8.svg)
 
 ## Connections
 

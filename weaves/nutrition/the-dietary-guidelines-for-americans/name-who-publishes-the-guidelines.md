@@ -54,6 +54,10 @@ Name the Guidelines by their publishers and edition: USDA and HHS publish them j
 
 The advice changes between editions, so name the edition with any number you quote. The 2020–2025 edition limited added sugars to less than 10 percent of calories a day from age 2, and the 2025–2030 edition says one meal should contain no more than 10 grams of added sugars.
 
+## Diagrams
+
+![A table in two columns, question and answer, with three rows.](./assets/diagrams/name-who-publishes-the-guidelines-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name who publishes the Guidelines on Quarry School](https://quarry.school/courses/nutrition/the-dietary-guidelines-for-americans/name-who-publishes-the-guidelines/)

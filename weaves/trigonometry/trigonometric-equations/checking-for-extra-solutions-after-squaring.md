@@ -58,6 +58,10 @@ If a = b, then a² = b², but a² = b² only tells you that a = b or a = −b. S
 
 Writing the candidates as the answer. After squaring sin t + cos t = 1, the list 0, [[π|2]], π, [[3π|2]] looks finished, but at t = π the left side is sin π + cos π = 0 + (−1) = −1, not 1, and [[3π|2]] fails the same way. Put every candidate back into the original equation, never the squared one, before you write the answer.
 
+## Diagrams
+
+![The graph of y = 1.4142 sin(x + π/4) for x from 0 to 2π.](./assets/diagrams/checking-for-extra-solutions-after-squaring-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Checking for extra solutions after squaring on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/checking-for-extra-solutions-after-squaring/)

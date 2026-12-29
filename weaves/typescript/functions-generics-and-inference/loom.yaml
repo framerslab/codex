@@ -1,0 +1,14 @@
+slug: functions-generics-and-inference
+title: Functions, generics, and inference
+kind: unit
+summary: Write typed function signatures, callbacks, and overloads, parameterize reusable code with constrained
+  generics, steer type inference with const assertions and satisfies, and narrow values across boundaries
+  with type predicates and...
+tags:
+- computing
+- quarry-school
+- typescript
+relationships:
+- targetSlug: type-system-foundations-and-narrowing
+  type: follows
+  strength: 1.0

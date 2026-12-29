@@ -63,6 +63,10 @@ Domain: [−1, 1]. Range: [−[[π|2]], [[π|2]]], which is −90° to 90°.
 
 Answering with an angle outside the range. For arcsin(−[[1|2]]) it is tempting to write [[7π|6]] or [[11π|6]]: both have sine −[[1|2]], but neither lies between −[[π|2]] and [[π|2]]. The inverse sine answers only with angles from −90° to 90°, so a negative input always gets a negative angle, here −[[π|6]]. Before you write any arcsin answer, check that it lies in that stretch.
 
+## Diagrams
+
+![The unit circle with the point π/6 at 30° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-inverse-sine-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The inverse sine on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/the-inverse-sine/)

@@ -54,6 +54,10 @@ Match the program to who it serves: SNAP to low-income households, and WIC to lo
 
 WIC is not only for infants. The service says it serves low-income pregnant and postpartum women and children up to age 5 as well.
 
+## Diagrams
+
+![A table in two columns, program and group, with three rows.](./assets/diagrams/name-the-federal-food-assistance-programs-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the federal food assistance programs on Quarry School](https://quarry.school/courses/nutrition/food-security-and-food-assistance/name-the-federal-food-assistance-programs/)

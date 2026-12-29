@@ -58,6 +58,10 @@ In symbols, for any number c: f(x) = (x − c) · q(x) + r, and r = f(c).
 
 Wrong: divide by x + 6 with c = 6. Right: set x + 6 = 0, so c = −6.
 
+## Diagrams
+
+![The graph of y = (x − 1)³ + 2 for x from −1.5 to 3.5.](./assets/diagrams/the-remainder-theorem-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The Remainder Theorem on Quarry School](https://quarry.school/courses/college-algebra/zeros-of-polynomial-functions/the-remainder-theorem/)

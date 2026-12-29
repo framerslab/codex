@@ -55,6 +55,10 @@ For a product from one food group, check the food group minimum first, then each
 
 The limits are not the same for every food group. For a dairy product FDA's table allows 2.5 g added sugars and 2 g saturated fat per RACC, against 5 g and 1 g for a grains product.
 
+## Diagrams
+
+![A table in two columns, criterion and amount per RACC, with four rows.](./assets/diagrams/check-a-food-against-the-healthy-claim-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Check a food against the healthy claim on Quarry School](https://quarry.school/courses/nutrition/claims-on-food-labels-and-dietary-supplements/check-a-food-against-the-healthy-claim/)

@@ -32,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # A first competition, if you want one
@@ -51,7 +51,7 @@ From June 1, 2026, England Boxing's 2026 rule book asks for an annual medical re
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Ask the club coach whether you are judged skilled and fit enough for a competition, as Boxing Canada's 2016 manual requires before any.
-3. In England, ask the club to check the Digital BCR1 annual medical and the 30 days of active sparring on The Locker that England Boxing's 2026 rule book requires before a first bout.
+3. In England, ask the club to check that your Digital BCR1 annual medical is recorded on The Locker and that you have at least 30 days of active sparring, as England Boxing's 2026 rule book requires before a first bout.
 4. In the United States, declare all your combat sports experience when you register or renew, as USA Boxing's 2026 rule book requires.
 5. Ask which first bout the club has in mind, naming the Development bouts and For One Night Only of England Boxing's 2026 rule book. In the United States, name the Developmental Bouts of USA Boxing's 2026 rule book.
 

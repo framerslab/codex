@@ -30,6 +30,7 @@ relationships:
   - college-algebra/complex-numbers/powers-of-i-repeat-every-four
   - college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs
   - college-algebra/zeros-of-polynomial-functions/building-a-polynomial-from-its-zeros
+  - linear-algebra/bases-complex-spaces-and-networks/complex-eigenvalues-and-inner-products
 publishing:
   status: published
   license: CC-BY-4.0
@@ -93,6 +94,10 @@ To divide, multiply top and bottom by the bottom's conjugate: the same real part
 
 The conjugate of a number keeps its real part and flips the sign of its imaginary part. A number times its conjugate is a plain number: the real part squared plus the imaginary part squared, a sum of two squares. To divide, first make sure the bottom is not zero. Then multiply the top and the bottom by the conjugate of the bottom. For ten plus eleven i, over three plus two i, use three minus two i. The bottom becomes nine plus four, which is thirteen. The top becomes fifty-two plus thirteen i. Divide each part by thirteen, and the answer is four plus i. The usual mistake is subtracting on the bottom. Add the two squares.
 
+## Diagrams
+
+![The graph of y = 0 for x from −1 to 5.](./assets/diagrams/the-conjugate-and-dividing-complex-numbers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The conjugate and dividing complex numbers on Quarry School](https://quarry.school/courses/college-algebra/complex-numbers/the-conjugate-and-dividing-complex-numbers/)
@@ -103,3 +108,4 @@ The conjugate of a number keeps its real part and flips the sign of its imaginar
 - **Builds on:** [The number i and the square root of a negative number](../../college-algebra/complex-numbers/the-number-i-and-the-square-root-of-a-negative-number.md) — Replacing i² with −1 so the denominator becomes real
 - **Comes back in:** [The Fundamental Theorem of Algebra and complex conjugate pairs](../../college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs.md) — Pairing each nonreal zero with its conjugate
 - **Comes back in:** [Building a polynomial from its zeros](../../college-algebra/zeros-of-polynomial-functions/building-a-polynomial-from-its-zeros.md) — Multiplying conjugate factors to get real coefficients
+- **Comes back in:** [Complex spaces and inner products](../../linear-algebra/bases-complex-spaces-and-networks/complex-eigenvalues-and-inner-products.md) — Taking complex conjugates to form conjugate transpose A* and positive complex norms

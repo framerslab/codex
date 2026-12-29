@@ -24,14 +24,14 @@ relationships:
   prerequisites: &id001
   - programming-in-python/quantities-and-text/index-and-slice-a-label
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/lists-and-dictionaries/update-an-item-by-index
   - programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster
   - programming-in-python/records-in-a-collection/read-a-list-of-records
   - programming-in-python/records-in-a-collection/keep-an-index-with-enumerate
   - programming-in-python/readable-code/keep-clear-of-the-keywords
+  - data-structures-and-algorithms/complexity-and-linear-structures/dynamic-arrays-linked-lists-and-two-pointers
 publishing:
   status: published
   license: CC-BY-4.0
@@ -64,6 +64,10 @@ The usual slip is counting from 1. In a list of 3 items, `queue[3]` is not the l
 
 Square brackets do two jobs here. In `["Ada", "Ben"]` they make a list; after a name, as in `queue[0]`, they read an item.
 
+## Diagrams
+
+![A table of the list queue. Index 0 holds Ada, the first item. Index 1 holds Ben. Index 2 holds Cy, which index -1 also gives. The row for index 0 is marked.](./assets/diagrams/build-an-ordered-list-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Build an ordered list on Quarry School](https://quarry.school/courses/programming-in-python/lists-and-dictionaries/build-an-ordered-list/)
@@ -75,4 +79,4 @@ Square brackets do two jobs here. In `["Ada", "Ben"]` they make a list; after a 
 - **Comes back in:** [Read a list of records](../../programming-in-python/records-in-a-collection/read-a-list-of-records.md) — Reading a list item by its index, counted from 0
 - **Comes back in:** [Keep an index with enumerate](../../programming-in-python/records-in-a-collection/keep-an-index-with-enumerate.md) — A list's indexes, counted from 0
 - **Comes back in:** [Keep clear of the keywords](../../programming-in-python/readable-code/keep-clear-of-the-keywords.md) — `len(a)` gives the number of items in a list
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Arrays, linked lists and two pointers](../../data-structures-and-algorithms/complexity-and-linear-structures/dynamic-arrays-linked-lists-and-two-pointers.md) — Connects Python list indexing and appending to underlying contiguous dynamic array complexity.

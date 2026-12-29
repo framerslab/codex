@@ -58,6 +58,10 @@ Name the hollow organs in the order food meets them: mouth, esophagus, stomach, 
 
 The liver belongs to the system but not to the tube: the NIDDK lists the liver, the pancreas and the gallbladder as solid organs, apart from the hollow organs of the GI tract.
 
+## Diagrams
+
+![A table in two columns, organs one to three and organs four to six, with three rows.](./assets/diagrams/trace-the-gi-tract-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace the GI tract on Quarry School](https://quarry.school/courses/nutrition/how-food-is-broken-down-and-absorbed/trace-the-gi-tract/)

@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Say where the body keeps its calcium
@@ -54,6 +54,10 @@ Read the body’s calcium as a store and a working share: more than 99 percent i
 ## Watch Out
 
 The 1 percent outside bone is small, but the textbook says it is there that calcium performs its most critical functions.
+
+## Diagrams
+
+![A table in two columns, place and share of the body’s calcium, with two rows.](./assets/diagrams/say-where-the-body-keeps-its-calcium-picture-1.svg)
 
 ## Connections
 

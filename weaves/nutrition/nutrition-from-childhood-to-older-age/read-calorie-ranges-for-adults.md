@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read calorie ranges for adults
@@ -54,6 +54,10 @@ Find the row for the adult's age and read the column for the adult's sex; the ra
 ## Watch Out
 
 Lower calorie needs do not mean lower nutrient needs. The Guidelines say older adults generally have lower calorie needs but similar or even increased nutrient needs compared with younger adults.
+
+## Diagrams
+
+![A table in three columns, age, females and males, with three rows.](./assets/diagrams/read-calorie-ranges-for-adults-picture-1.svg)
 
 ## Connections
 

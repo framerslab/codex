@@ -23,11 +23,11 @@ relationships:
   prerequisites: &id001
   - programming-in-python/lists-and-dictionaries/update-an-item-by-index
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/lists-and-dictionaries/count-repeated-labels
   - programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster
+  - data-structures-and-algorithms/hashing-and-sorting/hash-tables-collisions-and-load-factor
 publishing:
   status: published
   license: CC-BY-4.0
@@ -59,6 +59,10 @@ Reading a key that was never stored stops the program with a KeyError. When a ke
 
 A dictionary is not read by position. `phone[0]` looks for the key 0, not the first pair, and here it stops with a KeyError because 0 is not one of its keys.
 
+## Diagrams
+
+![A table of the dictionary phone after the worked example runs. The key Ada holds 4100, the key Ben 4139 and the key Cy 4127. The row for Ada is marked, since its value was replaced.](./assets/diagrams/look-up-a-key-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Look up a key on Quarry School](https://quarry.school/courses/programming-in-python/lists-and-dictionaries/look-up-a-key/)
@@ -67,4 +71,4 @@ A dictionary is not read by position. `phone[0]` looks for the key 0, not the fi
 - **Next in unit:** [Count repeated labels](./count-repeated-labels.md)
 - **Comes back in:** [Count repeated labels](../../programming-in-python/lists-and-dictionaries/count-repeated-labels.md) — Using a dictionary entry for each label and updating its value
 - **Comes back in:** [Choose a list or dictionary for a roster](../../programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster.md) — Looking up a dictionary value by its unique key
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Hash tables, collisions and load factor](../../data-structures-and-algorithms/hashing-and-sorting/hash-tables-collisions-and-load-factor.md) — Explains the hash bucket and collision machinery behind Python's dict key lookups.

@@ -23,8 +23,7 @@ relationships:
   - computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order
   - computer-science-foundations/networks/agree-on-a-message-format
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/networks/explain-a-duplicate-request
 publishing:
@@ -59,6 +58,10 @@ Waiting forever for an answer stalls the whole message. Without a timeout, a los
 
 Acknowledging a card before checking it defeats the purpose. An acknowledgment says the piece arrived and is usable; a card that fails the format checks is not acknowledged. The checks cannot catch every change: NOON turned into SOON on the way still passes them.
 
+## Diagrams
+
+![A table of Ana sending three pieces to Kai. Ana sends pieces 1, 2 and 3, and her list of pieces not yet acknowledged holds all three. Piece 2 is lost; ACK 1 and ACK 3 come back, leaving 2 on her list while Kai holds 1 and 3. Her time runs out and she sends piece 2 again. ACK 2 comes back, her list is empty and Kai holds all three. The timeout row is marked.](./assets/diagrams/use-acknowledgments-in-a-paper-protocol-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Use acknowledgments in a paper protocol on Quarry School](https://quarry.school/courses/computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol/)
@@ -67,4 +70,3 @@ Acknowledging a card before checking it defeats the purpose. An acknowledgment s
 - **Next in unit:** [Explain a duplicate request](./explain-a-duplicate-request.md)
 - **Builds on:** [Agree on a message format](../../computer-science-foundations/networks/agree-on-a-message-format.md) — Validating the incoming piece before acknowledging it
 - **Comes back in:** [Explain a duplicate request](../../computer-science-foundations/networks/explain-a-duplicate-request.md) — Following the retry when an acknowledgment does not arrive
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

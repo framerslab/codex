@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-28'
 ---
 
 # What happens in a first class
@@ -38,7 +38,7 @@ publishing:
 
 ## Overview
 
-This lesson sets out the order of training in the US Army's combatives manual, and what to ask a coach before a first class. The manual has instructors build a program in phases it calls **crawl**, **walk** and **run**. In the crawl phase, which comes first, the instructor stresses basic ground fighting and the techniques that control distance, and brings in stand-up fighting a little at a time. The manual has a technique taught **by the numbers** first, and done at combat speed once the instructor is confident the trainees can do it that way. In the walk phase, trainees take part in full sparring and in competitive matches. The manual also describes graded sets of rules for training and sparring that limit the techniques allowed, and says experience lets a fighter move from one set to the next. All of this is the manual's account of an Army program, not a club's class, so ask the coach how this club runs a first class.
+This lesson sets out the order of training in the US Army's combatives manual, and what to ask a coach before a first class. The manual has instructors build a program in phases it calls **crawl**, **walk** and **run**. In the crawl phase, which comes first, the instructor stresses basic ground fighting and the techniques that control distance, and brings in stand-up fighting a little at a time. The manual has a technique taught **by the numbers** first, and done at combat speed once the instructor is confident the trainees can do it that way. In the manual, by the numbers means step by step: the instructor breaks a technique into steps so that trainees can see each movement. In the walk phase, trainees take part in full sparring and in competitive matches. The manual also describes graded sets of rules for training and sparring that limit the techniques allowed, and says experience lets a fighter move from one set to the next. All of this is the manual's account of an Army program, not a club's class, so ask the coach how this club runs a first class.
 
 ## Core Rule
 

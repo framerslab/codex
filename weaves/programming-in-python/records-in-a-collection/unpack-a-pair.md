@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/records-in-a-collection/read-a-list-of-records
   - programming-in-python/records-in-a-collection/keep-an-index-with-enumerate
@@ -30,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Unpack a pair
@@ -57,6 +56,10 @@ Parentheses alone do not make a one-item tuple: `("kale")` is the string alone, 
 
 Unpacking needs the counts to match: two names for a tuple of three items raise a ValueError.
 
+## Diagrams
+
+![A table of three ways to read the tuple kale, 3. seed index 0 gives the string kale. seed index 1 gives 3. Unpacking seed into n and p gives n the string kale and p the number 3. The third row is marked.](./assets/diagrams/unpack-a-pair-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Unpack a pair on Quarry School](https://quarry.school/courses/programming-in-python/records-in-a-collection/unpack-a-pair/)
@@ -65,4 +68,3 @@ Unpacking needs the counts to match: two names for a tuple of three items raise 
 - **Comes back in:** [Read a list of records](../../programming-in-python/records-in-a-collection/read-a-list-of-records.md) — Unpacking a tuple into one name per item
 - **Comes back in:** [Keep an index with enumerate](../../programming-in-python/records-in-a-collection/keep-an-index-with-enumerate.md) — Unpacking a pair into two names
 - **Comes back in:** [Trace a change to a shared list](../../programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list.md) — A tuple cannot be changed after it is made
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

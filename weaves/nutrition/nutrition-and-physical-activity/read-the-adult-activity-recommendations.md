@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read the adult activity recommendations
@@ -39,7 +39,7 @@ publishing:
 
 ## Overview
 
-The textbook Human Nutrition reports the recommendations of the CDC and the American College of Sports Medicine (ACSM). “Adults should get at least 150 minutes of moderate-intensity aerobic physical activity or 75 minutes of vigorous-intensity aerobic physical activity each week,” the textbook says in its summary of them.
+The textbook Human Nutrition reports the recommendations of the CDC and the American College of Sports Medicine (ACSM). For adults, its summary gives two weekly figures to choose from: “at least 150 minutes of moderate-intensity aerobic physical activity” and “75 minutes of vigorous-intensity aerobic physical activity,” in the textbook’s words.
 
 ## Core Rule
 
@@ -54,6 +54,10 @@ Read the aerobic figure for the intensity, at least 150 minutes a week at modera
 ## Watch Out
 
 The aerobic figures are minutes a week, not minutes a day.
+
+## Diagrams
+
+![A table in two columns, activity and a week, with four rows.](./assets/diagrams/read-the-adult-activity-recommendations-picture-1.svg)
 
 ## Connections
 

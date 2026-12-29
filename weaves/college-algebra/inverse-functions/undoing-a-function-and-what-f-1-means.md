@@ -90,6 +90,10 @@ Reading f^{−1}(x) as [[1|f(x)]]. On the name of a function, −1 means inverse
 
 Think of a coat check. You hand over your coat and get a ticket. That is a function: coat in, ticket out. At the end of the night you run it backward: ticket in, coat out. When each ticket matches one coat, that backward process is the inverse function. If f turns three into seven, f inverse turns seven back into three. The small negative one in its name is a tag that means run backward. It is not a power, and it does not mean one over f. To find f inverse of b, ask which input made the output b.
 
+## Diagrams
+
+![A mapping diagram: 1 goes to 5, 2 goes to 9, 3 goes to 7, 4 goes to 2 and 7 goes to 10. It is a function.](./assets/diagrams/undoing-a-function-and-what-f-1-means-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Undoing a function, and what f^-1 means on Quarry School](https://quarry.school/courses/college-algebra/inverse-functions/undoing-a-function-and-what-f-1-means/)

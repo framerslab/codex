@@ -90,6 +90,10 @@ Using the wrong line. Say the question aloud first: one input with two outputs c
 
 To run a function backward, every output must come from just one input. Picture a coat check where two coats got ticket seven. The clerk holding a seven cannot know which coat to bring. A function where every output belongs to one input is called one-to-one. On a graph, slide a ruler held flat up the page. If it ever touches the graph in two places at once, the function is not one-to-one. For x squared minus three, the line at height one meets it at x equals negative two and at x equals two, so it has no inverse.
 
+## Diagrams
+
+![The graph of y = x² for x from −3 to 3.](./assets/diagrams/one-to-one-functions-and-the-horizontal-line-test-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [One-to-one functions and the horizontal line test on Quarry School](https://quarry.school/courses/college-algebra/inverse-functions/one-to-one-functions-and-the-horizontal-line-test/)

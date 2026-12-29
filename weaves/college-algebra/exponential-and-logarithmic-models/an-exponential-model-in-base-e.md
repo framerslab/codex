@@ -29,6 +29,7 @@ relationships:
   references: []
   seeAlso:
   - college-algebra/exponential-and-logarithmic-models/choosing-a-model-for-data
+  - calculus-1/differential-equations-intro/slope-fields-and-separable-differential-equations
 publishing:
   status: published
   license: CC-BY-4.0
@@ -58,6 +59,10 @@ For a > 0 and b > 0 with b ≠ 1: a · b^{t} = a · e^{kt} with k = ln b; going 
 
 Taking k equal to the percent rate. A growth of 8% per year has b = 1.08 and k = ln 1.08 ≈ 0.0770; writing 250e^{0.08t} grows faster, about 8.33% a year.
 
+## Diagrams
+
+![A table of the inputs b and the outputs k = ln b: 0.5 gives −0.6931, 0.85 gives −0.1625, 1.08 gives 0.077, 2 gives 0.6931 and 3 gives 1.0986.](./assets/diagrams/an-exponential-model-in-base-e-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [An exponential model in base e on Quarry School](https://quarry.school/courses/college-algebra/exponential-and-logarithmic-models/an-exponential-model-in-base-e/)
@@ -66,3 +71,4 @@ Taking k equal to the percent rate. A growth of 8% per year has b = 1.08 and k =
 - **Next in unit:** [Choosing a model for data](./choosing-a-model-for-data.md)
 - **Builds on:** [Common and natural logarithms](../../college-algebra/logarithmic-functions/common-and-natural-logarithms.md) — Using e raised to ln b to give back b
 - **Builds on:** [Growth and decay by a percent](../../college-algebra/exponential-functions/growth-and-decay-by-a-percent.md) — Turning a yearly percent growth rate into the factor b = 1 + r
+- **Comes back in:** [Slope fields and separable ODEs](../../calculus-1/differential-equations-intro/slope-fields-and-separable-differential-equations.md) — Solving exponential growth and half-life decay models in base e.

@@ -56,6 +56,10 @@ Read the sign, then its meaning in Table 2-2: reaching, pointing and opening the
 
 One refusal of a new food is not the last word. The 2025–2030 Guidelines say it may take 8 to 10 exposures before a young child is willing to try a new food.
 
+## Diagrams
+
+![A table in two columns, sign and what it may mean, with four rows.](./assets/diagrams/read-signs-of-readiness-hunger-and-fullness-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read signs of readiness, hunger and fullness on Quarry School](https://quarry.school/courses/nutrition/nutrition-from-pregnancy-to-the-toddler-years/read-signs-of-readiness-hunger-and-fullness/)

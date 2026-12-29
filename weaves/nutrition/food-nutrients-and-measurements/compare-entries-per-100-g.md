@@ -55,6 +55,10 @@ The 4.2 g on record A goes with 100 g of beans. Treating it as the protein in an
 
 Here, a portion is the amount of beans in a bowl. To calculate the protein for a different portion of the same beans, divide the portion’s mass in grams by 100. Multiply the listed protein amount by that result. A 50 g portion is half of 100 g, so it has half the listed protein.
 
+## Diagrams
+
+![Both fictional bowls have 100 g of cooked, drained beans. Bowl A lists 4.2 g of protein and bowl B lists 3.4 g, on the same 100 g basis.](./assets/diagrams/compare-entries-per-100-g-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compare entries per 100 g on Quarry School](https://quarry.school/courses/nutrition/food-nutrients-and-measurements/compare-entries-per-100-g/)

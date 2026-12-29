@@ -24,8 +24,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/lists-and-dictionaries/build-an-ordered-list
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/lists-and-dictionaries/look-up-a-key
   - programming-in-python/records-in-a-collection/sort-numbers-and-strings
@@ -63,6 +62,10 @@ Assigning the result of `append` to the list's name loses that name for the list
 
 To add an item, use `append`, not an index one past the end: `scores[3] = 10` on a list of three items stops with an IndexError.
 
+## Diagrams
+
+![A table of the list scores after each line. At the start it holds 7, 4 and 9, three items. After scores\[1\] = 6 it holds 7, 6 and 9, still three. After scores.append(10) it holds 7, 6, 9 and 10, four items. The row for scores\[1\] = 6 is marked.](./assets/diagrams/update-an-item-by-index-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Update an item by index on Quarry School](https://quarry.school/courses/programming-in-python/lists-and-dictionaries/update-an-item-by-index/)
@@ -73,4 +76,3 @@ To add an item, use `append`, not an index one past the end: `scores[3] = 10` on
 - **Comes back in:** [Sort numbers and strings](../../programming-in-python/records-in-a-collection/sort-numbers-and-strings.md) — A list is mutable: a method can change it in place
 - **Comes back in:** [Trace a change to a shared list](../../programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list.md) — Changing a list in place with append
 - **Comes back in:** [Keep each object's own values](../../programming-in-python/define-your-own-objects/keep-each-objects-own-values.md) — `append` adds an item at the end of a list and changes the list itself
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

@@ -57,6 +57,10 @@ Name a lipid by its build or its name. Glycerol joined by three fatty acids is a
 
 Fat and oil are not two kinds of lipid: the textbook uses both words for triglycerides. Fats are solid at room temperature, and oils are liquid.
 
+## Diagrams
+
+![A table in two columns, type of lipid and its share of the lipids in the diet, with one row for each type.](./assets/diagrams/name-the-three-kinds-of-lipids-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the three kinds of lipids on Quarry School](https://quarry.school/courses/nutrition/carbohydrates-fats-and-protein/name-the-three-kinds-of-lipids/)

@@ -54,6 +54,10 @@ Check all three dimensions: a food system that fails any one of them is not sust
 
 Sustainability is not only about the environment. The FAO's definition has economic and social dimensions beside the environmental one.
 
+## Diagrams
+
+![A table in two columns, dimension and its test, with three rows.](./assets/diagrams/name-the-three-dimensions-of-a-sustainable-food-system-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the three dimensions of a sustainable food system on Quarry School](https://quarry.school/courses/nutrition/wasted-food-and-sustainable-food-systems/name-the-three-dimensions-of-a-sustainable-food-system/)

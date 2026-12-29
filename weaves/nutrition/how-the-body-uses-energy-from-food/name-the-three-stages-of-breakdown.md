@@ -57,6 +57,10 @@ Name the stages in order: first the fuel’s own pathway (glycolysis for glucose
 
 Glycolysis is only the first stage for glucose. The textbook says it yields two ATP per glucose molecule, and that pyruvate, its end-product, can go on to the citric acid cycle to make more ATP.
 
+## Diagrams
+
+![A table in two columns, stage and pathway, with four rows.](./assets/diagrams/name-the-three-stages-of-breakdown-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the three stages of breakdown on Quarry School](https://quarry.school/courses/nutrition/how-the-body-uses-energy-from-food/name-the-three-stages-of-breakdown/)

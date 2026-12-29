@@ -1,0 +1,14 @@
+slug: real-world-patterns-and-migration
+title: Real-world patterns and migration
+kind: unit
+summary: Type asynchronous Promises and Result unions with Awaited<T> and unknown catch variables, model
+  class contracts and generic variance, and migrate JavaScript repositories to strict TypeScript incrementally
+  with allowJs, checkJs, and JSDoc.
+tags:
+- computing
+- quarry-school
+- typescript
+relationships:
+- targetSlug: modules-declarations-and-runtime-validation
+  type: follows
+  strength: 1.0

@@ -1,0 +1,10 @@
+slug: limits-and-continuity
+title: Limits and continuity
+kind: unit
+summary: Calculus begins by asking what a function approaches as its input gets close to a target, even
+  when the output at that exact target is missing. This unit reads limits from graphs and tables, computes
+  them with algebraic laws and the...
+tags:
+- calculus-1
+- mathematics
+- quarry-school

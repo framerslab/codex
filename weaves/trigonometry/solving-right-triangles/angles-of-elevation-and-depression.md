@@ -57,6 +57,10 @@ An angle of elevation or depression is measured from the horizontal. The angle o
 
 Measuring an angle of depression from the vertical. It is measured down from the horizontal; a 21° depression makes a 69° angle with a vertical line, and using 69° as the angle at the boat gives the wrong distance.
 
+## Diagrams
+
+![An angle of 38°, turned counterclockwise from the positive x axis.](./assets/diagrams/angles-of-elevation-and-depression-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Angles of elevation and depression on Quarry School](https://quarry.school/courses/trigonometry/solving-right-triangles/angles-of-elevation-and-depression/)

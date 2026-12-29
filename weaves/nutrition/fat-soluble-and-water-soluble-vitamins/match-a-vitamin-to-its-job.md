@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Match a vitamin to its job
@@ -55,6 +55,10 @@ Match the vitamin to the job the textbook gives it. A is vision, D is calcium an
 ## Watch Out
 
 Two jobs can sound alike and belong to different vitamins. The textbook gives vitamin K the proteins that clot blood. It gives vitamin C the making of collagen. Name the job before the vitamin.
+
+## Diagrams
+
+![A table in two columns, vitamin and job, with one row for each of four vitamins.](./assets/diagrams/match-a-vitamin-to-its-job-picture-1.svg)
 
 ## Connections
 

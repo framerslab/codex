@@ -32,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # The shoulder roll

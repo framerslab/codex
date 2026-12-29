@@ -30,6 +30,8 @@ relationships:
   - college-algebra/rational-functions/graphing-a-rational-function-from-its-features
   - college-algebra/rational-functions/writing-a-rational-function-from-its-graph
   - college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph
+  - calculus-1/limits-and-continuity/understanding-limits-from-graphs-and-tables
+  - calculus-1/limits-and-continuity/computing-limits-algebraically-and-squeeze-theorem
 publishing:
   status: published
   license: CC-BY-4.0
@@ -60,6 +62,10 @@ Factor the top and the bottom and cancel every common factor. If x = a still mak
 
 The most common mistake is to stop at the domain: you find the zeros of the bottom and call every one of them a vertical asymptote. Some of them may be holes. Always factor and cancel first, then sort each excluded input by whether it still makes the simplified bottom zero. Still zero means a wall. No longer zero means a hole, with its height taken from the simplified formula.
 
+## Diagrams
+
+![The graph of y = 1/(x − 2) for x from −2 to 6, with the asymptotes marked.](./assets/diagrams/vertical-asymptotes-and-holes-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Vertical asymptotes and holes on Quarry School](https://quarry.school/courses/college-algebra/rational-functions/vertical-asymptotes-and-holes/)
@@ -72,3 +78,5 @@ The most common mistake is to stop at the domain: you find the zeros of the bott
 - **Comes back in:** [Graphing a rational function from its features](../../college-algebra/rational-functions/graphing-a-rational-function-from-its-features.md) — Marking a hole where a canceled factor leaves no copy in the bottom
 - **Comes back in:** [Writing a rational function from its graph](../../college-algebra/rational-functions/writing-a-rational-function-from-its-graph.md) — Turning a vertical asymptote into a factor of the bottom
 - **Comes back in:** [The logarithmic function, its domain and its graph](../../college-algebra/logarithmic-functions/the-logarithmic-function-its-domain-and-its-graph.md) — Marking a vertical asymptote that the graph approaches but never touches
+- **Comes back in:** [Limits from graphs and tables](../../calculus-1/limits-and-continuity/understanding-limits-from-graphs-and-tables.md) — Reading a hole where a graph approaches a finite height even when the value at x = a is missing.
+- **Comes back in:** [Limit laws and the Squeeze Theorem](../../calculus-1/limits-and-continuity/computing-limits-algebraically-and-squeeze-theorem.md) — Canceling shared zero factors that produce removable holes.

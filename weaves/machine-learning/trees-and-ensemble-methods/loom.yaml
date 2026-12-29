@@ -1,0 +1,14 @@
+slug: trees-and-ensemble-methods
+title: Trees and ensemble methods
+kind: unit
+summary: Partition feature space with greedy CART decision trees using Gini impurity and entropy, constrain
+  tree size with pruning, average bootstrap tree ensembles in Random Forests, and fit sequential residual
+  trees with gradient boosting.
+tags:
+- computing
+- machine-learning
+- quarry-school
+relationships:
+- targetSlug: probabilistic-and-linear-classifiers
+  type: follows
+  strength: 1.0

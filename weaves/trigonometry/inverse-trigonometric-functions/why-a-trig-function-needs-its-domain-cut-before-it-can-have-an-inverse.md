@@ -58,6 +58,10 @@ A function is a machine: one input goes in, one output comes out. An inverse fun
 
 Cutting sine to [0, π], the top half of the circle, because it looks like a natural half. On [0, π] sine climbs and then falls, so sin([[π|6]]) = sin([[5π|6]]) = [[1|2]] still repeats, and it never reaches a negative height. Sine's piece is the right half of the circle, from the bottom to the top: [−[[π|2]], [[π|2]]]. Say it to yourself: sine climbs the right side.
 
+## Diagrams
+
+![The graph of y = sin x for x from 0 to 4π, solid, beside y = 0.5, dashed.](./assets/diagrams/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Why a trig function needs its domain cut before it can have an inverse on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/why-a-trig-function-needs-its-domain-cut-before-it-can-have-an-inverse/)

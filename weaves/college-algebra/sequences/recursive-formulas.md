@@ -27,6 +27,7 @@ relationships:
   - college-algebra/sequences/factorial-notation
   - college-algebra/sequences/arithmetic-sequences
   - college-algebra/sequences/geometric-sequences
+  - discrete-mathematics/combinatorics-recurrences-and-probability/recurrences-and-asymptotic-growth
 publishing:
   status: published
   license: CC-BY-4.0
@@ -66,3 +67,4 @@ Giving the rule without the starting term. The rule a_{n} = a_{n−1} + 5 alone 
 - **Comes back in:** [Factorial notation](../../college-algebra/sequences/factorial-notation.md) — Building the value for one factorial from the preceding factorial
 - **Comes back in:** [Arithmetic sequences](../../college-algebra/sequences/arithmetic-sequences.md) — Building each term from the term before it
 - **Comes back in:** [Geometric sequences](../../college-algebra/sequences/geometric-sequences.md) — Building each term from the term before it
+- **Comes back in:** [Recurrences and asymptotic growth](../../discrete-mathematics/combinatorics-recurrences-and-probability/recurrences-and-asymptotic-growth.md) — Solving recursively defined sequences into closed-form formulas via characteristic roots

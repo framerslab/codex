@@ -25,14 +25,13 @@ relationships:
   - programming-in-python/lists-and-dictionaries/update-an-item-by-index
   - programming-in-python/records-in-a-collection/read-a-list-of-records
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Sort numbers and strings
@@ -59,6 +58,10 @@ A clerk can hand you a sorted copy of a list, or reorder the list on the desk it
 
 Typed names in mixed case do not sort alphabetically by letter alone: `"Pea"` sorts before `"kale"`.
 
+## Diagrams
+
+![A table of two calls on the list 12, 3, 5. sorted of counts returns the new list 3, 5, 12 and leaves counts as 12, 3, 5. counts.sort returns None and leaves counts as 3, 5, 12. The first row is marked.](./assets/diagrams/sort-numbers-and-strings-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort numbers and strings on Quarry School](https://quarry.school/courses/programming-in-python/records-in-a-collection/sort-numbers-and-strings/)
@@ -68,4 +71,3 @@ Typed names in mixed case do not sort alphabetically by letter alone: `"Pea"` so
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — Comparing two numbers or two strings by order
 - **Builds on:** [Update an item by index](../../programming-in-python/lists-and-dictionaries/update-an-item-by-index.md) — A list is mutable: a method can change it in place
 - **Builds on:** [Read a list of records](../../programming-in-python/records-in-a-collection/read-a-list-of-records.md) — A list of records, one tuple per record
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

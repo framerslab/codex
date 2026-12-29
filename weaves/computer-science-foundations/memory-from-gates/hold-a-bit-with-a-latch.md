@@ -25,14 +25,13 @@ relationships:
   - computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table
   - computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Hold a bit with a latch
@@ -60,6 +59,10 @@ The same inputs can give different outputs: S = 0 and R = 0 give Q = 1 in the se
 
 A NOR gate is not an OR gate: given 0 and 0 it outputs 1, and given a 1 on either input it outputs 0.
 
+## Diagrams
+
+![A table of the inputs S and R of an SR latch with its output Q after them. S = 1 and R = 0 make Q 1. S = 0 and R = 0 leave Q as it was. S = 0 and R = 1 make Q 0. S = 1 and R = 1 is not allowed. The second row, where the latch holds its bit, is marked.](./assets/diagrams/hold-a-bit-with-a-latch-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Hold a bit with a latch on Quarry School](https://quarry.school/courses/computer-science-foundations/memory-from-gates/hold-a-bit-with-a-latch/)
@@ -68,4 +71,3 @@ A NOR gate is not an OR gate: given 0 and 0 it outputs 1, and given a 1 on eithe
 - **Builds on:** [Read a gate's truth table](../../computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table.md) — The OR and NOT gates and their truth tables
 - **Builds on:** [Trace a circuit of two gates](../../computer-science-foundations/logic-gates-and-an-adder/trace-a-circuit-of-two-gates.md) — One gate's output used as another gate's input
 - **Comes back in:** [Store a bit when the clock rises](../../computer-science-foundations/memory-from-gates/store-a-bit-when-the-clock-rises.md) — A latch: gates joined so they hold one bit
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

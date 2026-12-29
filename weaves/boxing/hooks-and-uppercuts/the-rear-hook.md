@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # The rear hook
@@ -49,9 +49,9 @@ Boxing Australia's manual throws the rear hook from the guard with a small move 
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand in your guard facing a mirror, and throw the rear hand from where it sits, never drawing it back first.
-3. Throw it slowly into the air, with no bag.
-4. Make a small move off the center line, then turn your back hip slightly and your back toe a quarter as the punch goes.
-5. Swing the rear arm round with the elbow bent close to a right angle, never straightening it, and the knuckles pointing at the pictured opponent.
+3. Throw it slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique.
+4. Make a small move off the center line to load the punch. Turn your back hip slightly and your back toe a quarter, and let a turn of the hips drive the punch.
+5. Swing the rear arm round with the elbow bent close to a right angle, never straightening it, and the knuckles pointing at the pictured opponent. Turn the wrist over right before the punch lands.
 
 ## Watch Out
 

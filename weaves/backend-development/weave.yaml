@@ -1,0 +1,10 @@
+slug: backend-development
+title: Backend Development and APIs
+kind: course
+description: 'Design, build, and harden backend services and APIs: HTTP semantics, REST contracts, auth
+  and access control, SQL pooling and caching, async queues, real-time protocols, observability, and scaling.'
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

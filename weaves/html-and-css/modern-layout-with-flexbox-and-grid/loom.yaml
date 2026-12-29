@@ -1,0 +1,14 @@
+slug: modern-layout-with-flexbox-and-grid
+title: Modern layout with Flexbox and Grid
+kind: unit
+summary: Arrange components and pages with CSS Flexbox and Grid. Lay out one-dimensional rows and columns
+  with Flexbox, define two-dimensional track and area layouts with CSS Grid, and place overlays with positioning
+  and stacking contexts.
+tags:
+- computing
+- html-and-css
+- quarry-school
+relationships:
+- targetSlug: cascade-box-model-and-typography
+  type: follows
+  strength: 1.0

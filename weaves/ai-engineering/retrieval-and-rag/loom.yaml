@@ -1,0 +1,14 @@
+slug: retrieval-and-rag
+title: Retrieval and RAG pipelines
+kind: unit
+summary: 'Turn raw documents into searchable knowledge: encode passages as dense vectors, split text along
+  structural boundaries, combine BM25 keyword search with vector similarity, rerank top candidates into
+  a token-budgeted prompt, and verify...'
+tags:
+- ai-engineering
+- computing
+- quarry-school
+relationships:
+- targetSlug: models-and-prompting
+  type: follows
+  strength: 1.0

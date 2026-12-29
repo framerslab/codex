@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # Block guard and outside parry against the jab
@@ -38,7 +38,7 @@ publishing:
 
 ## Overview
 
-Boxing Canada's manual has coaches put the defenses against the jab first in the early stages, and it names two of them: the block guard and the outside parry. In the manual's block guard, the open palm of the back hand catches the jab, the forearm stays rigid, and the hand does not reach out for the punch. In the manual's outside parry, the jab is let in to within a few centimeters of the target, and then a slight pivot carries the forearm and the firm palm of the back glove across to send the jab over the front shoulder. England Boxing's handbook calls the block to the lead hand perhaps the most basic defense a beginner has to master, and makes it with a small movement of the hand out of the guard. The handbook parries the opponent's lead hand with the rear hand, so for an orthodox boxer the right hand meets the opponent's left. Any work on it with a partner is done only in a club, with a qualified coach present.
+Boxing Canada's manual has coaches put the defenses against the jab first in the early stages, and it names two of them: the block guard and the outside parry. The manual's block guard is a catch: the open palm of the back hand takes the jab, the forearm stays rigid, and the hand does not reach out for the punch. In the manual's outside parry, the jab is let in to within a few centimeters of the target, and then a slight pivot carries the forearm and the firm palm of the back glove across to send the jab over the front shoulder. Its correction grid has the parry meet the jab at the opposing wrist, with the hand on the center line. England Boxing's handbook calls the block to the lead hand perhaps the most basic defense a beginner has to master, and makes it with a small movement of the hand out of the guard. The handbook parries the opponent's lead hand with the rear hand, so for an orthodox boxer the right hand meets the opponent's left. Any work on it with a partner is done only in a club, with a qualified coach present.
 
 ## Core Rule
 

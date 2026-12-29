@@ -1,0 +1,10 @@
+slug: orthogonality-and-least-squares
+title: Orthogonality and least squares
+kind: unit
+summary: 'Real measurements are noisy, so overdetermined systems Ax = b rarely have an exact solution.
+  Orthogonality turns impossible equations into closest-point geometry: projecting b onto the column space
+  C(A) makes the error perpendicular to...'
+tags:
+- linear-algebra
+- mathematics
+- quarry-school

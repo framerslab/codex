@@ -61,6 +61,10 @@ The error to avoid is reading 30 g as the amount a person ought to eat. The serv
 
 A second slip is swapping the two lines. The 4 is a count of servings with no weight unit, and the 30 g is a weight. Keep the unit beside each number so that servings times grams per serving ends in grams.
 
+## Diagrams
+
+![A cracker bag lists four servings per container. A green bracket marks Serving size and 12 crackers (30 g). Two loose crackers sit beside the bag.](./assets/diagrams/find-the-serving-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Find the serving on a food label on Quarry School](https://quarry.school/courses/nutrition/read-a-food-label/find-the-serving/)

@@ -1,0 +1,14 @@
+slug: post-training-sft-rlhf-and-dpo
+title: 'Post-training: SFT, RLHF, DPO, and reasoning'
+kind: unit
+summary: Trace how pretrained language models are adapted for multi-turn instruction following and verifiable
+  reasoning through chat templates, assistant-only loss masking, Bradley-Terry reward modeling, KL-regularized
+  PPO, closed-form DPO...
+tags:
+- computing
+- quarry-school
+- transformers-and-llms
+relationships:
+- targetSlug: pretraining-objectives-data-and-scaling-laws
+  type: follows
+  strength: 1.0

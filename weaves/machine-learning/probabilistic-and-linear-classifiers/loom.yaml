@@ -1,0 +1,14 @@
+slug: probabilistic-and-linear-classifiers
+title: Probabilistic and linear classifiers
+kind: unit
+summary: Unify loss functions and regularization through MLE and MAP estimation, train logistic and softmax
+  classifiers with cross-entropy loss, evaluate imbalanced predictions with precision-recall and ROC-AUC,
+  and compare Naive Bayes, k-NN, and...
+tags:
+- computing
+- machine-learning
+- quarry-school
+relationships:
+- targetSlug: ml-workflow-and-linear-models
+  type: follows
+  strength: 1.0

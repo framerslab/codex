@@ -55,6 +55,10 @@ To find a tonnage from a share, multiply the total by the share: about 60% of ab
 
 The 66 million tons do not count farms. The estimate covers the food retail, food service and residential sectors, the levels where food waste occurs.
 
+## Diagrams
+
+![A table in two columns, figure and value, with three rows.](./assets/diagrams/read-how-much-food-the-us-wastes-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read how much food the U.S. wastes on Quarry School](https://quarry.school/courses/nutrition/wasted-food-and-sustainable-food-systems/read-how-much-food-the-us-wastes/)

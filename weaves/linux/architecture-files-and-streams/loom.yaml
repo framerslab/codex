@@ -1,0 +1,10 @@
+slug: architecture-files-and-streams
+title: Architecture, files, and streams
+kind: unit
+summary: Separate the Linux kernel from user-space utilities, map the Filesystem Hierarchy Standard, trace
+  how inodes distinguish hard links from symlinks, locate files with find and locate, read numbered man
+  pages, and route standard streams with...
+tags:
+- computing
+- linux
+- quarry-school

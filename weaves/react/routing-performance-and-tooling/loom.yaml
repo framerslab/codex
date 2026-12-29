@@ -1,0 +1,14 @@
+slug: routing-performance-and-tooling
+title: Routing, performance, and tooling
+kind: unit
+summary: Build multi-view SPAs with client-side routing and URL state, enforce keyboard and ARIA accessibility,
+  isolate crashes with Error Boundaries and Suspense, profile memoization with Testing Library checks,
+  and ship typed React apps with...
+tags:
+- computing
+- quarry-school
+- react
+relationships:
+- targetSlug: hooks-async-data-and-stores
+  type: follows
+  strength: 1.0

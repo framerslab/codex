@@ -56,6 +56,10 @@ Read each line of the Guidelines' section for its verb, avoid, limit or prioriti
 
 Limit is not avoid. The Guidelines say to limit foods with artificial flavors, petroleum-based dyes, artificial preservatives and non-nutritive sweeteners, and to avoid salty or sweet highly processed foods and sugar-sweetened beverages.
 
+## Diagrams
+
+![A table in two columns, the Guidelines' verb and one example it applies to, with four rows.](./assets/diagrams/read-what-the-guidelines-say-about-highly-processed-foods-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read what the Guidelines say about highly processed foods on Quarry School](https://quarry.school/courses/nutrition/highly-processed-foods-and-the-nova-groups/read-what-the-guidelines-say-about-highly-processed-foods/)

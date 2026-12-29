@@ -57,6 +57,10 @@ To solve by elimination: multiply one or both equations by nonzero numbers so on
 
 Multiplying only one side of an equation. To use 2(3x − y) = 2 · 7 you must double every term on both sides: 6x − 2y = 14, not 6x − 2y = 7.
 
+## Diagrams
+
+![The graph of y = −1.5x + 6 for x from −1 to 5, solid, beside y = 2.5x − 2, dashed.](./assets/diagrams/the-elimination-method-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The elimination method on Quarry School](https://quarry.school/courses/college-algebra/systems-of-two-linear-equations/the-elimination-method/)

@@ -1,0 +1,10 @@
+slug: html-and-css
+title: HTML and CSS
+kind: course
+description: Build accessible web pages with semantic HTML, forms, and tables, then style them with the
+  CSS cascade, box model, Flexbox, Grid, and responsive queries.
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

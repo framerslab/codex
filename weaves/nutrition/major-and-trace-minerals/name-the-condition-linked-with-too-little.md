@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the condition linked with too little
@@ -47,12 +47,16 @@ Pair the condition with its mineral as the trace table does: anemia with iron, g
 ## Key Steps
 
 1. Find the mineral’s row in the trace table.
-2. Read its deficiency column for the condition.
+2. Read its deficiency column for the condition, if the table names one.
 3. Read its groups-at-risk column for who the table names.
 
 ## Watch Out
 
-The table names a condition for each mineral; it does not say what causes a symptom in any one person.
+The table names a condition for several minerals, not for each one. Do not use it to decide what causes a symptom in any one person.
+
+## Diagrams
+
+![A table in two columns, mineral and condition, with two rows.](./assets/diagrams/name-the-condition-linked-with-too-little-picture-1.svg)
 
 ## Connections
 

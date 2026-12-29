@@ -56,6 +56,10 @@ A sequence is a function whose domain is the positive integers 1, 2, 3, … (an 
 
 Reading a_{n} as a times n. The small n is a label for the position and is not a factor. For a_{n} = 2n + 1, a_{3} means the 3rd term, 2 · 3 + 1 = 7; it does not mean 3 times a.
 
+## Diagrams
+
+![A table of the inputs n and the outputs a_(n): 1 gives 0, 2 gives 3, 3 gives 8, 4 gives 15 and 5 gives 24.](./assets/diagrams/sequences-and-explicit-formulas-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sequences and explicit formulas on Quarry School](https://quarry.school/courses/college-algebra/sequences/sequences-and-explicit-formulas/)

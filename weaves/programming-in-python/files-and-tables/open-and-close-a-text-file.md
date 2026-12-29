@@ -24,15 +24,14 @@ relationships:
   - programming-in-python/files-and-tables/locate-a-file-relative-to-the-working-directory
   - programming-in-python/repeated-work/read-a-for-loop
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/files-and-tables/read-csv-rows
   - programming-in-python/files-and-tables/write-a-summary-csv
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-02'
+  lastUpdated: '2026-12-29'
 ---
 
 # Open and close a text file
@@ -61,6 +60,10 @@ Opening a file with `"w"` to add one line erases every line it held. Use `"a"` t
 
 `f.write("kale")` adds no line break of its own: `f.write("kale")` then `f.write("basil")` put `kalebasil` on one line.
 
+## Diagrams
+
+![A table of three modes. r reads and keeps the file's lines. w writes and erases the lines that were there. a adds to the end and keeps them. The w row is marked.](./assets/diagrams/open-and-close-a-text-file-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Open and close a text file on Quarry School](https://quarry.school/courses/programming-in-python/files-and-tables/open-and-close-a-text-file/)
@@ -70,4 +73,3 @@ Opening a file with `"w"` to add one line erases every line it held. Use `"a"` t
 - **Builds on:** [Read a for loop](../../programming-in-python/repeated-work/read-a-for-loop.md) — Looping over a file one line at a time
 - **Comes back in:** [Read CSV rows](../../programming-in-python/files-and-tables/read-csv-rows.md) — Opening a file with an encoding inside a with block
 - **Comes back in:** [Write a summary CSV](../../programming-in-python/files-and-tables/write-a-summary-csv.md) — Opening the output file with "w" inside a with block
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

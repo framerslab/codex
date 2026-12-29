@@ -1,0 +1,13 @@
+slug: transport-layer-udp-and-tcp
+title: 'Transport layer: UDP and TCP'
+kind: unit
+summary: Multiplex application processes using ports, weigh UDP's minimal framing against reliable sliding-window
+  ARQ protocols, and trace TCP's three-way handshake, flow window, and congestion control sawtooth.
+tags:
+- computer-networking
+- computing
+- quarry-school
+relationships:
+- targetSlug: network-architecture-and-apps
+  type: follows
+  strength: 1.0

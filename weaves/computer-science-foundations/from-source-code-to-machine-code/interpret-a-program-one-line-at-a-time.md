@@ -24,14 +24,13 @@ relationships:
   - computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs
   - computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/from-source-code-to-machine-code/compare-compiled-and-interpreted-programs
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Interpret a program one line at a time
@@ -59,6 +58,10 @@ This unit's interpreter does not check the whole program first: the missing name
 
 The unit's interpreter keeps no machine code: run the program again, and it works out each line again.
 
+## Diagrams
+
+![A table of three lines run by the unit's interpreter with a = 5 and b = 3. c = a + b is done and leaves c = 8. d = c + c is done and leaves d = 16. c = d + f stops the run, because f has no cell in the name table. The third row is marked.](./assets/diagrams/interpret-a-program-one-line-at-a-time-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Interpret a program one line at a time on Quarry School](https://quarry.school/courses/computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time/)
@@ -67,4 +70,3 @@ The unit's interpreter keeps no machine code: run the program again, and it work
 - **Next in unit:** [Compare compiled and interpreted programs](./compare-compiled-and-interpreted-programs.md)
 - **Builds on:** [Translate one line into instructions](../../computer-science-foundations/from-source-code-to-machine-code/translate-one-line-into-instructions.md) — Looking up each name's cell in the name table
 - **Comes back in:** [Compare compiled and interpreted programs](../../computer-science-foundations/from-source-code-to-machine-code/compare-compiled-and-interpreted-programs.md) — An interpreter that keeps no machine code between runs
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

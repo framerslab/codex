@@ -22,8 +22,7 @@ relationships:
   prerequisites: &id001
   - programming-in-python/quantities-and-text/keep-a-remainder
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/quantities-and-text/format-a-line-of-output
   - programming-in-python/lists-and-dictionaries/build-an-ordered-list
@@ -59,6 +58,10 @@ With `label` as the name of the string, `label[1]` picks the character at index 
 
 If you start numbering at 1, you’ll pick `R` for index 1. Label that first box 0 and the next box 1 to find `A`. If you include box 5 in the slice, you’ll get `CK27`. Place your pencil on the line before box 5 and leave the `7` on the far side.
 
+## Diagrams
+
+![Six tiles read R, A, C, K, 2, 7. Their indexes are 0 through 5. The shaded slice covers C, K and 2. A stop line sits before the 7, at index 5.](./assets/diagrams/index-and-slice-a-label-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Index and slice a label on Quarry School](https://quarry.school/courses/programming-in-python/quantities-and-text/index-and-slice-a-label/)
@@ -68,4 +71,3 @@ If you start numbering at 1, you’ll pick `R` for index 1. Label that first box
 - **Comes back in:** [Build an ordered list](../../programming-in-python/lists-and-dictionaries/build-an-ordered-list.md) — Reading a sequence position by a zero-based index
 - **Comes back in:** [Split a short line](../../programming-in-python/text-work-in-small-steps/split-a-short-line.md) — Picking one item by its index, counted from 0 as in a string
 - **Comes back in:** [Search and replace a fragment](../../programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment.md) — Reading an index as a position in a string
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

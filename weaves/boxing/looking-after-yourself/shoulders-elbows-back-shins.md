@@ -32,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-20'
+  lastUpdated: '2026-12-26'
 ---
 
 # Shoulders, elbows, back, shins and calves
@@ -41,7 +41,7 @@ publishing:
 
 ## Overview
 
-For a shoulder, the NHS's lists of when to see a GP and when to get urgent advice are in the parts titled **Shoulder pain: when the NHS says to see a GP** and **Shoulder pain: when the NHS says to get urgent advice**. For an elbow, the NHS's list is in the part titled **Elbow pain: when the NHS says to see a GP**. For the back, the NHS's lists are in the parts titled **Back pain: when the NHS says to get urgent advice** and **Back pain: when the NHS says to call 999 or go to A&E**. For a shin, the NHS's lists are in the parts titled **Shin pain: when the NHS says to see a GP** and **Shin pain: when the NHS says to get help from NHS 111**. Apart from those lists, one small pilot study of boxing training for adults recorded two injuries in its boxing group of six people: tennis elbow in week 1 and a strained calf muscle in week 8.
+For a shoulder, the NHS's lists of when to see a GP and when to get urgent advice are in the parts titled **Shoulder pain: when the NHS says to see a GP** and **Shoulder pain: when the NHS says to get urgent advice**. For an elbow, the NHS's list is in the part titled **Elbow pain: when the NHS says to see a GP**. For the back, the NHS's lists are in the parts titled **Back pain: when the NHS says to get urgent advice** and **Back pain: when the NHS says to call 999 or go to A&E**. For a shin, the NHS's lists are in the parts titled **Shin pain: when the NHS says to see a GP** and **Shin pain: when the NHS says to get help from NHS 111**. Apart from those lists, one small pilot study of boxing training for adults recorded two injuries in its boxing group of six people: tennis elbow in week 1 and a strained calf muscle in week 8. This lesson quotes no NHS list for a calf.
 
 ## Core Rule
 

@@ -24,8 +24,7 @@ relationships:
   prerequisites: &id001
   - computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/search-sort-and-cost/insert-one-card-into-sorted-order
   - computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles
@@ -59,6 +58,10 @@ Binary search works only on a sorted row. Each check compares the target with th
 
 Binary search on a row that is not sorted can miss a target that is there. In the row `9 2 7 4 5`, a search for 4 reads the middle card 7, keeps positions 1 to 2 because 4 is smaller, reads the 9, and ends with not found, though the 4 sits at position 4.
 
+## Diagrams
+
+![A table of a binary search for 23 in the sorted row 2 5 8 12 16 23 38 41 56 72 81 85 90 94 99. Check 1 reads 41, the middle card of positions 1 to 15. Check 2 reads 12, the middle card of positions 1 to 7. Check 3 reads 23, the target, the middle card of positions 5 to 7. The last row is marked.](./assets/diagrams/keep-a-sorted-interval-for-binary-search-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep a sorted interval for binary search on Quarry School](https://quarry.school/courses/computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search/)
@@ -66,4 +69,3 @@ Binary search on a row that is not sorted can miss a target that is there. In th
 - **Previous in unit:** [Count comparisons in a linear search](./count-comparisons-in-a-linear-search.md)
 - **Next in unit:** [Insert one card into sorted order](./insert-one-card-into-sorted-order.md)
 - **Comes back in:** [Compare work as the collection doubles](../../computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles.md) — Using the interval-halving comparison count at a doubled input size
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

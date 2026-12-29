@@ -23,15 +23,14 @@ relationships:
   - computer-science-foundations/reason-with-true-and-false/fill-an-or-table
   - computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/reason-with-true-and-false/check-two-rules
   - computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-26'
+  lastUpdated: '2026-12-29'
 ---
 
 # Negate a condition
@@ -44,7 +43,7 @@ Imagine a shop sign that always shows exactly one of its two faces, OPEN or CLOS
 
 ## Core Rule
 
-The input to NOT is the known value you start with, here the value of A. In this paper model it can be either of the two Boolean values, false or true. Write those values in lowercase and use uppercase NOT to show that you’re reversing a value. The output is the value you get from the rule. For false, write true. For true, write false.
+As in the AND and OR tables, the input is the known value you start with. Here it is the value of A, one of the two Boolean values, false or true. Write those values in lowercase and use uppercase NOT to show that you’re reversing a value. The output is the value you get from the rule. For false, write true. For true, write false.
 
 ## Key Steps
 
@@ -57,6 +56,10 @@ The input to NOT is the known value you start with, here the value of A. In this
 
 Leave the sign alone and work with the value on your paper. Turning the sign would give you a different observation. If the face is covered, stop before writing either value. Find out which face was showing at noon before you choose a row.
 
+## Diagrams
+
+![The CLOSED sign gives false for A and true for NOT A. The OPEN sign gives true for A and false for NOT A.](./assets/diagrams/negate-a-condition-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Negate a condition on Quarry School](https://quarry.school/courses/computer-science-foundations/reason-with-true-and-false/negate-a-condition/)
@@ -66,4 +69,3 @@ Leave the sign alone and work with the value on your paper. Turning the sign wou
 - **Builds on:** [Read a two-state predicate](../../computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate.md) — Reading a predicate's known truth value
 - **Comes back in:** [Check two rules against every input pair](../../computer-science-foundations/reason-with-true-and-false/check-two-rules.md) — Negating the observation that a door has a parcel
 - **Comes back in:** [Read a gate's truth table](../../computer-science-foundations/logic-gates-and-an-adder/read-a-gates-truth-table.md) — NOT turning true into false and false into true
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

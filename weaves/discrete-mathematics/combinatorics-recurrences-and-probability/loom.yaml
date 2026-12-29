@@ -1,0 +1,10 @@
+slug: combinatorics-recurrences-and-probability
+title: Combinatorics and probability
+kind: unit
+summary: Counting finite configurations accurately unlocks both algorithm cost analysis and discrete probability.
+  This unit builds permutations, combinations, stars and bars, the pigeonhole principle, inclusion-exclusion,
+  solving linear...
+tags:
+- discrete-mathematics
+- mathematics
+- quarry-school

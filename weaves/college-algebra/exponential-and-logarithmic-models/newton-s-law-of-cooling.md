@@ -29,6 +29,7 @@ relationships:
   references: []
   seeAlso:
   - college-algebra/exponential-and-logarithmic-models/logistic-growth
+  - calculus-1/differential-equations-intro/slope-fields-and-separable-differential-equations
 publishing:
   status: published
   license: CC-BY-4.0
@@ -66,3 +67,4 @@ Using the starting temperature in place of the gap. The coefficient of e^{−kt}
 - **Next in unit:** [Logistic growth](./logistic-growth.md)
 - **Builds on:** [The number e and continuous growth](../../college-algebra/exponential-functions/the-number-e-and-continuous-growth.md) — Modeling a quantity whose rate of change is proportional to itself with base e
 - **Builds on:** [Take a logarithm of both sides](../../college-algebra/exponential-and-logarithmic-equations/take-a-logarithm-of-both-sides.md) — Isolating the power and taking ln to find k or a time
+- **Comes back in:** [Slope fields and separable ODEs](../../calculus-1/differential-equations-intro/slope-fields-and-separable-differential-equations.md) — Deriving Newton's Law of Cooling from the separable differential equation dT/dt = −k(T − T_env).

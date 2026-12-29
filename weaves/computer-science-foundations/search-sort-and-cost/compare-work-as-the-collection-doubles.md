@@ -26,9 +26,9 @@ relationships:
   - computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search
   - computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search
   requires: *id001
-  references:
-  - programming-in-python
-  seeAlso: []
+  references: []
+  seeAlso:
+  - discrete-mathematics/combinatorics-recurrences-and-probability/recurrences-and-asymptotic-growth
 publishing:
   status: published
   license: CC-BY-4.0
@@ -61,6 +61,10 @@ Comparing one small input hides the difference. On 3 cards the two searches make
 
 A best case can also mislead. A linear search whose target sits on the first card makes one comparison at any size; the worst case, a target absent from the row or first found on the last card, shows the cost of a big row.
 
+## Diagrams
+
+![A table of the worst-case comparisons of linear and binary search. A sorted row of 15 cards needs at most 15 comparisons for linear search and 4 for binary search. A row of 31 cards needs at most 31 and 5. A row of 63 cards needs at most 63 and 6. The row for 63 cards is marked.](./assets/diagrams/compare-work-as-the-collection-doubles-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compare work as the collection doubles on Quarry School](https://quarry.school/courses/computer-science-foundations/search-sort-and-cost/compare-work-as-the-collection-doubles/)
@@ -68,4 +72,4 @@ A best case can also mislead. A linear search whose target sits on the first car
 - **Previous in unit:** [Trace a sort on repeated keys](./trace-a-sort-on-repeated-keys.md)
 - **Builds on:** [Count comparisons in a linear search](../../computer-science-foundations/search-sort-and-cost/count-comparisons-in-a-linear-search.md) — Using the linear-search comparison count for each input size
 - **Builds on:** [Keep a sorted interval for binary search](../../computer-science-foundations/search-sort-and-cost/keep-a-sorted-interval-for-binary-search.md) — Using the interval-halving comparison count at a doubled input size
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Recurrences and asymptotic growth](../../discrete-mathematics/combinatorics-recurrences-and-probability/recurrences-and-asymptotic-growth.md) — Formalizing algorithm scaling comparisons with Big-O, Big-Omega, Big-Theta, and the Master Theorem

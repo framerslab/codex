@@ -23,8 +23,7 @@ relationships:
   - computer-science-foundations/algorithms-on-paper/write-an-unambiguous-instruction
   - computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends
 publishing:
@@ -59,6 +58,10 @@ Do not skip a step because the answer seems clear. Carry out every step the proc
 
 The opposite slip is carrying out an action whose condition was false, or going on to step 3 after step 2 has said go to step 5. For `0` days late that slip announces `1` coin where the rule gives `0`. Sequencing means carrying out the steps in the order the procedure gives them. Follow each jump as written.
 
+## Diagrams
+
+![A table of four inputs to the late-fee procedure. For 0 days late the condition in step 2 is true and the fee is 0. For 3 days late the condition in step 3 is the first true one and the fee is 1. For 7 days late the condition in step 3 is again the first true one and the fee is 1. For 8 days late neither condition is true and the fee is 3. The rows for 7 and 8 are marked.](./assets/diagrams/trace-a-decision-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a decision on Quarry School](https://quarry.school/courses/computer-science-foundations/algorithms-on-paper/trace-a-decision/)
@@ -67,4 +70,3 @@ The opposite slip is carrying out an action whose condition was false, or going 
 - **Next in unit:** [Explain when a repetition ends](./explain-when-a-repetition-ends.md)
 - **Builds on:** [Read a two-state predicate](../../computer-science-foundations/reason-with-true-and-false/read-a-two-state-predicate.md) — Evaluating a condition against the current inputs and choosing its outcome
 - **Comes back in:** [Explain when a repetition ends](../../computer-science-foundations/algorithms-on-paper/explain-when-a-repetition-ends.md) — Checking a condition again after a value changes
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

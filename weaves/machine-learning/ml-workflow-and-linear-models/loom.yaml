@@ -1,0 +1,10 @@
+slug: ml-workflow-and-linear-models
+title: ML workflow and linear models
+kind: unit
+summary: Frame supervised, unsupervised, and reinforcement learning tasks, partition data into training,
+  validation, and test splits, build fit-on-train preprocessing pipelines, fit linear regression via normal
+  equations and gradient descent, and...
+tags:
+- computing
+- machine-learning
+- quarry-school

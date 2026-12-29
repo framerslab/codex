@@ -1,0 +1,14 @@
+slug: link-layer-security-and-diagnostics
+title: Link layer, security, and diagnostics
+kind: unit
+summary: Frame bits with Ethernet CRC, ARP, self-learning switches, STP, and VLANs, coordinate shared
+  radio channels in Wi-Fi and cellular networks, protect traffic with TLS 1.3, PKI, firewalls, and VPNs,
+  and debug live flows with Wireshark and...
+tags:
+- computer-networking
+- computing
+- quarry-school
+relationships:
+- targetSlug: queuing-qos-sdn-and-data-centers
+  type: follows
+  strength: 1.0

@@ -28,7 +28,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # Shadow boxing in rounds, with themes
@@ -46,7 +46,7 @@ As a beginner, keep shadow boxing rounds short, since England Boxing's handbook 
 ## Key Steps
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Time the work in rounds, as England Boxing's handbook times shadow boxing, with short rounds for a beginner; the round timer runs three rounds of one minute with 30 seconds of rest, a round time the handbook gives for interval work on hitting equipment, and it calls a theme every six seconds.
+2. Time the work in rounds, as England Boxing's handbook times shadow boxing, with short rounds for a beginner; the round timer runs three rounds of one minute with 30 seconds of rest, a round time the handbook gives for interval work on hitting equipment, and it calls one cue, such as 'Advance' or '1-2', every six seconds.
 3. Work in the air with no bag, as England Boxing's handbook keeps novices off punch bags until they have had some basic coaching in punching technique.
 4. On 'Advance' step in, on 'Retreat' step out, and on 'Circle left' and 'Circle right' circle that way, so the feet go in and out and both ways round, as the handbook names static feet and footwork all in one direction among the problems of shadow boxing.
 5. On '1-2' throw a jab and then a cross, and on '1-2-3' a jab, a cross and a lead hook, all slowly, as the handbook's themes set the number, type and order of the punches.

@@ -57,6 +57,10 @@ To solve a trigonometric equation such as sin(nt) = c, cos(nt) = c or tan(nt) = 
 
 Solving for 2t only on the usual one turn, 0 <= 2t < 2π, and then dividing by 2. That finds only the answers with t less than π and quietly loses the rest: for sin 2t = [[1|2]] it gives t = [[π|12]] and [[5π|12]] and misses [[13π|12]] and [[17π|12]]. Stretch the interval before you solve, 0 <= 2t < 4π, and do all the adding of 2π on 2t before you divide.
 
+## Diagrams
+
+![The graph of y = sin 2x for x from 0 to 2π, solid, beside y = sin x, dashed.](./assets/diagrams/equations-with-a-multiple-of-the-angle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Equations with a multiple of the angle on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-equations/equations-with-a-multiple-of-the-angle/)

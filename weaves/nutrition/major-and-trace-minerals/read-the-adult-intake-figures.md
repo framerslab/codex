@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read the adult intake figures
@@ -53,6 +53,10 @@ Read the unit with the number: mg is milligrams, and mcg is micrograms, a thousa
 ## Watch Out
 
 A figure in micrograms is not a figure in milligrams. Iodine’s 150 is in micrograms, so it is a thousand times smaller than 150 milligrams.
+
+## Diagrams
+
+![A table in two columns, mineral and figure a day, with four rows.](./assets/diagrams/read-the-adult-intake-figures-picture-1.svg)
 
 ## Connections
 

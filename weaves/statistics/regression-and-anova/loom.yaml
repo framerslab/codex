@@ -1,0 +1,17 @@
+slug: regression-and-anova
+title: Regression and ANOVA
+kind: unit
+summary: Many statistical questions ask how two numerical variables move together or how three or more
+  group averages compare at once. This unit begins with scatter plots, Pearson correlation r, and least-squares
+  regression lines, showing how...
+tags:
+- mathematics
+- quarry-school
+- statistics
+relationships:
+- targetSlug: exploring-data-and-study-design
+  type: follows
+  strength: 1.0
+- targetSlug: inference-and-hypothesis-testing
+  type: follows
+  strength: 1.0

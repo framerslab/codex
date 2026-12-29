@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read the fluid gap in older age
@@ -47,13 +47,17 @@ Read the gap as the Guidelines give it: on average, adults 60 and older drink ab
 
 ## Key Steps
 
-1. Start from the two groups the Guidelines compare: adults 59 and under, and adults 60 and older.
-2. Read the gap: about 2 fewer cups of beverages a day for the older group, on average.
-3. Name where most of the gap comes from: drinking less water.
+1. Start from a made-up town where adults 59 and under drink 9 cups of beverages a day on average.
+2. Take away the gap the Guidelines give for adults 60 and older: about 2 cups.
+3. Read the result: if the town has the same gap, its adults 60 and older drink about 7 cups a day on average.
 
 ## Watch Out
 
-The gap is mostly water, not every drink alike. The Guidelines say most of the 2 fewer cups a day is due to drinking less water.
+The gap is an average between two age groups. Do not take it as how much less any one older adult drinks.
+
+## Diagrams
+
+![A table in two columns, reason and what it is, with three rows.](./assets/diagrams/read-the-fluid-gap-in-older-age-picture-1.svg)
 
 ## Connections
 

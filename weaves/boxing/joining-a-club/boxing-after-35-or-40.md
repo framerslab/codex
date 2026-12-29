@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # Boxing after 35 or 40
@@ -40,7 +40,7 @@ publishing:
 
 ## Overview
 
-USA Boxing's masters division page (2026) describes the division as one for male and female athletes aged 35 and over, made up of boxers who started the sport when young and of people who first take up boxing as adults. USA Boxing's membership page (2026) says members can register from age 8 and names no upper age limit for USA Boxing. USA Boxing's 2026 rule book classes boxers aged 19 to 40 as Elite boxers. USA Boxing's 2026 rule book classes men and women aged 41 and above as Master boxers. USA Boxing's 2026 rule book gives masters bouts of three rounds of one to two minutes, with one minute of rest between rounds, and has masters boxers wear 16-ounce gloves and headgear of kinds USA Boxing has approved and tested in every weight category. England Boxing's 2026 Club Boxing Matrix gives Senior boxers' years of birth as 1986 to 2007. England Boxing's 2026 rule book has two classes of Senior boxer, Development and Elite, and recommends that Senior boxers box no more than 18 contests a season, England Boxing National Championships aside. Boxing Canada's membership page (2026) lists Elite Sparring for ages 20 to 39 and Master Sparring for ages 40 and older, among the kinds of its Sparring membership.
+USA Boxing's masters division page (2026) describes the division as one for male and female athletes aged 35 and over, made up of boxers who started the sport when young and of people who first take up boxing as adults. USA Boxing's membership page (2026) says members can register from age 8 and names no upper age limit for USA Boxing. USA Boxing's 2026 rule book classes boxers aged 19 to 40 as Elite boxers. USA Boxing's 2026 rule book classes men and women aged 41 and above as Master boxers. USA Boxing's 2026 rule book gives masters bouts of three rounds of one to two minutes, with one minute of rest between rounds, and has masters boxers wear 16-ounce gloves and headgear of kinds USA Boxing has approved and tested in every weight category. The same rule book does not let a masters boxer box anyone younger than 35, and it matches masters boxers no more than ten years apart in age. England Boxing's 2026 Club Boxing Matrix gives Senior boxers' years of birth as 1986 to 2007. A boxer in that range falls in one of the two Senior classes, Development or Elite, that the lesson on a first competition sets out. Boxing Canada's membership page (2026) lists Elite Sparring for ages 20 to 39 and Master Sparring for ages 40 and older, among the kinds of its Sparring membership.
 
 ## Core Rule
 

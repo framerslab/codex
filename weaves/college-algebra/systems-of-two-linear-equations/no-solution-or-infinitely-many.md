@@ -55,6 +55,10 @@ A system of two linear equations has exactly one solution (the lines cross), no 
 
 Calling 0 = 0 'no solution' because x vanished. A true statement means every point of the line works; only a false statement such as 0 = 2 means no solution.
 
+## Diagrams
+
+![The graph of y = −0.5x + 2 for x from −2 to 6, solid, beside y = −0.5x + 1.5, dashed.](./assets/diagrams/no-solution-or-infinitely-many-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [No solution, or infinitely many on Quarry School](https://quarry.school/courses/college-algebra/systems-of-two-linear-equations/no-solution-or-infinitely-many/)

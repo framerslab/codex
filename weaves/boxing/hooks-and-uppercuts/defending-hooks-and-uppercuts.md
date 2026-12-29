@@ -31,7 +31,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # Defending hooks and uppercuts
@@ -56,7 +56,7 @@ AIBA's rear arm block meets a lead hook to the head from the boxing stance: the 
 
 ## Watch Out
 
-The error to watch for is a hand that drops: in Boxing Canada's lead hand block the rear hand always stays high, and the lead hand comes down only far enough to catch the uppercut. In AIBA's rear arm block the lead arm stays up while the rear forearm takes the hook. Put it right by moving only the blocking arm, keeping the other hand high, and going back to your stance after each block.
+The error to watch for is a hand that drops: in Boxing Canada's lead hand block the rear hand always stays high, and the lead hand comes down only far enough to catch the uppercut. In AIBA's rear arm block the lead arm stays up while the rear forearm takes the hook. Put it right by moving only one of your two arms, the blocking one, keeping the other hand high, and going back to your stance after each block.
 
 ## Connections
 

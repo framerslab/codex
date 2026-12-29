@@ -55,6 +55,10 @@ Match the juice to its organ and its work: saliva to the salivary glands and sta
 
 The gallbladder stores bile and the liver makes it. Name the liver as the organ that makes bile.
 
+## Diagrams
+
+![A table in three columns, organ, juice and what it works on, with four rows.](./assets/diagrams/match-each-juice-to-its-organ-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Match each juice to its organ on Quarry School](https://quarry.school/courses/nutrition/how-food-is-broken-down-and-absorbed/match-each-juice-to-its-organ/)

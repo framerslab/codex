@@ -88,6 +88,10 @@ Multiply each term of the first number by each term of the second, then turn eve
 
 Multiply two complex numbers the way you multiply two brackets. When both numbers have two terms, each term of the first times each term of the second gives four products. Then turn every i squared into negative one. For three plus two i, times one plus four i: three times one is three. Three times four i is twelve i. Two i times one is two i. Two i times four i is eight i squared, which is negative eight. Three minus eight is negative five, and twelve i plus two i is fourteen i. The answer is negative five plus fourteen i. Remember: i squared flips the sign and disappears.
 
+## Diagrams
+
+![The product (3 + 2i)(1 + 4i) as four cells: add them to get 3 + 12i + 2i − 8 = −5 + 14i.](./assets/diagrams/multiplying-complex-numbers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Multiplying complex numbers on Quarry School](https://quarry.school/courses/college-algebra/complex-numbers/multiplying-complex-numbers/)

@@ -89,6 +89,10 @@ Copying the sign inside a factor. In x + 4, the zero is −4, not 4: solve the f
 
 Think of lights wired in one string. One failed bulb turns the whole string off. A product works the same way: if one factor is zero, the whole product is zero. So when a polynomial is written as factors multiplied together, set each factor that holds x equal to zero and solve. For negative two x, times x plus four, times x minus one, skip the negative two, since it is never zero. The lone x gives zero, x plus four gives negative four, and x minus one gives one. Watch the sign: in x plus a positive number, the zero is negative. When a number multiplies x, solve the factor equation. Each real zero c gives the point c, zero, where the graph meets the x-axis.
 
+## Diagrams
+
+![The graph of y = (x − 0.5)² − 6.25 for x from −4 to 5.](./assets/diagrams/zeros-from-the-factored-form-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Zeros from the factored form on Quarry School](https://quarry.school/courses/college-algebra/graphs-of-polynomial-functions/zeros-from-the-factored-form/)

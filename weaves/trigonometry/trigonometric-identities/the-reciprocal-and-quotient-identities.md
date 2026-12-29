@@ -63,6 +63,10 @@ Each holds at every angle where both sides are defined. tan t and sec t are unde
 
 Matching by first letter. Secant starts with s like sine, so it is tempting to write sec t = [[1|sin t]]. It is the other way round: secant is the flip of cosine, and cosecant is the flip of sine. Use the memory device **each pair has one co** (sine with cosecant, cosine with secant, tangent with cotangent), then test with a number: sec 0° must be [[1|cos 0°]] = 1, while [[1|sin 0°]] = [[1|0]] has no value.
 
+## Diagrams
+
+![The unit circle with the point P at 40° and its legs labelled x = cos θ and y = sin θ.](./assets/diagrams/the-reciprocal-and-quotient-identities-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The reciprocal and quotient identities on Quarry School](https://quarry.school/courses/trigonometry/trigonometric-identities/the-reciprocal-and-quotient-identities/)

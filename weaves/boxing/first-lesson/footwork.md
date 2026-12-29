@@ -29,7 +29,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # Footwork
@@ -55,6 +55,24 @@ To move toward your lead side or forward, step with your lead foot first and sli
 ## Watch Out
 
 Rocking onto the heel of your lead foot is a common fault as you move back. To fix it, return to the method for moving back: step with your rear foot first, and let your lead foot slide after it. As it follows, your lead foot pushes off the floor with its toes.
+
+## Diagrams
+
+![Orthodox feet seen from above with an arrow forward from each: the left, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/footwork-picture-1.svg)
+
+![Southpaw feet seen from above with an arrow forward from each: the right, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/footwork-picture-2.svg)
+
+![Orthodox feet seen from above with an arrow back from each: the right, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/footwork-picture-3.svg)
+
+![Southpaw feet seen from above with an arrow back from each: the left, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/footwork-picture-4.svg)
+
+![Orthodox feet seen from above with an arrow to the left from each: the left, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/footwork-picture-5.svg)
+
+![Southpaw feet seen from above with an arrow to the right from each: the right, lead foot is numbered 1 and the rear foot 2.](./assets/diagrams/footwork-picture-6.svg)
+
+![Orthodox feet seen from above with an arrow to the right from each: the right, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/footwork-picture-7.svg)
+
+![Southpaw feet seen from above with an arrow to the left from each: the left, rear foot is numbered 1 and the lead foot 2.](./assets/diagrams/footwork-picture-8.svg)
 
 ## Connections
 

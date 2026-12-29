@@ -1,0 +1,14 @@
+slug: unsupervised-learning-and-embeddings
+title: Unsupervised learning and embeddings
+kind: unit
+summary: Discover unlabeled group structure with k-means and hierarchical clustering, model elliptical
+  overlapping clusters with Gaussian Mixture Models and Expectation-Maximization, and compress high-dimensional
+  data with PCA, SVD, and dense...
+tags:
+- computing
+- machine-learning
+- quarry-school
+relationships:
+- targetSlug: trees-and-ensemble-methods
+  type: follows
+  strength: 1.0

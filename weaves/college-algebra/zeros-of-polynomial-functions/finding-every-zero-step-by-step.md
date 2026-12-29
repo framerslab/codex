@@ -60,6 +60,10 @@ If c is a zero of f, then f(x) = (x − c)·q(x), and the zeros of f are c toget
 
 Wrong: keep testing the original polynomial. Right: test the quotient and keep every zero already found.
 
+## Diagrams
+
+![A table of the inputs x and the outputs f(x): −8 gives −440, −4 gives −24, −2 gives 16, −1 gives 15, 1 gives 1, 2 gives 0, 4 gives 40 and 8 gives 456.](./assets/diagrams/finding-every-zero-step-by-step-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Finding every zero, step by step on Quarry School](https://quarry.school/courses/college-algebra/zeros-of-polynomial-functions/finding-every-zero-step-by-step/)

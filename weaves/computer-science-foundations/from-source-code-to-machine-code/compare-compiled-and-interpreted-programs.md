@@ -25,14 +25,13 @@ relationships:
   - computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs
   - computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/from-source-code-to-machine-code/translate-one-line-for-two-machines
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Compare compiled and interpreted programs
@@ -59,6 +58,10 @@ Both ways give the same results for this program: the difference is when the lin
 
 A language is not always either compiled or interpreted: the Field Guide notes that most modern languages mix the two, such as Java with its bytecode.
 
+## Diagrams
+
+![A table comparing the unit's compiler and interpreter on the program c = a + b, d = c + c. After a run, both have left the results in c and d; the compiler has also left 7 instructions, and the interpreter no code. To run again, the compiled program needs only the Pocket computer, while the interpreted one needs the interpreter and the two lines. The compiler works the lines out once; the interpreter works them out on every run. The first row is marked.](./assets/diagrams/compare-compiled-and-interpreted-programs-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compare compiled and interpreted programs on Quarry School](https://quarry.school/courses/computer-science-foundations/from-source-code-to-machine-code/compare-compiled-and-interpreted-programs/)
@@ -67,4 +70,3 @@ A language is not always either compiled or interpreted: the Field Guide notes t
 - **Next in unit:** [Translate one line for two machines](./translate-one-line-for-two-machines.md)
 - **Builds on:** [Compile a program before it runs](../../computer-science-foundations/from-source-code-to-machine-code/compile-a-program-before-it-runs.md) — What the compiler leaves in memory after one translation
 - **Builds on:** [Interpret a program one line at a time](../../computer-science-foundations/from-source-code-to-machine-code/interpret-a-program-one-line-at-a-time.md) — An interpreter that keeps no machine code between runs
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

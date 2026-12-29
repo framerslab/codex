@@ -26,10 +26,10 @@ relationships:
   - programming-in-python/functions/return-a-result
   - programming-in-python/decisions/ask-a-true-or-false-question
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/errors-and-tests/keep-a-regression-case
+  - python-for-data-science/reproducible-arrays-and-tables/data-lifecycle-and-reproducibility
 publishing:
   status: published
   license: CC-BY-4.0
@@ -62,6 +62,10 @@ Copying the expected value from the code's output for an input makes the check r
 
 Python leaves out assert statements when it runs with optimization (the -O option). So do not use `assert` to check what a person types; in this course, input is checked with `if` or a try statement.
 
+## Diagrams
+
+![A table of three checks of tip. tip(200) is expected to be 30, since 200 times 15 is 3000 and 3000 floor divided by 100 is 30. tip(99) is expected to be 14, since 99 times 15 is 1485 and 1485 floor divided by 100 is 14. tip(0) is expected to be 0. All three pass. The row for tip(99) is marked.](./assets/diagrams/write-an-expected-result-check-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Write an expected-result check on Quarry School](https://quarry.school/courses/programming-in-python/errors-and-tests/write-an-expected-result-check/)
@@ -71,4 +75,4 @@ Python leaves out assert statements when it runs with optimization (the -O optio
 - **Builds on:** [Return a result](../../programming-in-python/functions/return-a-result.md) — Checking the value a function returns
 - **Builds on:** [Ask a true-or-false question](../../programming-in-python/decisions/ask-a-true-or-false-question.md) — Comparing two values with ==
 - **Comes back in:** [Keep a regression case](../../programming-in-python/errors-and-tests/keep-a-regression-case.md) — Writing an assert with a hand-worked expected value
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Data lifecycle and reproducibility](../../python-for-data-science/reproducible-arrays-and-tables/data-lifecycle-and-reproducibility.md) — Writing automated assertion checks to verify row counts, schemas, and key uniqueness at pipeline boundaries.

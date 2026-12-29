@@ -89,6 +89,10 @@ Calling a table exponential because its outputs grow fast. For x = 0 to 4, y = 1
 
 One job pays a dollar more each day: one, two, three, four. Another starts at one cent and doubles: one, two, four, eight. The first adds the same amount each step, which makes a straight line. The second multiplies by the same number each step: starting from a positive amount and doubling makes a curve that starts slowly and then shoots up. To tell them apart, use three or more points with evenly spaced inputs: subtract first; only if the differences vary and no output is zero, divide. It is exponential when every ratio is the same positive number other than one. For six, eighteen, fifty-four, one hundred sixty-two, each output is three times the one before, so it is exponential.
 
+## Diagrams
+
+![The graph of y = 2^x for x from −2 to 5, solid, beside y = 2x + 1, dashed.](./assets/diagrams/linear-growth-adds-exponential-growth-multiplies-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Linear growth adds, exponential growth multiplies on Quarry School](https://quarry.school/courses/college-algebra/exponential-functions/linear-growth-adds-exponential-growth-multiplies/)

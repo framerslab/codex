@@ -1,0 +1,14 @@
+slug: applications-of-derivatives
+title: Applications of derivatives
+kind: unit
+summary: Once you can differentiate standard formulas, derivatives turn into a problem-solving toolkit
+  for motion, geometry, approximation, and design. This unit links changing quantities through related
+  rates, uses tangent lines for linear...
+tags:
+- calculus-1
+- mathematics
+- quarry-school
+relationships:
+- targetSlug: derivatives-and-differentiation-rules
+  type: follows
+  strength: 1.0

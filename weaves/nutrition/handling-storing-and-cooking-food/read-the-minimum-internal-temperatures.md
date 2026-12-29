@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Read the minimum internal temperatures
@@ -54,6 +54,10 @@ Find the food's row and its type, read the temperature, and add the rest time wh
 ## Watch Out
 
 Ground meat does not share the roast's temperature. The chart gives ground beef, pork, veal and lamb and their sausage 160°F, and ground poultry 165°F, while steaks, roasts and chops take 145°F with a rest.
+
+## Diagrams
+
+![A table in two columns, food and temperature, with four rows.](./assets/diagrams/read-the-minimum-internal-temperatures-picture-1.svg)
 
 ## Connections
 

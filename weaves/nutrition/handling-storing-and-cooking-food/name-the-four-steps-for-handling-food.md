@@ -27,7 +27,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Name the four steps for handling food
@@ -51,6 +51,10 @@ Match the action to its step: washing is clean, keeping raw foods apart is separ
 ## Watch Out
 
 Washing raw meat is not part of the clean step. FoodSafety.gov says not to wash meat, poultry, eggs or seafood, because it spreads germs around the kitchen.
+
+## Diagrams
+
+![A table in two columns, step and what it covers, with four rows.](./assets/diagrams/name-the-four-steps-for-handling-food-picture-1.svg)
 
 ## Connections
 

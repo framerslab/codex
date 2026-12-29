@@ -55,6 +55,10 @@ Ask who the condition belongs to: a household's limited or uncertain access to f
 
 Very low food security is not a count of hungry people. The service says its measurement gives some information on conditions that may lead to hunger but does not assess the extent to which hunger follows.
 
+## Diagrams
+
+![A table in two columns, old name and name since 2006, with two rows.](./assets/diagrams/tell-food-insecurity-from-hunger-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell food insecurity from hunger on Quarry School](https://quarry.school/courses/nutrition/food-security-and-food-assistance/tell-food-insecurity-from-hunger/)

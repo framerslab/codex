@@ -55,6 +55,10 @@ Put the steps in the textbook’s order: observe, form a hypothesis, test it, in
 
 A test comes after the hypothesis, and the conclusion comes only after more evidence from multiple sources.
 
+## Diagrams
+
+![A table in two columns, step number and step, with four rows.](./assets/diagrams/name-the-steps-of-the-scientific-method-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the steps of the scientific method on Quarry School](https://quarry.school/courses/nutrition/how-nutrition-science-works/name-the-steps-of-the-scientific-method/)

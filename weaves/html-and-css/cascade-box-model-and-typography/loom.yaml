@@ -1,0 +1,14 @@
+slug: cascade-box-model-and-typography
+title: Cascade, box model and typography
+kind: unit
+summary: Learn how CSS matches HTML elements, resolves conflicting declarations through layers and specificity,
+  stores reusable design tokens in custom properties, measures every box predictably, and shapes readable
+  typography and visual surfaces.
+tags:
+- computing
+- html-and-css
+- quarry-school
+relationships:
+- targetSlug: semantic-html-and-forms
+  type: follows
+  strength: 1.0

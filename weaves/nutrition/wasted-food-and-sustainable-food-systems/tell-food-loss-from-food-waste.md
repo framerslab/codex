@@ -54,6 +54,10 @@ Place the food by its stage: before the retail level it is food loss, and at the
 
 Food waste is not the EPA's overarching term. The overarching term is wasted food, which the EPA says can refer to both excess food and food waste.
 
+## Diagrams
+
+![A table in two columns, term and where or how it is used, with four rows.](./assets/diagrams/tell-food-loss-from-food-waste-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell food loss from food waste on Quarry School](https://quarry.school/courses/nutrition/wasted-food-and-sustainable-food-systems/tell-food-loss-from-food-waste/)

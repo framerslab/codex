@@ -1,0 +1,9 @@
+slug: components-jsx-and-rendering
+title: Components, JSX, and rendering
+kind: unit
+summary: Describe interfaces declaratively with JSX, compose pure function components with props and children,
+  render lists with stable reconciliation keys, and scope component styles cleanly.
+tags:
+- computing
+- quarry-school
+- react

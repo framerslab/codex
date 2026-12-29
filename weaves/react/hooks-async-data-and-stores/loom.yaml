@@ -1,0 +1,13 @@
+slug: hooks-async-data-and-stores
+title: Hooks, async data, and stores
+kind: unit
+summary: Follow the Rules of Hooks to extract reusable custom hooks, cancel superseded async fetches with
+  AbortController and ignore flags, and separate client stores from server-state caches.
+tags:
+- computing
+- quarry-school
+- react
+relationships:
+- targetSlug: reducers-context-and-effects
+  type: follows
+  strength: 1.0

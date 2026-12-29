@@ -59,6 +59,10 @@ For f(x) = [[ax + b|cx + d]] with c ≠ 0 and ad − bc ≠ 0, swap and solve gi
 
 After the fraction is cleared, y sits in two terms on opposite sides, as in xy − 3x = 2y + 1. The common mistake is to divide right away and write y = [[2y + 3x + 1|x]]. That is not solved, because y is still on the right. Gather every y term on one side first, factor y out, and only then divide.
 
+## Diagrams
+
+![The graph of y = 7/(x − 3) + 2 for x from −7 to 13, with the asymptotes marked.](./assets/diagrams/inverses-of-rational-functions-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Inverses of rational functions on Quarry School](https://quarry.school/courses/college-algebra/inverses-and-radical-functions/inverses-of-rational-functions/)

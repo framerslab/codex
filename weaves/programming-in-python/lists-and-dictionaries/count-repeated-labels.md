@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/lists-and-dictionaries/look-up-a-key
   - programming-in-python/repeated-work/keep-a-running-total
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/lists-and-dictionaries/choose-a-list-or-dictionary-for-a-roster
   - programming-in-python/files-and-tables/write-a-summary-csv
@@ -60,6 +59,10 @@ Writing only `counts[vote] += 1` stops at the first vote with a KeyError, becaus
 
 Setting `counts = {}` inside the loop empties the tally on every pass, and only the last vote would be left. Put it above the loop.
 
+## Diagrams
+
+![A table of the first three passes of the vote count. The first vote, tea, is not a key, so tea is stored with 1. Milk is not a key either, so milk is stored with 1. The next tea is already a key, so its count becomes 2. The third row is marked.](./assets/diagrams/count-repeated-labels-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Count repeated labels on Quarry School](https://quarry.school/courses/programming-in-python/lists-and-dictionaries/count-repeated-labels/)
@@ -69,4 +72,3 @@ Setting `counts = {}` inside the loop empties the tally on every pass, and only 
 - **Builds on:** [Look up a key](../../programming-in-python/lists-and-dictionaries/look-up-a-key.md) — Using a dictionary entry for each label and updating its value
 - **Builds on:** [Keep a running total](../../programming-in-python/repeated-work/keep-a-running-total.md) — Updating a running count once per item
 - **Comes back in:** [Write a summary CSV](../../programming-in-python/files-and-tables/write-a-summary-csv.md) — Building a dictionary of totals for the summary
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

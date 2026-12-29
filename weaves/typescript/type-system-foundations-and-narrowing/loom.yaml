@@ -1,0 +1,9 @@
+slug: type-system-foundations-and-narrowing
+title: Type system foundations and narrowing
+kind: unit
+summary: Model object shapes with structural typing, combine values with unions, intersections, and literals,
+  narrow union types with control-flow checks, and handle unknown, never, and strict null checks.
+tags:
+- computing
+- quarry-school
+- typescript

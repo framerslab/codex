@@ -59,6 +59,10 @@ The division algorithm: for a dividend P(x) and a divisor D(x) that is not 0, th
 
 Wrong: check with divisor × quotient alone. Right: add the remainder too, including its sign.
 
+## Diagrams
+
+![The scale balances only when the remainder sits on the right pan beside the product.](./assets/diagrams/dividend-divisor-times-quotient-plus-remainder-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Dividend = divisor times quotient plus remainder on Quarry School](https://quarry.school/courses/college-algebra/dividing-polynomials/dividend-divisor-times-quotient-plus-remainder/)

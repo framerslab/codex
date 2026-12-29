@@ -55,6 +55,10 @@ Read a nutrient's two columns in Table 13.2 and name the change: folate, iron an
 
 Not every value rises. In Table 13.2, calcium is 1,000 milligrams a day and vitamin D 15 micrograms a day for both nonpregnant and pregnant women.
 
+## Diagrams
+
+![A table in three columns, nutrient, nonpregnant and pregnant, with four rows.](./assets/diagrams/name-the-intake-values-that-rise-in-pregnancy-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the intake values that rise in pregnancy on Quarry School](https://quarry.school/courses/nutrition/nutrition-from-pregnancy-to-the-toddler-years/name-the-intake-values-that-rise-in-pregnancy/)

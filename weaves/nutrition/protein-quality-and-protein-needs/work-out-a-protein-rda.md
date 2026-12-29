@@ -54,6 +54,10 @@ Turn pounds into kilograms by dividing by 2.2, then multiply by the figure per k
 
 The Guidelines' goal is not the RDA. For the same made-up 70-kilogram adult, the 2025–2030 goals of 1.2 to 1.6 grams per kilogram give 70 × 1.2 = 84 to 70 × 1.6 = 112 grams a day.
 
+## Diagrams
+
+![A table in two columns, figure and grams per kilogram, with two rows.](./assets/diagrams/work-out-a-protein-rda-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Work out a protein RDA on Quarry School](https://quarry.school/courses/nutrition/protein-quality-and-protein-needs/work-out-a-protein-rda/)

@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Kicks on pads, bags and people
@@ -39,7 +39,7 @@ publishing:
 
 ## Overview
 
-The manual has partners learn kick defense by taking turns throwing slow, controlled kicks at each other's legs and ribs, both wearing hard shin and instep pads. It follows that with one fighter in boxing gloves and the other holding focus mitts and throwing slow, controlled kicks. Unit 3's lessons on the rules give the gear an amateur bout requires. In this course kicking pads, a bag or a person is club work: with a coach, with the pads the club gives, at the speed the coach sets.
+The manual has partners learn kick defense by taking turns throwing slow, controlled kicks at each other's legs and ribs, both wearing hard shin and instep pads. It follows that with one fighter in boxing gloves and the other holding focus mitts and throwing slow, controlled kicks. Focus mitts are padded targets that the holder wears on the hands. Unit 3's lessons on the rules give the gear an amateur bout requires. In this course kicking pads, a bag or a person is club work: with a coach, with the pads the club gives, at the speed the coach sets.
 
 ## Core Rule
 

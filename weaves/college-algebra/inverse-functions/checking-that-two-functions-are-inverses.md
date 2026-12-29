@@ -87,6 +87,10 @@ Stopping after one order. With f(x) = x², which accepts every real number, and 
 
 Think of a round trip on two buses. Ride the first bus, then the second, and see if you step off where you started. Then try it from the other end. Two functions are tested the same way. Put the whole formula for one, in parentheses, into the other, and simplify. In each order, every input the first function accepts must come back unchanged. One number that comes back proves only that case. For f of x equals three x minus five, and g of x equals the quantity x plus five, divided by three, both orders give x, so they are inverses.
 
+## Diagrams
+
+![Two machines in a row: x goes into g, g(x) comes out and goes into f, and x comes out.](./assets/diagrams/checking-that-two-functions-are-inverses-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Checking that two functions are inverses on Quarry School](https://quarry.school/courses/college-algebra/inverse-functions/checking-that-two-functions-are-inverses/)

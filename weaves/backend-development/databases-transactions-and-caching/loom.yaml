@@ -1,0 +1,14 @@
+slug: databases-transactions-and-caching
+title: Databases, transactions, and caching
+kind: unit
+summary: Connect services to databases with parameterized queries, bounded connection pools, N+1 batching,
+  transactional locking, expand-contract schema migrations, HTTP/CDN ETags, and Redis cache-aside stampede
+  guards.
+tags:
+- backend-development
+- computing
+- quarry-school
+relationships:
+- targetSlug: data-models-auth-and-access
+  type: follows
+  strength: 1.0

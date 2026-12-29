@@ -28,7 +28,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Follow how the body keeps the balance
@@ -53,6 +53,10 @@ Name the sensor and what it senses: the hypothalamus senses blood sodium, the ki
 ## Watch Out
 
 Thirst is not the only control. The textbook calls the body’s control of thirst a backup, and says fluid intake is controlled mainly by eating and drinking habits.
+
+## Diagrams
+
+![A table in two columns, body part and what it senses, with three rows.](./assets/diagrams/follow-how-the-body-keeps-the-balance-picture-1.svg)
 
 ## Connections
 

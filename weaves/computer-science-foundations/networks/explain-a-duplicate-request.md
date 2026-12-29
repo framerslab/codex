@@ -23,9 +23,9 @@ relationships:
   - computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol
   - computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order
   requires: *id001
-  references:
-  - programming-in-python
-  seeAlso: []
+  references: []
+  seeAlso:
+  - cloud-and-devops/cloud-foundations-and-networking/cloud-service-models-and-regions
 publishing:
   status: published
   license: CC-BY-4.0
@@ -58,6 +58,10 @@ Treating a duplicate as a new piece breaks the message. Appending the second `-A
 
 Ignoring a duplicate without acknowledging it again can leave the sender waiting: if no acknowledgment reaches it, its time runs out again and it keeps resending. Answer every usable copy.
 
+## Diagrams
+
+![A table of piece 2 arriving twice. Piece 2 arrives and fills slot 2 with -AT-, and Kai sends ACK 2. ACK 2 is lost. Ana's time runs out and piece 2 arrives again; slot 2 keeps the -AT- it holds, and Kai sends ACK 2 again. The last row is marked.](./assets/diagrams/explain-a-duplicate-request-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Explain a duplicate request on Quarry School](https://quarry.school/courses/computer-science-foundations/networks/explain-a-duplicate-request/)
@@ -65,4 +69,4 @@ Ignoring a duplicate without acknowledging it again can leave the sender waiting
 - **Previous in unit:** [Use acknowledgments in a paper protocol](./use-acknowledgments-in-a-paper-protocol.md)
 - **Builds on:** [Use acknowledgments in a paper protocol](../../computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol.md) — Following the retry when an acknowledgment does not arrive
 - **Builds on:** [Reassemble pieces arriving out of order](../../computer-science-foundations/networks/reassemble-pieces-arriving-out-of-order.md) — Recognizing a retransmission by its already-filled slot
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.
+- **Comes back in:** [Cloud models, regions and zones](../../cloud-and-devops/cloud-foundations-and-networking/cloud-service-models-and-regions.md) — Designing idempotent operations that handle retried requests cleanly when a cross-zone reply is lost

@@ -63,6 +63,10 @@ The discriminant D = b² − 4ac counts them: D > 0 gives two x-intercepts, D = 
 
 Wrong: square a negative coefficient without parentheses. Right: b² squares the whole signed value; compute −4ac separately.
 
+## Diagrams
+
+![The graph of y = (x − 1)² − 4 for x from −3 to 5.](./assets/diagrams/the-intercepts-and-what-the-discriminant-says-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The intercepts and what the discriminant says on Quarry School](https://quarry.school/courses/college-algebra/quadratic-functions/the-intercepts-and-what-the-discriminant-says/)

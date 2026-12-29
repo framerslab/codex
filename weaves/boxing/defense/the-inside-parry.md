@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # The inside parry, later
@@ -55,7 +55,7 @@ In the parry both coaches' guides call the inside parry, the lead arm meets a st
 
 ## Watch Out
 
-The errors to watch for are reaching out for the punch and parrying with the arm alone: One coaches' guide names both, and the other warns against too much arm movement. Put it right by moving the lead hand only a short way, letting a small turn of the body carry it, and returning the hand to the guard.
+The errors to watch for are reaching out for the punch and parrying with the arm alone: the coaches' guide that uses the open glove names both, and the one that uses the forearm warns against too much arm movement. Put it right by moving the lead hand only a short way, letting a small turn of the body carry it, and returning the hand to the guard.
 
 ## Connections
 

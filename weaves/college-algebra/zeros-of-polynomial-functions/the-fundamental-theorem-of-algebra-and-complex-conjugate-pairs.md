@@ -61,6 +61,10 @@ publishing:
 
 Wrong: count only distinct intercepts. Right: count real and nonreal zeros with multiplicity to the degree.
 
+## Diagrams
+
+![The graph of y = (x − 2)² + 1 for x from −1 to 5, with the vertex marked.](./assets/diagrams/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The Fundamental Theorem of Algebra and complex conjugate pairs on Quarry School](https://quarry.school/courses/college-algebra/zeros-of-polynomial-functions/the-fundamental-theorem-of-algebra-and-complex-conjugate-pairs/)

@@ -57,6 +57,10 @@ Vertex form: f(x) = a(x − h)² + k, where a ≠ 0. The vertex is (h, k) and th
 
 Wrong: read the sign inside the bracket as h. Right: choose the x that makes the bracket zero.
 
+## Diagrams
+
+![The graph of y = (x − 2)² + 3 for x from −4 to 6, solid, beside y = x², dashed, with the vertex marked.](./assets/diagrams/the-vertex-form-f-x-a-x-h-2-k-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [The vertex form f(x) = a(x - h)^2 + k on Quarry School](https://quarry.school/courses/college-algebra/quadratic-functions/the-vertex-form-f-x-a-x-h-2-k/)

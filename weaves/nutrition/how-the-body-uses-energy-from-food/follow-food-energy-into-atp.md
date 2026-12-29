@@ -54,6 +54,10 @@ Follow food energy in three steps: it is stored in a nutrient’s chemical bonds
 
 Not all of the energy ends up in ATP. The textbook puts complete nutrient breakdown at 30 to 40 percent efficient, with some of the energy released as heat.
 
+## Diagrams
+
+![A table in two columns, goes in and comes out, with four rows.](./assets/diagrams/follow-food-energy-into-atp-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Follow food energy into ATP on Quarry School](https://quarry.school/courses/nutrition/how-the-body-uses-energy-from-food/follow-food-energy-into-atp/)

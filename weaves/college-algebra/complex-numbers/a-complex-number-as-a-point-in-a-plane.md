@@ -86,6 +86,10 @@ The imaginary part of 3 − 4i is −4, not −4i and not 4.
 
 A complex number has two parts. In a plus b i, the plain number a is the real part, and the number multiplying i, b, is the imaginary part. The imaginary part is just the number, with its sign, without the i. To plot it, start where the axes cross. Move across by the size of a: right if a is positive, left if it is negative, and not at all if it is zero. Then move up or down by the size of b the same way. For negative six plus two i, the real part is negative six, the imaginary part is two, and the dot is six left and two up.
 
+## Diagrams
+
+![The graph of y = 0 for x from −5 to 5.](./assets/diagrams/a-complex-number-as-a-point-in-a-plane-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [A complex number as a point in a plane on Quarry School](https://quarry.school/courses/college-algebra/complex-numbers/a-complex-number-as-a-point-in-a-plane/)

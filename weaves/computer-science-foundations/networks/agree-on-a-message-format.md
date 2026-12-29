@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/networks/split-a-message-into-numbered-pieces
   - computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol
@@ -58,6 +57,10 @@ A card that leaves out the total, `Piece 2` instead of `Piece 2 of 3`, breaks th
 
 A format that only one side knows is not a protocol. If Ana changes the data length to 5 characters without telling Kai, Kai's checks reject her cards.
 
+## Diagrams
+
+![A table of the four fields of one card. To is Kai, who receives it. From is Ana, who sent it. Piece is 2 of 3, its place in the message. Data is -AT-, the content. The Piece row is marked.](./assets/diagrams/agree-on-a-message-format-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Agree on a message format on Quarry School](https://quarry.school/courses/computer-science-foundations/networks/agree-on-a-message-format/)
@@ -65,4 +68,3 @@ A format that only one side knows is not a protocol. If Ana changes the data len
 - **Next in unit:** [Split a message into numbered pieces](./split-a-message-into-numbered-pieces.md)
 - **Comes back in:** [Split a message into numbered pieces](../../computer-science-foundations/networks/split-a-message-into-numbered-pieces.md) — Fitting numbered pieces into the protocol's payload width
 - **Comes back in:** [Use acknowledgments in a paper protocol](../../computer-science-foundations/networks/use-acknowledgments-in-a-paper-protocol.md) — Validating the incoming piece before acknowledging it
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

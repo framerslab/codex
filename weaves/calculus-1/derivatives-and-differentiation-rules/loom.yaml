@@ -1,0 +1,14 @@
+slug: derivatives-and-differentiation-rules
+title: Derivatives and differentiation rules
+kind: unit
+summary: A derivative turns a limit of average rates of change into an exact instantaneous slope at a
+  single point. This unit builds the derivative from the difference quotient, unlocks fast algebraic shortcuts
+  through the power, product, and...
+tags:
+- calculus-1
+- mathematics
+- quarry-school
+relationships:
+- targetSlug: limits-and-continuity
+  type: follows
+  strength: 1.0

@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-29'
 ---
 
 # Distance: long, medium and short range
@@ -50,7 +50,7 @@ AIBA's coaches manual sets three distances. At long distance the boxer has to st
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
 2. Stand alone in your guard in front of a mirror, and picture an opponent at long distance, out of reach.
 3. At long distance, step forward as you throw a jab, then step back out again.
-4. Picture the opponent closer, at medium distance, and throw a jab and a straight rear hand without a step, the arms not fully extended.
+4. Picture the opponent closer, at medium distance, and throw a jab and a straight rear hand without a step, the arms not fully extended. Keep your guard active between the punches, as Boxing Australia's manual has it at this distance.
 5. Picture the opponent at short distance, the gloves almost touching, and throw short hooks and uppercuts slowly in the air.
 
 ## Watch Out

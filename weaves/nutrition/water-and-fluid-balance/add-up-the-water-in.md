@@ -28,7 +28,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Add up the water in
@@ -52,6 +52,10 @@ Add the three sources of water in: drinks, food and the water the body makes. Pu
 ## Watch Out
 
 Drinks are not the only water in. Food adds about 700 milliliters and metabolism about 300 milliliters a day.
+
+## Diagrams
+
+![A table in two columns, source and liters, with four rows: three sources and their total.](./assets/diagrams/add-up-the-water-in-picture-1.svg)
 
 ## Connections
 

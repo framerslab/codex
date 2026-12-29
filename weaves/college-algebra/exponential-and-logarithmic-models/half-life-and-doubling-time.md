@@ -58,6 +58,10 @@ Decay with half-life h: A(t) = A₀ · ([[1|2]])^{t/h}. Growth with doubling tim
 
 Multiplying the time by [[1|2]] instead of raising [[1|2]] to a power. After 2.5 half-lives the amount is the start times ([[1|2]])^{2.5} ≈ 0.18, not the start times 2.5 · [[1|2]] = 1.25.
 
+## Diagrams
+
+![A table of the inputs half-lives and the outputs fraction left: 0 gives 1, 1 gives 1/2, 2 gives 1/4, 3 gives 1/8 and 4 gives 1/16.](./assets/diagrams/half-life-and-doubling-time-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Half-life and doubling time on Quarry School](https://quarry.school/courses/college-algebra/exponential-and-logarithmic-models/half-life-and-doubling-time/)

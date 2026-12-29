@@ -60,6 +60,10 @@ For a > 0 and a rate r > 0: a · e^{rt} = 2a when t = [[ln 2|r]]. With growth r 
 
 Dividing the target by the rate instead of taking a logarithm. e^{0.05t} = 2 does not give t = [[2|0.05]] = 40; 2 is not a power of e you can name, so a logarithm brings the exponent down, ln being the simplest here: t = [[ln 2|0.05]] ≈ 13.86.
 
+## Diagrams
+
+![The graph of y = 1000·e^(0.05x) for x from 0 to 25.](./assets/diagrams/doubling-time-and-growth-equations-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Doubling time and growth equations on Quarry School](https://quarry.school/courses/college-algebra/exponential-and-logarithmic-equations/doubling-time-and-growth-equations/)

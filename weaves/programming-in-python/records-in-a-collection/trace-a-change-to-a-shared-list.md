@@ -26,14 +26,13 @@ relationships:
   - programming-in-python/lists-and-dictionaries/update-an-item-by-index
   - programming-in-python/records-in-a-collection/unpack-a-pair
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/define-your-own-objects/keep-each-objects-own-values
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-05'
+  lastUpdated: '2026-12-29'
 ---
 
 # Trace a change to a shared list
@@ -61,6 +60,10 @@ Assigning a list to a second name and then changing it changes the original too:
 
 `copy` makes a separate outer list, but the items are the same objects; a list inside a list is still shared.
 
+## Diagrams
+
+![A table of three steps. After plan = beds, beds is kale and plan is the same list. After plan.append of pea, beds shows kale and pea, because plan is the same list. In a fresh run that starts again from beds = kale and makes plan with copy, beds stays kale and plan has its own list. The second row is marked.](./assets/diagrams/trace-a-change-to-a-shared-list-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Trace a change to a shared list on Quarry School](https://quarry.school/courses/programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list/)
@@ -69,4 +72,3 @@ Assigning a list to a second name and then changing it changes the original too:
 - **Builds on:** [Update an item by index](../../programming-in-python/lists-and-dictionaries/update-an-item-by-index.md) — Changing a list in place with append
 - **Builds on:** [Unpack a pair](../../programming-in-python/records-in-a-collection/unpack-a-pair.md) — A tuple cannot be changed after it is made
 - **Comes back in:** [Keep each object's own values](../../programming-in-python/define-your-own-objects/keep-each-objects-own-values.md) — One list reached through several names, so a change made through one name shows through all of them
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

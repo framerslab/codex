@@ -87,6 +87,10 @@ Using r instead of [[r|n]], or t instead of nt. 1,000 · 1.06^{60} pays 6% every
 
 A bank paying six percent a year may pay a share of it every month: half a percent, twelve times a year. Each month's interest is paid on a balance that already holds the earlier interest, so interest earns interest, like a rolling snowball. The formula: divide r by n, add one, raise that to the number of payments, n times t on a payment date, then multiply by P. For one thousand dollars at six percent paid monthly for five years, that is one thousand times one point zero zero five to the sixtieth: about one thousand three hundred forty-eight dollars and eighty-five cents.
 
+## Diagrams
+
+![The graph of y = 1000·1.0617^x for x from 0 to 10.](./assets/diagrams/compound-interest-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compound interest on Quarry School](https://quarry.school/courses/college-algebra/exponential-functions/compound-interest/)

@@ -54,6 +54,10 @@ Name the notice and count the days: unless the ingredient is in the food supply 
 
 A structure/function claim on a supplement is not an FDA finding. FDA says that when a supplement's label carries one, it must also carry a disclaimer that FDA has not evaluated the claim and that the product is not meant for diagnosing, treating, curing or preventing any disease, which only a drug can legally claim.
 
+## Diagrams
+
+![A table in two columns, notice to FDA and when it is due, with two rows.](./assets/diagrams/name-what-fda-reviews-before-a-supplement-is-sold-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name what FDA reviews before a supplement is sold on Quarry School](https://quarry.school/courses/nutrition/claims-on-food-labels-and-dietary-supplements/name-what-fda-reviews-before-a-supplement-is-sold/)

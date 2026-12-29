@@ -1,0 +1,10 @@
+slug: ai-engineering
+title: Applied AI Engineering (LLMs)
+kind: course
+description: 'Build reliable applications on foundation models: design prompts and JSON schemas, build
+  hybrid RAG and tool-calling agents, run automated evals, and manage security, latency, and AI UX.'
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

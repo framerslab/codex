@@ -55,6 +55,10 @@ Read the score on the 0 to 1 scale: the closer to 1, the higher the protein qual
 
 Soy protein is not ranked below animal proteins. The textbook gives soy protein a score of 1, the same as milk protein, egg white and whey.
 
+## Diagrams
+
+![A table in two columns, food and PDCAAS, with four rows.](./assets/diagrams/read-a-protein-quality-score-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a protein quality score on Quarry School](https://quarry.school/courses/nutrition/protein-quality-and-protein-needs/read-a-protein-quality-score/)

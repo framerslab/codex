@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # The rear uppercut
@@ -48,7 +48,7 @@ England Boxing's handbook throws the rear uppercut from the guard: the weight mo
 ## Key Steps
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Stand in your guard facing a mirror, and throw every rear uppercut slowly into the air, with no bag: England Boxing's handbook says novices do not hit punch bags until they have had some basic coaching in punching technique.
+2. Stand in your guard facing a mirror, and throw every rear uppercut slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique.
 3. Move your weight onto your rear foot as the rear wrist turns the palm to face inward.
 4. Keep the rear knee slightly bent and let the rear heel lift.
 5. Drive up with the legs and hips, and raise the forearm, kept upright, in a short punch.

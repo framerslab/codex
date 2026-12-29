@@ -1,0 +1,14 @@
+slug: views-ctes-and-window-functions
+title: Views, CTEs, and window functions
+kind: unit
+summary: Package reusable queries as live views, structure multi-step logic and recursive hierarchies
+  with WITH CTEs, and compute rankings, deltas, and running totals across partitions without collapsing
+  rows.
+tags:
+- computing
+- quarry-school
+- sql
+relationships:
+- targetSlug: aggregation-and-joins
+  type: follows
+  strength: 1.0

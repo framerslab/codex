@@ -1,0 +1,14 @@
+slug: security-observability-and-scaling
+title: Security, observability, and scaling
+kind: unit
+summary: Guard APIs with DTO allowlists and SSRF egress checks, verify routes with real-database integration
+  and OpenAPI contract tests, instrument structured logs, metrics, and traces around tail latency, ship
+  Twelve-Factor services with bounded...
+tags:
+- backend-development
+- computing
+- quarry-school
+relationships:
+- targetSlug: async-queues-and-realtime-apis
+  type: follows
+  strength: 1.0

@@ -1,0 +1,10 @@
+slug: number-theory-and-modular-arithmetic
+title: Number theory and cryptography
+kind: unit
+summary: Properties of whole numbers and remainders power hash tables, error-detecting codes, and public-key
+  encryption across the internet. This unit develops the division algorithm, unique prime factorization,
+  Euclid's GCD algorithm and Bézout's...
+tags:
+- discrete-mathematics
+- mathematics
+- quarry-school

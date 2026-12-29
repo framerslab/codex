@@ -25,8 +25,7 @@ relationships:
   - programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list
   - programming-in-python/lists-and-dictionaries/update-an-item-by-index
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/define-your-own-objects/build-a-class-on-another
 publishing:
@@ -59,6 +58,10 @@ A list written in the class body is one list for every object that has no `crops
 
 Assigning through an object, as in `pea.kind = "bean"`, does not change the class: it gives `pea` an attribute of its own, found before the class's, and the other objects still read `"seed"`.
 
+## Diagrams
+
+![A table of two names of the Seed class. kind is kept on the class and shared by every object. name is kept on each object and not shared. The second row is marked.](./assets/diagrams/keep-each-objects-own-values-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep each object's own values on Quarry School](https://quarry.school/courses/programming-in-python/define-your-own-objects/keep-each-objects-own-values/)
@@ -69,4 +72,3 @@ Assigning through an object, as in `pea.kind = "bean"`, does not change the clas
 - **Builds on:** [Give a class a method](../../programming-in-python/define-your-own-objects/give-a-class-a-method.md) — Calling a method through an object, which becomes `self` inside it
 - **Builds on:** [Trace a change to a shared list](../../programming-in-python/records-in-a-collection/trace-a-change-to-a-shared-list.md) — One list reached through several names, so a change made through one name shows through all of them
 - **Builds on:** [Update an item by index](../../programming-in-python/lists-and-dictionaries/update-an-item-by-index.md) — `append` adds an item at the end of a list and changes the list itself
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

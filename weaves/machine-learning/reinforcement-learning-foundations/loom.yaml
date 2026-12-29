@@ -1,0 +1,14 @@
+slug: reinforcement-learning-foundations
+title: Reinforcement learning foundations
+kind: unit
+summary: Model sequential decision problems as Markov Decision Processes, solve exact value recursions
+  with the Bellman equation, and learn optimal policies from interaction using tabular Q-learning and
+  epsilon-greedy exploration.
+tags:
+- computing
+- machine-learning
+- quarry-school
+relationships:
+- targetSlug: unsupervised-learning-and-embeddings
+  type: follows
+  strength: 1.0

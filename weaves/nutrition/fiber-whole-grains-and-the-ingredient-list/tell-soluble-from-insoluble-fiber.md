@@ -54,6 +54,10 @@ Look the fiber up in the textbook's two lists: inulin, pectin and guar gum are s
 
 Being common does not make cellulose soluble. The textbook calls it the most abundant fiber in plants, making up their cell walls, and still lists it as an insoluble fiber.
 
+## Diagrams
+
+![A table in two columns, fiber and kind, with four rows.](./assets/diagrams/tell-soluble-from-insoluble-fiber-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell soluble from insoluble fiber on Quarry School](https://quarry.school/courses/nutrition/fiber-whole-grains-and-the-ingredient-list/tell-soluble-from-insoluble-fiber/)

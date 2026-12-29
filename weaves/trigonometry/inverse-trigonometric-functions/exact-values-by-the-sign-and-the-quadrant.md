@@ -59,6 +59,10 @@ Let r be the reference angle: the angle from 0 to [[π|2]] whose sine, cosine or
 
 The most common slip here is the right point with the wrong name. For arcsin(−[[√{2}|2]]) many people write [[7π|4]], because the unit circle they learned runs from 0 to 2π. The point is right, but [[7π|4]] is not between −[[π|2]] and [[π|2]], so it is not the principal value. Name the same point by turning clockwise: −[[π|4]]. And [[5π|4]], in Quadrant III, is never an answer. Before you write any inverse value, hold it up against the range.
 
+## Diagrams
+
+![Sine is negative in Quadrants III and IV, cosine in II and III, tangent in II and IV. Each range keeps exactly one of its function's negative quadrants: IV for sine and tangent, II for cosine.](./assets/diagrams/exact-values-by-the-sign-and-the-quadrant-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Exact values by the sign and the quadrant on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/exact-values-by-the-sign-and-the-quadrant/)

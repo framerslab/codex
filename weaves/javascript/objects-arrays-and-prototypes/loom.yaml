@@ -1,0 +1,14 @@
+slug: objects-arrays-and-prototypes
+title: Objects, arrays, and prototypes
+kind: unit
+summary: Work with object references, destructuring, and array pipelines, choose Map, Set, JSON, or RegExp
+  for structured data, trace prototype delegation and this binding, and handle errors with try, catch,
+  and finally.
+tags:
+- computing
+- javascript
+- quarry-school
+relationships:
+- targetSlug: values-functions-and-scope
+  type: follows
+  strength: 1.0

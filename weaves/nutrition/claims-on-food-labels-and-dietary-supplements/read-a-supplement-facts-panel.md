@@ -57,6 +57,10 @@ Read the serving size first, then each dietary ingredient's amount per serving, 
 
 Not every ingredient on the panel shows its own amount. FDA says the panel gives the amount per serving for each dietary ingredient except those that are part of a proprietary blend.
 
+## Diagrams
+
+![A table in two columns, line and what it says, with four rows.](./assets/diagrams/read-a-supplement-facts-panel-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a Supplement Facts panel on Quarry School](https://quarry.school/courses/nutrition/claims-on-food-labels-and-dietary-supplements/read-a-supplement-facts-panel/)

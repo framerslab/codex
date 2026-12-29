@@ -1,0 +1,14 @@
+slug: inference-and-hypothesis-testing
+title: Inference and hypothesis testing
+kind: unit
+summary: 'Statistical inference uses data from one or more random samples or randomized experiments to
+  draw conclusions beyond the raw numbers: random sampling supports generalizing to an unseen population,
+  while random assignment supports causal...'
+tags:
+- mathematics
+- quarry-school
+- statistics
+relationships:
+- targetSlug: probability-and-random-variables
+  type: follows
+  strength: 1.0

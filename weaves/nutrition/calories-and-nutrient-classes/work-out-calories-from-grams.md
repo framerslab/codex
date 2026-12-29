@@ -61,6 +61,10 @@ The result is an estimate, partly because the label’s grams are rounded amount
 
 Fat has its own number. Each gram of fat supplies 9 calories, not 4. Multiplying the lasagna’s 9 g of fat, 34 g of carbohydrate and 15 g of protein all by 4 gives 58 × 4 = 232 calories, where the fat’s 9 per gram gives 277. Write the 9 beside the fat line before you multiply.
 
+## Diagrams
+
+![A table for the FDA’s sample lasagna label, worked with the general numbers. Fat: 9 grams times 9 is 81 calories. Carbohydrate: 34 grams times 4 is 136 calories. Protein: 15 grams times 4 is 60 calories. The estimate is 81 plus 136 plus 60, which is 277 calories.](./assets/diagrams/work-out-calories-from-grams-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Work out calories from grams on Quarry School](https://quarry.school/courses/nutrition/calories-and-nutrient-classes/work-out-calories-from-grams/)

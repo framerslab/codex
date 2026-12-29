@@ -1,0 +1,14 @@
+slug: data-ingestion-and-cleaning
+title: Data ingestion, cleaning, and reshaping
+kind: unit
+summary: Ingest datasets from CSV, JSON, Parquet, web APIs, and SQL databases into typed DataFrames, diagnose
+  missing values and duplicate keys, clean messy strings with vectorized regular expressions, and reshape
+  multi-table records into tidy...
+tags:
+- computing
+- python-for-data-science
+- quarry-school
+relationships:
+- targetSlug: reproducible-arrays-and-tables
+  type: follows
+  strength: 1.0

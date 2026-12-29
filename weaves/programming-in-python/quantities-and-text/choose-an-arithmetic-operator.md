@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/quantities-and-text/group-a-calculation
   - programming-in-python/functions/compose-two-small-functions
@@ -62,6 +61,10 @@ If you reach for the letter `x` when you mean “times,” type the asterisk `*`
 
 Both numbers in `20 / 4` are whole numbers. The length per frame is exactly 5 m, and Python displays that result as `5.0`. The `.0` is part of how Python writes this float.
 
+## Diagrams
+
+![Four 6 m rolls give 24 m. The spare 5 m brings it to 29 m. Cutting 9 m leaves 20 m. Dividing that among four frames gives 5 m per frame.](./assets/diagrams/choose-an-arithmetic-operator-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Choose an arithmetic operator on Quarry School](https://quarry.school/courses/programming-in-python/quantities-and-text/choose-an-arithmetic-operator/)
@@ -71,4 +74,3 @@ Both numbers in `20 / 4` are whole numbers. The length per frame is exactly 5 m,
 - **Comes back in:** [Compose two small functions](../../programming-in-python/functions/compose-two-small-functions.md) — Multiplying unit price by quantity
 - **Comes back in:** [Choose a valid name](../../programming-in-python/readable-code/choose-a-valid-name.md) — `-` takes one amount away from another
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — An operator is a symbol such as `+` or `*` that tells Python what calculation to do
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

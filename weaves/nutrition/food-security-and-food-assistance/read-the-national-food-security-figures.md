@@ -53,6 +53,10 @@ Add the two insecure ranges to get the food-insecure share, and check it against
 
 A change between years may not be a real change. The service says 13.7 percent in 2024 was not statistically significantly different from 13.5 percent in 2023.
 
+## Diagrams
+
+![A table in two columns, status and percent of households, with three rows.](./assets/diagrams/read-the-national-food-security-figures-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read the national food security figures on Quarry School](https://quarry.school/courses/nutrition/food-security-and-food-assistance/read-the-national-food-security-figures/)

@@ -54,6 +54,10 @@ Count the sugar units. One unit is a monosaccharide and two linked units are a d
 
 Glucose on its own is a monosaccharide, a simple carbohydrate, also called a sugar. Amylose, a chain of hundreds of glucose units, is a starch, a complex carbohydrate, and not a sugar. Count the units before you name the group.
 
+## Diagrams
+
+![A table in three columns, group, kind and example, with one row for each of four kinds of carbohydrate.](./assets/diagrams/sort-sugars-starches-and-fiber-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort sugars, starches and fiber on Quarry School](https://quarry.school/courses/nutrition/carbohydrates-fats-and-protein/sort-sugars-starches-and-fiber/)

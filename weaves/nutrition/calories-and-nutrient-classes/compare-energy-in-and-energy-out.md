@@ -59,6 +59,10 @@ Compare the two sides in the same unit, calories, over the same stretch of time.
 
 The FDA calls 2,000 calories a day a general guide and says a person’s calorie needs may be higher or lower. In a made-up example, use the energy out number the example gives, and do not put 2,000 in its place.
 
+## Diagrams
+
+![A table of three cases over time. Energy in the same as energy out: weight stays the same. More in than out: weight goes up. More out than in: weight goes down.](./assets/diagrams/compare-energy-in-and-energy-out-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Compare energy in and energy out on Quarry School](https://quarry.school/courses/nutrition/calories-and-nutrient-classes/compare-energy-in-and-energy-out/)

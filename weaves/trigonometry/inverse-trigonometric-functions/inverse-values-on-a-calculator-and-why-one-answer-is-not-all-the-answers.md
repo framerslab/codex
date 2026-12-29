@@ -62,6 +62,10 @@ On [0, 2π), sin t = k and cos t = k have two solutions when −1 < k < 1, one w
 
 **The mode trap.** Pressing the key in the wrong mode. In degree mode sin⁻¹(0.6) shows 36.87, which cannot be a radian answer on [0, 2π) because it is bigger than 2π ≈ 6.2832. Match the mode to the question (π means radians, a degree sign means degrees) and test with sin⁻¹(1) before you start.
 
+## Diagrams
+
+![The graph of y = sin x for x from 0 to 6.3, solid, beside y = 0.6, dashed.](./assets/diagrams/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Inverse values on a calculator, and why one answer is not all the answers on Quarry School](https://quarry.school/courses/trigonometry/inverse-trigonometric-functions/inverse-values-on-a-calculator-and-why-one-answer-is-not-all-the-answers/)

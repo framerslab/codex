@@ -60,6 +60,10 @@ For this exercise, put the cards for vitamins or minerals under Micronutrients.
 
 On the FDA’s sample label, the printed number for calcium is larger than the one for total fat. Calcium is listed in milligrams and total fat in grams. For the card sort, cover the number and its unit and read the nutrient name again. Calcium belongs with the minerals.
 
+## Diagrams
+
+![Three cards under Macronutrients read Carbohydrate, Fat and Protein. The Micronutrients column shows Vitamin D and Calcium.](./assets/diagrams/sort-macro-and-micronutrients-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort macro- and micronutrients on Quarry School](https://quarry.school/courses/nutrition/food-nutrients-and-measurements/sort-macro-and-micronutrients/)

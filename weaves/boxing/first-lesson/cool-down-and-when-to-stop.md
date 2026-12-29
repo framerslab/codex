@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-23'
+  lastUpdated: '2026-12-26'
 ---
 
 # Cool-down and when to stop
@@ -51,7 +51,7 @@ End each session with a cool-down of 5 to 10 minutes: ease the work off a little
 2. End the session with the cool-down: ease the work off a little at a time, then stretch, mostly the muscles you used the most.
 3. Keep the cool-down to 5 to 10 minutes.
 4. If your fingers turn white, or your hands hurt after half an hour, stop and take the wrap off: one coach's guide reads those as signs that a wrap is probably too tight.
-5. After a hit to a hand, read the part titled **Signs of a broken finger or thumb**, further down this page.
+5. After a hit to a hand, read the parts titled **When the NHS says to go to A&E with a finger or thumb** and **Signs of a broken finger or thumb**, further down this page.
 
 ## Watch Out
 

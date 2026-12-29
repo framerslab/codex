@@ -59,6 +59,10 @@ One value and the quadrant fix the other value of the same angle: cos a = ±√{
 
 Dropping the sign of the missing value. The square root gives only the size, as in √{225} = 15. Writing cos a = [[15|17]] for an angle in Quadrant II turns the main example's sin(a + b) = [[77|85]] into −[[13|85]]. Choose the sign from the quadrant in the same step where you take the root, before the value goes anywhere near a formula.
 
+## Diagrams
+
+![Read the sign of a missing value here: cosine is negative left of the y-axis (II and III), and sine is negative below the x-axis (III and IV).](./assets/diagrams/using-the-formulas-from-one-value-of-each-angle-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Using the formulas from one value of each angle on Quarry School](https://quarry.school/courses/trigonometry/sum-and-difference-formulas/using-the-formulas-from-one-value-of-each-angle/)

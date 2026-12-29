@@ -23,8 +23,7 @@ relationships:
   - programming-in-python/text-work-in-small-steps/search-and-replace-a-fragment
   - programming-in-python/text-work-in-small-steps/strip-surrounding-spaces
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -57,10 +56,13 @@ Normalizing only one side fails whenever the other side is not already in that f
 
 Neither method touches the spaces between words: `'red kale'` and `'red kale'` stay different after strip and lower.
 
+## Diagrams
+
+![A table of three typings of kale: with a space before and a capital K, in capitals with a space after, and already plain. Each becomes kale in lower case with no spaces. The capitals row is marked.](./assets/diagrams/normalize-a-typed-category-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Normalize a typed category on Quarry School](https://quarry.school/courses/programming-in-python/text-work-in-small-steps/normalize-a-typed-category/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/programming-in-python/text-work-in-small-steps/normalize-a-typed-category.md)
 - **Previous in unit:** [Search and replace a fragment](./search-and-replace-a-fragment.md)
 - **Builds on:** [Strip surrounding spaces](../../programming-in-python/text-work-in-small-steps/strip-surrounding-spaces.md) — Stripping the spaces at both ends of typed text
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

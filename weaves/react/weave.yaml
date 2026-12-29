@@ -1,0 +1,11 @@
+slug: react
+title: React Web Interfaces
+kind: course
+description: 'Build declarative web interfaces with React: compose pure JSX components, manage state and
+  effects, architect forms, reducers, and context, route accessible SPAs, and profile, type, and test
+  apps.'
+maintainedBy: Framers Lab, Inc.
+license: CC-BY-4.0
+tags:
+- computing
+- quarry-school

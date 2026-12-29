@@ -1,0 +1,14 @@
+slug: integration-and-the-fundamental-theorem
+title: Integration and the Fundamental Theorem
+kind: unit
+summary: 'Differentiation takes a total and reports how fast it changes at every instant. Integration
+  runs that process in reverse: starting from a rate of flow, speed, or cross-sectional area, you rebuild
+  the total accumulation across an interval....'
+tags:
+- calculus-1
+- mathematics
+- quarry-school
+relationships:
+- targetSlug: derivatives-and-differentiation-rules
+  type: follows
+  strength: 1.0

@@ -55,6 +55,10 @@ Count the conditions the household reports: three or more make it food insecure,
 
 Children add questions and change the count. The service says that in a household with children, two more affirmative answers are needed for very low food security.
 
+## Diagrams
+
+![A table in two columns, household and number of questions, with two rows.](./assets/diagrams/classify-a-household-from-its-answers-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Classify a household from its answers on Quarry School](https://quarry.school/courses/nutrition/food-security-and-food-assistance/classify-a-household-from-its-answers/)

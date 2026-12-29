@@ -54,6 +54,10 @@ Ask whether the body can make the fatty acid: if it can, the fatty acid is nones
 
 Nonessential does not mean unimportant. The textbook says the name rests only on whether the body can make the fatty acid.
 
+## Diagrams
+
+![A table in two columns, kind of fatty acid and where it comes from, with two rows.](./assets/diagrams/tell-essential-from-nonessential-fatty-acids-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Tell essential from nonessential fatty acids on Quarry School](https://quarry.school/courses/nutrition/essential-fatty-acids-and-omega-3s/tell-essential-from-nonessential-fatty-acids/)

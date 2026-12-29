@@ -90,6 +90,10 @@ Dividing the ratio by the number of steps instead of taking a root. If b³ = 8, 
 
 A plant is five centimeters tall when you start watching and forty-five centimeters two weeks later, and it grows exponentially. That is enough to rebuild its function. Divide the later output by the earlier one: that ratio is what the steps between them multiplied by, so a root finds one step's factor. Then either point gives the starting amount. For the points two, twelve and five, ninety-six, the output ratio is eight, and the inputs are three steps apart, so take the cube root of eight, keeping the positive value: b is two, and a is three.
 
+## Diagrams
+
+![The graph of y = 3·2^x for x from −1 to 6.](./assets/diagrams/find-the-equation-from-two-points-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Find the equation from two points on Quarry School](https://quarry.school/courses/college-algebra/exponential-functions/find-the-equation-from-two-points/)

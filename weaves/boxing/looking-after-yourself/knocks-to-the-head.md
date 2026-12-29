@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-20'
+  lastUpdated: '2026-12-26'
 ---
 
 # Knocks to the head
@@ -55,7 +55,7 @@ The guideline says a person suspected of a concussion is removed from play at on
 
 ## Watch Out
 
-A common mistake is to carry on because the person was not knocked out, yet the guideline's key points say most concussions happen without a loss of consciousness. Put it right with the guideline's first marker: a person suspected of a concussion is removed from play at once. "If in doubt, sit them out" is the guideline's strapline, the UK government's announcement of it says.
+A common mistake is to carry on because the person was not knocked out, yet the guideline's key points say most concussions happen without a loss of consciousness. Put it right with the guideline's first marker: a person suspected of a concussion is removed from play at once. Not being sure is no reason to carry on: the strapline in the rule on this page settles a doubt by sitting the person out.
 
 ## Connections
 

@@ -21,14 +21,13 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/files-and-tables/open-and-close-a-text-file
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-02'
+  lastUpdated: '2026-12-29'
 ---
 
 # Locate a file relative to the working directory
@@ -56,9 +55,12 @@ Running a script from another folder changes where its relative paths point. A p
 
 Running the folder-making program a second time stops at `.mkdir()` with a FileExistsError, because the folder is already there.
 
+## Diagrams
+
+![A table of the parts of the path data/seeds.txt. Its name is seeds.txt, its suffix is .txt and its parent is data. The whole path is marked.](./assets/diagrams/locate-a-file-relative-to-the-working-directory-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Locate a file relative to the working directory on Quarry School](https://quarry.school/courses/programming-in-python/files-and-tables/locate-a-file-relative-to-the-working-directory/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/programming-in-python/files-and-tables/locate-a-file-relative-to-the-working-directory.md)
 - **Next in unit:** [Open and close a text file](./open-and-close-a-text-file.md)
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

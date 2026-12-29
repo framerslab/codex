@@ -24,8 +24,7 @@ relationships:
   - programming-in-python/readable-code/write-a-comment
   - programming-in-python/quantities-and-text/choose-an-arithmetic-operator
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/readable-code/keep-clear-of-the-keywords
   - programming-in-python/readable-code/name-things-the-pep-8-way
@@ -33,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-12-07'
+  lastUpdated: '2026-12-29'
 ---
 
 # Choose a valid name
@@ -60,6 +59,10 @@ An underscore can start a name, so `_count` is valid, but a digit cannot.
 
 The error from a bad name comes before anything runs: lines above `2nd_bed = 5` in the same file do not print either.
 
+## Diagrams
+
+![A table of four names. bed_2 is valid. _count, which starts with an underscore, is valid. 2nd_bed is not valid, because it starts with a digit. bed-2 is not a name, because a hyphen is not allowed in one. The third row is marked.](./assets/diagrams/choose-a-valid-name-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Choose a valid name on Quarry School](https://quarry.school/courses/programming-in-python/readable-code/choose-a-valid-name/)
@@ -70,4 +73,3 @@ The error from a bad name comes before anything runs: lines above `2nd_bed = 5` 
 - **Comes back in:** [Keep clear of the keywords](../../programming-in-python/readable-code/keep-clear-of-the-keywords.md) — The rules for a valid name, that capitals count, and the SyntaxError a bad name causes
 - **Comes back in:** [Name things the PEP 8 way](../../programming-in-python/readable-code/name-things-the-pep-8-way.md) — The rules for a valid name
 - **Comes back in:** [Space a line for a reader](../../programming-in-python/readable-code/space-a-line-for-a-reader.md) — A name is letters, digits and underscores, never a space
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

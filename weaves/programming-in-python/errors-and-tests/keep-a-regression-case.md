@@ -25,8 +25,7 @@ relationships:
   - programming-in-python/errors-and-tests/write-an-expected-result-check
   - programming-in-python/errors-and-tests/reduce-it-to-one-input
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso: []
 publishing:
   status: published
@@ -60,6 +59,10 @@ Deleting the check that once failed because the code now passes it throws away t
 
 A check written only for the input that failed misses a fix that breaks the usual case. Keep a usual input beside it.
 
+## Diagrams
+
+![A table of the three checks kept for share. share(12, 4) is the usual case and should be 3. share(12, 5) drops a remainder and should be 2. share(12, 0) is the input that once failed, and its check in this lesson's worked example expects 0, the value the fixed share returns when people is 0, because its if statement runs return 0 for that input. The row for share(12, 0) is marked.](./assets/diagrams/keep-a-regression-case-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Keep a regression case on Quarry School](https://quarry.school/courses/programming-in-python/errors-and-tests/keep-a-regression-case/)
@@ -67,4 +70,3 @@ A check written only for the input that failed misses a fix that breaks the usua
 - **Previous in unit:** [Write an expected-result check](./write-an-expected-result-check.md)
 - **Builds on:** [Write an expected-result check](../../programming-in-python/errors-and-tests/write-an-expected-result-check.md) — Writing an assert with a hand-worked expected value
 - **Builds on:** [Reduce it to one input](../../programming-in-python/errors-and-tests/reduce-it-to-one-input.md) — Keeping the small failing input the reduction found
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

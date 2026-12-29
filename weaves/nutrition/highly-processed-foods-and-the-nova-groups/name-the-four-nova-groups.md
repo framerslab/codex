@@ -56,6 +56,10 @@ Ask what was done to the food: little or nothing (group 1), a substance taken fr
 
 Minimally processed foods are still in group 1. The report lists drying, freezing, pasteurization and other methods that add no salt, sugar, oils or fats to the original food.
 
+## Diagrams
+
+![A table in two columns, NOVA group and a short label, with four rows.](./assets/diagrams/name-the-four-nova-groups-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Name the four NOVA groups on Quarry School](https://quarry.school/courses/nutrition/highly-processed-foods-and-the-nova-groups/name-the-four-nova-groups/)

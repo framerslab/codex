@@ -32,7 +32,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-27'
+  lastUpdated: '2026-12-29'
 ---
 
 # Stance and guard: points and common errors
@@ -58,6 +58,20 @@ Boxing Canada's correction grid checks the stance at a mirror, the lower body fi
 ## Watch Out
 
 England Boxing's handbook names a flat back heel and a stance too square on to the opponent among its stance errors. Boxing Canada's correction grid names a stance held correctly while still but lost while moving among its common errors. To put it right, go back to the lower body first: rear heel slightly raised and both feet aimed at 45 degrees, as England Boxing's handbook sets them.
+
+## Diagrams
+
+![Orthodox stance seen from above, with the opponent at the top.](./assets/diagrams/stance-and-guard-errors-picture-1.svg)
+
+![Southpaw stance seen from above, with the opponent at the top.](./assets/diagrams/stance-and-guard-errors-picture-2.svg)
+
+![Orthodox stance seen from the side: the left foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./assets/diagrams/stance-and-guard-errors-picture-3.svg)
+
+![Southpaw stance seen from the side: the right foot flat in front, the rear heel lifted, both knees bent, both fists up by the chin and the elbows down by the ribs.](./assets/diagrams/stance-and-guard-errors-picture-4.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./assets/diagrams/stance-and-guard-errors-picture-5.svg)
+
+![The guard seen from the front, with both hands up beside the chin and the elbows close to the ribs.](./assets/diagrams/stance-and-guard-errors-picture-6.svg)
 
 ## Connections
 

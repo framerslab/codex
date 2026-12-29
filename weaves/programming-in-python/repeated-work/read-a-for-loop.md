@@ -23,8 +23,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - computer-science-foundations
+  references: []
   seeAlso:
   - programming-in-python/repeated-work/choose-the-bounds-of-range
   - programming-in-python/repeated-work/keep-a-running-total
@@ -65,6 +64,10 @@ A line meant to run once can slip into the body. If `print("done")` were indente
 
 The loop name keeps its last value after the loop ends. After the loop over `"MAP"`, `letter` still holds `P`. Use the loop name inside the body, where it holds the current item.
 
+## Diagrams
+
+![A table of the three passes of a for loop over the string MAP. On pass 1 the name letter holds M and the body displays M. On pass 2 it holds A and the body displays A. On pass 3 it holds P and the body displays P. These are the passes of the first worked example. The first row is marked.](./assets/diagrams/read-a-for-loop-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Read a for loop on Quarry School](https://quarry.school/courses/programming-in-python/repeated-work/read-a-for-loop/)
@@ -77,4 +80,3 @@ The loop name keeps its last value after the loop ends. After the loop over `"MA
 - **Comes back in:** [Read CSV rows](../../programming-in-python/files-and-tables/read-csv-rows.md) — Looping over the rows one at a time
 - **Comes back in:** [Read a list of records](../../programming-in-python/records-in-a-collection/read-a-list-of-records.md) — A for loop that takes the items of a sequence one at a time, in order
 - **Comes back in:** [Keep an index with enumerate](../../programming-in-python/records-in-a-collection/keep-an-index-with-enumerate.md) — A for loop that gives its name each item of a sequence in turn
-- **Take alongside:** [Computer Science Foundations](../../computer-science-foundations/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

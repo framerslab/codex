@@ -21,8 +21,7 @@ tags:
 relationships:
   prerequisites: &id001 []
   requires: *id001
-  references:
-  - programming-in-python
+  references: []
   seeAlso:
   - computer-science-foundations/algorithms-on-paper/write-an-unambiguous-instruction
   - computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample
@@ -58,10 +57,13 @@ The common slip is writing steps before the limits are settled. A statement that
 
 A second slip is naming the wrong output. The largest number in `5 5 3` is `5`. The position of the largest card is a different output, and for this row two positions hold it.
 
+## Diagrams
+
+![A table of four input rows and their outputs. The row 4 9 2 needs the output 9. The row 7 needs 7. The row 5 5 3 needs 5. The row -3 -8 needs -3. The one-card row and the row of negative numbers are marked.](./assets/diagrams/state-inputs-and-outputs-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [State inputs and outputs on Quarry School](https://quarry.school/courses/computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs/)
 - **Full CC BY 4.0 Markdown:** [Quarry Courses](https://github.com/framerslab/quarry-courses/blob/master/weaves/computer-science-foundations/algorithms-on-paper/state-inputs-and-outputs.md)
 - **Next in unit:** [Write an unambiguous instruction](./write-an-unambiguous-instruction.md)
 - **Comes back in:** [Check a procedure against a counterexample](../../computer-science-foundations/algorithms-on-paper/check-a-procedure-against-a-counterexample.md) — Testing the expected result for an allowed input
-- **Take alongside:** [Programming in Python](../../programming-in-python/weave.yaml) — Both courses work with numbers and text: the foundations course works out on paper how bits stand for them, and the Python course uses them in code.

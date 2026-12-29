@@ -30,7 +30,7 @@ relationships:
 publishing:
   status: published
   license: CC-BY-4.0
-  lastUpdated: '2026-11-29'
+  lastUpdated: '2026-12-29'
 ---
 
 # Hooks to the body
@@ -48,7 +48,7 @@ AIBA's coaches manual throws a hook to the body from the stance with the knees b
 ## Key Steps
 
 1. Stop at once if you feel pain, chest pain, dizziness or unusual breathlessness.
-2. Stand in your guard facing a mirror, and throw each hook slowly into the air, with no bag.
+2. Stand in your guard facing a mirror, and throw each hook slowly into the air, with no bag. Leave bags for a club, after some basic coaching in punching technique.
 3. Bend your knees until your lead shoulder is level with a target on the pictured opponent's body, and let your weight move onto your lead leg.
 4. Swing the lead arm round with the elbow bent close to a right angle and the knuckles pointing at the target, while the rear hand stays firm by your body.
 5. Bring the arm back along the shortest path and return to your stance.

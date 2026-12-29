@@ -53,6 +53,10 @@ Look the food up in the Guidelines' two lists, whole grains and refined grains.
 
 Enriched does not mean whole grain. The textbook says enriched wheat flour refers to white flour with added vitamins, and the Guidelines ask for enriched choices among refined grains.
 
+## Diagrams
+
+![A table in two columns, food and subgroup, with four rows.](./assets/diagrams/sort-whole-grains-from-refined-grains-picture-1.svg)
+
 ## Connections
 
 - **Interactive lesson:** [Sort whole grains from refined grains on Quarry School](https://quarry.school/courses/nutrition/fiber-whole-grains-and-the-ingredient-list/sort-whole-grains-from-refined-grains/)
